@@ -131,6 +131,7 @@ public:
     action_t* divine_resonance;
     action_t* divine_resonance_ret;
     action_t* divine_resonance_ret_how;
+    action_t* legacy_divine_resonance;  // BracketSim: the Shadowlands legendary's casts (BS-177)
     action_t* divine_exaction_prot;
 
     // talent stuff

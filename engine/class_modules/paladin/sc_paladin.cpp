@@ -1795,6 +1795,19 @@ struct divine_resonance_judgment_t :judgment_ret_t
   }
 };
 
+// BracketSim legacy compatibility (BS-177, 29 Nov 2026): the Shadowlands Divine Resonance legendary (355455: "cast
+// Judgment ... every 5 sec for 15 sec") casts a plain Judgment - not Divine Toll's (no Toll damage bonus from the
+// modern Divine Toll talent) and not the modern Divine Resonance talent's (no 1266308 multiplier).
+struct legacy_divine_resonance_judgment_t : judgment_ret_t
+{
+  legacy_divine_resonance_judgment_t( paladin_t* p )
+    : judgment_ret_t( p, "judgment_legacy_divine_resonance", p->spells.judgment_ret )
+  {
+    background = true;
+    cooldown->duration = 0_ms;
+  }
+};
+
 struct divine_exaction_judgment_t : public judgment_ret_t
 {
   divine_exaction_judgment_t( paladin_t* p ) : judgment_ret_t( p, "judgment_divine_exaction", p->spells.judgment_ret_dt )
@@ -3885,7 +3898,14 @@ void paladin_t::create_actions()
     active.divine_toll_how = new divine_toll_hammer_of_wrath_ret_t( this );
     active.divine_resonance_ret = new divine_resonance_judgment_t( this );
     active.divine_resonance_ret_how = new divine_resonance_hammer_of_wrath_t( this );
+    active.legacy_divine_resonance = new legacy_divine_resonance_judgment_t( this );
   }
+  // BS-177: Protection's legendary casts are the plain Avenger's Shield the modern talent uses (avengers_shield_dr_t: no
+  // Divine Toll Holy Power, no Apex trigger); Holy's stay Divine Toll's Holy Shock (a plain damage Holy Shock).
+  if ( specialization() == PALADIN_PROTECTION )
+    active.legacy_divine_resonance = active.divine_resonance;
+  else if ( specialization() == PALADIN_HOLY )
+    active.legacy_divine_resonance = active.divine_toll;
 
   if ( talents.avenging_wrath->ok() )
   {
@@ -4456,8 +4476,9 @@ void paladin_t::create_buffs()
       make_buff( this, "legacy_divine_resonance", find_spell( 355455 ) )
           ->set_chance( shadowlands_legacy.divine_resonance ? 1.0 : 0.0 )
           ->set_tick_callback( [ this ]( buff_t*, int, timespan_t ) {
-            if ( active.divine_toll )
-              active.divine_toll->execute_on_target( target );
+            // BS-177: the legendary's own cast (plain Judgment / Avenger's Shield / Holy Shock), not Divine Toll's.
+            if ( active.legacy_divine_resonance )
+              active.legacy_divine_resonance->execute_on_target( target );
           } );
 
   buffs.divine_purpose = make_buff( this, "divine_purpose", spells.divine_purpose_buff );

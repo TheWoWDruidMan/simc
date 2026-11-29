@@ -3860,12 +3860,13 @@ static void torrent_callers_shell( special_effect_t& effect )
 
 // Brimming Ember Shard 175733 / 181360, Use 336866 Ember Focus (1.5 min): a 6 sec channel, a tick every 1.2 sec with
 // one at the start (6 ticks), "dealing up to ${$343538s1} Holy damage over 6 sec split amongst enemies caught in the
-// beam" - $s1 / 6 a tick on the target. "Increased slightly for each target hit" is not simmed (no amount given).
+// beam" - $s1 / 6 a tick, split between all enemies (1 target: all of it). "Increased slightly for each target hit" is
+// not simmed (no amount given).
 static void brimming_ember_shard( special_effect_t& effect )
 {
   bs_manual_only( effect );
   const double total = effect.player->find_spell( 343538 )->effectN( 1 ).average( effect.item );
-  auto tick = flat_item_hit( effect, "ember_focus_tick", total / 6.0, SCHOOL_HOLY, 0, false,
+  auto tick = flat_item_hit( effect, "ember_focus_tick", total / 6.0, SCHOOL_HOLY, -1, true,
                              effect.player->find_spell( 343540 ) );
   effect.disable_buff();
   effect.execute_action = new bs_item_channel_t( effect, "ember_focus", effect.driver(), 6_s, 1200_ms, true, tick );
