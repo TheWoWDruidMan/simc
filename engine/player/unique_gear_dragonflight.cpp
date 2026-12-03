@@ -4229,6 +4229,7 @@ void anshuul_the_cosmic_wanderer( special_effect_t& effect )
       effect                        = &e;
       // This is actually a cast, you can queue spells out of it - Do not incur channel lag.
       ability_lag = sim->queue_lag;
+      apply_channel_lag = false;  // BracketSim: queue_lag 0 must not mean channel lag
       // Child action handles travel time
       min_travel_time = travel_speed = travel_delay = 0;
     }
@@ -6568,6 +6569,7 @@ void belorrelos_the_sunstone( special_effect_t& effect )
       self_damage                   = _self_damage;
       // This is actually a cast, you can queue spells out of it - Do not incur channel lag.
       ability_lag = sim->queue_lag;
+      apply_channel_lag = false;  // BracketSim: queue_lag 0 must not mean channel lag
       // Child action handles travel time
       min_travel_time = travel_speed = travel_delay = 0;
     }

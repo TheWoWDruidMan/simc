@@ -1448,7 +1448,7 @@ void item::molten_ironfoe( special_effect_t& effect )
  * (58.6 main-hand + 58.4 off-hand swings, poison, Main Gauche, abilities) for 17.0 blasts a minute. Each proc now casts
  * one of the three blasts at random (same damage, their own school), as the original 4.3 engine did.
  *
- * EITHER HAND (13 Nov 2026, the author asked why it could not proc from the other hand). The first version of this fix took the
+ * [SUPERSEDED 14 Nov 2026: OWN HAND, abilities only, 18% - see nokaled() below.] EITHER HAND (13 Nov 2026, the author asked why it could not proc from the other hand). The first version of this fix took the
  * engine's default own-hand rule (an auto attack rolls a weapon proc only for the hand holding it), which is upstream
  * SimulationCraft's and the 4.3 original's model, not something a log showed. the author's logs disproved that default for the
  * three old weapons measured with a proc aura like this one - Heartrazor, Eskhandar's Right Claw and Bryntroll (Bryntroll:
@@ -1656,7 +1656,8 @@ void item::jackhammer( special_effect_t& effect )
 // because its tooltip reads "Increases attack power" without "your". The
 // Untamed Blade's driver 23719 (Untamed Fury, +Strength, 8 sec) is the same.
 //
-// RATES, cited as Jackhammer's is: wowsims/tbc sim/common/melee_items.go,
+// RATES (23 Sep; the author's logs replaced Heartrazor's 1.0 on 14 Nov with 1.17 PPM own hand + main-hand poison hits, and
+// confirmed the Untamed Blade's 1.0 own hand - see item::heartrazor), first cited as Jackhammer's is: wowsims/tbc sim/common/melee_items.go,
 // `NewPPMManager(1.0, procMask)` for Heartrazor on its own hand's hits;
 // wowsims/classic sim/common/item_effects.go, `CreateWeaponProcAura(
 // TheUntamedBlade, "The Untamed Blade", 1.0, ...)` - the original rate (their
@@ -1703,6 +1704,7 @@ static void weapon_stat_proc( special_effect_t& effect, const std::string& name,
 }
 
 /*
+ * [SUPERSEDED 14 Nov 2026: own hand - the current rule is the last note above item::heartrazor.]
  * 12 Oct 2026, an Assassination dummy log (Heartrazor main hand, Heartpierce off hand, 303.5 s, WarcraftLogs
  * RYxbPkBLXqAV6Ndp): 37 Heartrazor procs from 914 landed weapon hits - 4.05% a hit, either hand. Hits that also landed a
  * Deadly Poison procced it at the same rate as clean ones (3.45% vs 3.76%), so poisons do not roll it. Main hand only it
@@ -1730,6 +1732,8 @@ static void weapon_stat_proc( special_effect_t& effect, const std::string& name,
 // Heartrazor (Assassination, main hand; raw logs + raids) 3.3% on lone hits, and 214 procs / (own-hand weapon hits +
 // every Deadly Poison hit, 6,125) = 3.5%; weapon hits alone would need 7% - so poison hits roll it (main hand), at
 // 1.17 PPM x 1.8 = 3.51%, the old rate. Bryntroll 2 PPM own hand stands (Blood 2H ~12%, Fury main hand 12-17%).
+// CURRENT (checked against the code 3 Dec 2026), all own hand: Heartrazor 1.17 PPM + main-hand poison hits; The Untamed
+// Blade 1.0, Singing Crystal Axe 1.06, Destiny 0.90 (x their speed); Bryntroll 2.0; the Night Blade family 1.27 + poison.
 void item::heartrazor( special_effect_t& effect )
 {
   weapon_stat_proc( effect, "heartrazor", 1.17, 1.8 );
@@ -1740,6 +1744,7 @@ void item::heartrazor( special_effect_t& effect )
  * The Night Blade (31331): "Your attacks have a chance to allow you to gain N critical strike for 10 sec. This effect
  * stacks up to 3 times." (The Dark of Night, 38307 - the author, 12 Oct 2026, Wowhead). Its bonus data lists 38307 as a historical
  * chance-on-hit effect, which only runs because item.cpp is_restored_chance_on_hit lists it.
+ * [SUPERSEDED 14 Nov 2026: own hand, 1.27 PPM + poison hits - see night_blade_family.]
  * RATE MEASURED 12 Oct 2026 (the author's level 30 Assassination dummy log, Night Blade main hand, 120.6 s): 12 procs (4
  * applied, 4 stacked, 4 refreshed at 3) from 306 landed weapon hits and 164 Deadly Poison hits. 9 of the 10 procs that
  * follow a weapon hit followed one that also landed a poison (5.9% of those hits vs 0.7% of clean ones), so poison hits
@@ -1777,6 +1782,7 @@ static void dusk_blade( special_effect_t& effect )     { night_blade_family( eff
 static void twilight_blade( special_effect_t& effect ) { night_blade_family( effect, "the_deepest_night_twilight" ); }
 static void gloaming_blade( special_effect_t& effect ) { night_blade_family( effect, "the_deepest_night" ); }
 
+// [SUPERSEDED 14 Nov 2026: OWN HAND, 1.0 PPM x 3.4 sec - see the notes above item::heartrazor.]
 // 8 Oct 2026: The Untamed Blade rolls on every melee hit, either hand, at its own 1 PPM x 3.4 sec rate. A level 30 Fury
 // dummy log (Untamed Blade main hand, The Jackhammer off hand): 89 procs from 891 main-hand and 797 off-hand hits - 96
 // expected from every hit, 53 from its own hand's - where the sim gave ~43 and 68-75% uptime against 92% in game. A
@@ -1785,7 +1791,7 @@ static void gloaming_blade( special_effect_t& effect ) { night_blade_family( eff
  * TWO UNTAMED BLADES, TWO BUFFS (1 Nov 2026, the author: "they should have their own individual buffs like crusader"). The same
  * proc from two different items is two auras in game - a Crusader on each weapon gives two Holy Strength buffs, both up
  * at once (Fury log, enchants::crusader). Both blades shared one Untamed Fury, so the second blade's procs only refreshed
- * the first's. The off-hand blade now has its own buff (untamed_fury_oh); each keeps its own roll on every hit, either hand.
+ * the first's. The off-hand blade now has its own buff (untamed_fury_oh); each keeps its own roll (own hand since 14 Nov).
  * No double-blade wearer is in the author's logs (3 wearers, one blade each); the rule is Crusader's.
  */
 void item::untamed_blade( special_effect_t& effect )
@@ -1795,6 +1801,7 @@ void item::untamed_blade( special_effect_t& effect )
 }
 
 /*
+ * [SUPERSEDED 14 Nov 2026: OWN HAND - Singing Crystal Axe 1.06 PPM, Destiny 0.90 PPM; see the notes above item::heartrazor.]
  * 25 Oct 2026 (a player's report): Singing Crystal Axe (31318, The Blade's Song 38282, +haste 10 s) and Destiny (647,
  * Destiny 17152, +Strength 10 s) were stat sticks - each driver is the buff, the Untamed Blade shape. RATES from the author's
  * raw raid logs (warcraftlogsarchive, a level 30 Fury with Destiny main hand and Singing Crystal Axe off hand, Titan's
@@ -4450,7 +4457,7 @@ void item::landslide_dh( special_effect_t& effect, double ppm )
  * 71838 / 71839, a type-2 (chance on hit) item effect with no driver, so it never ran (item.cpp is_restored_chance_on_hit
  * now lists it). 13 Oct 2026, a level 30 Fury dummy log (the author; Bryntroll in both hands, 60.8 s): 60 Drain Life hits of
  * ~62 from 302 landed weapon hits. wowsims/wotlk has 2 PPM on its own hand's hits, which gives ~36 here; both weapons
- * rolling every hit gives ~68 - so EITHER HAND, as for Heartrazor and Eskhandar's Right Claw: 60 / 604 rolls = 9.9%
+ * rolling every hit gives ~68 - so EITHER HAND (SUPERSEDED 14 Nov 2026: own hand, 2 PPM - below): 60 / 604 rolls = 9.9%
  * (1.65 PPM at 3.6 sec). One action, one callback per weapon.
  */
 void item::bryntroll( special_effect_t& effect )
@@ -11032,10 +11039,10 @@ void unique_gear::register_special_effects()
   register_special_effect( 19260,   item::chillpike  ); /* Chillpike - Frost Blast, 1.0 PPM (wowsims) */
   // Fourth batch, 23 September: drivers the item register had filed "not damage"
   // on tooltip wording ("Increases attack power by", no "your"). See the handlers.
-  register_special_effect( 36041,   item::heartrazor ); /* Heartrazor - 1.0 PPM (wowsims tbc) */
-  register_special_effect( 23719,   item::untamed_blade ); /* The Untamed Blade - Untamed Fury, 1.0 PPM (wowsims classic) */
-  register_special_effect( 38282,   item::singing_crystal_axe ); /* Singing Crystal Axe - The Blade's Song, 0.44 PPM (the author's logs) */
-  register_special_effect( 17152,   item::destiny ); /* Destiny - 0.80 PPM (the author's logs) */
+  register_special_effect( 36041,   item::heartrazor ); /* Heartrazor - 1.17 PPM own hand + main-hand poison hits (the author's logs, 14 Nov 2026) */
+  register_special_effect( 23719,   item::untamed_blade ); /* The Untamed Blade - Untamed Fury, 1.0 PPM own hand (wowsims classic; the author's logs agree, 14 Nov 2026) */
+  register_special_effect( 38282,   item::singing_crystal_axe ); /* Singing Crystal Axe - The Blade's Song, 1.06 PPM own hand (the author's logs, 14 Nov 2026) */
+  register_special_effect( 17152,   item::destiny ); /* Destiny - 0.90 PPM own hand (the author's logs, 14 Nov 2026) */
   register_special_effect( 9806,    item::phantom_blade ); /* Phantom Blade - Phantom Strike armor debuff, 2.7 PPM (the author's log) */
   register_special_effect( 144260,  item::vibroblade ); /* Vibroblade - Puncture Armor debuff, 1.4 PPM (the author's log) */
   register_special_effect( 16928,   item::annihilator ); /* Annihilator - Armor Shatter debuff x3, 1.6 PPM (the author's log) */

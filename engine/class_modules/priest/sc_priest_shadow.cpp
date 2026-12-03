@@ -157,6 +157,7 @@ struct mind_flay_insanity_t final : public mind_flay_base_t
 
     // We spell queue out of MFI.
     ability_lag = p.options.no_channel_macro_mfi ? p.world_lag : p.sim->queue_lag;
+    if ( !p.options.no_channel_macro_mfi ) apply_channel_lag = false;  // BracketSim: queue_lag 0 must not mean channel lag
   }
 
   void execute() override
