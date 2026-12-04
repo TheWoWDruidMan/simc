@@ -163,9 +163,20 @@ void enchant::initialize_item_enchant( item_t& item, std::vector<stat_pair_t>& s
           break;
         }
 
+        // BracketSim wdmg1204 (4 Dec 2026, the author's level 30 Feral logs): the permanent "+Weapon Damage" enchants - Minor,
+        // Lesser, Greater, Superior Impact and Minor, Lesser, Greater, Superior, Major Striking (and Striking, Impact) -
+        // add their BASE POINTS as weapon DPS: each point = +1 weapon DPS = +6 attack power, on a 3.6 speed Pike and a 1.8
+        // speed dagger alike (Lesser Impact 2 points +12 AP, Major Striking 3 points +18 AP on both, Superior Impact 4
+        // points +24 AP). Their tooltips (scaled k1: "0" for Lesser Impact, "5" for Major Striking) are not what the game
+        // applies, and neither was the scaled value below (0 / 3 / 2 damage).
+        static constexpr unsigned weapon_dps_enchants[] = { 241, 250, 805, 943, 963, 1896, 1897, 4723, 4745, 4746 };
+        if ( range::contains( weapon_dps_enchants, enchant.id ) )
+        {
+          value = enchant.ench_amount[ i ] * item.weapon()->swing_time.total_seconds();
+        }
         // It's possible this enchant type ignores scaling entirely, but as only a single case has been tested so far
         // (adamantite sharpening stone, item id 23529, enchant id 2713) further verification is required
-        if ( enchant.id_scaling == 0 || enchant.id_scaling == -1 )
+        else if ( enchant.id_scaling == 0 || enchant.id_scaling == -1 )
         {
           value = enchant.ench_amount[ i ];
         }
