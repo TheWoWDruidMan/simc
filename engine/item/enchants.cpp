@@ -183,7 +183,13 @@ void enchant::initialize_item_enchant( item_t& item, std::vector<stat_pair_t>& s
         // (adamantite sharpening stone, item id 23529, enchant id 2713) further verification is required
         else if ( enchant.id_scaling == 0 || enchant.id_scaling == -1 )
         {
-          value = enchant.ench_amount[ i ];
+          // BracketSim stone1204 (4 Dec 2026, the author's level 30 logs): a sharpening stone / weightstone follows the same rule as
+          // the permanent enchants above. A Survival Hunter with Adamantite Sharpening Stone (2713, 12 points) on a 3.6 s
+          // two-hander: +12 per hit (log AP +20 = 12 / 3.6 x 6, swing +104 before armour; this value gave +91 +- 12). A Feral
+          // in Cat Form, 3.6 s Pike: +72 AP = +12 weapon DPS (same gear as an earlier log, 237 -> 309; swing 614 vs 617 with
+          // points as DPS, 514 with points per hit). So a druid's weapon gets points x speed here too.
+          value = enchant.ench_amount[ i ] *
+                  ( item.player->type == DRUID ? item.weapon()->swing_time.total_seconds() : 1.0 );
         }
         else
         {
