@@ -8374,9 +8374,8 @@ void player_t::arise()
   // elixir's ready() check, so the flask has to be tested here: without it a
   // profile naming both ran with both buffs for the whole fight (27 Oct 2026,
   // a player's report: Flask of Endless Rage and Ghost Elixir together).
-  if ( ( consumables.battle_elixir || consumables.guardian_elixir ) && consumables.elixir_action &&
-       !( consumables.flask && consumables.flask->check() ) )
-    consumables.elixir_action->execute();
+  // BracketSim giftarthas1204: a battle and a guardian elixir may both be drunk; Gift of Arthas armed (consumable.cpp).
+  consumable::elixirs_on_arise( this );
 
   // Requires index-based lookup since on-arise callbacks may
   // insert new on-arise callbacks to the vector.
@@ -9616,7 +9615,16 @@ void player_t::assess_damage( school_e school, result_amount_type rt, action_sta
   if ( s->result_amount <= 0.0 )
     return;
 
+  // BracketSim giftarthas1204: Gift of Arthas - an enemy's melee that hits its drinker has a 30% chance to mark the enemy.
+  if ( gift_of_arthas_active && s->action && s->action->type == ACTION_ATTACK && s->action->player &&
+       s->action->player->is_enemy() && s->action->player->gift_of_arthas_debuff && rng().roll( 0.30 ) )
+    s->action->player->gift_of_arthas_debuff->trigger();
+
   target_mitigation( school, rt, s );
+
+  // ... and every hit a marked enemy takes deals +0.5 damage after mitigation (the author's level 30 log, used at every level).
+  if ( gift_of_arthas_debuff && gift_of_arthas_debuff->check() )
+    s->result_amount += 0.5;
 
   // store post-mitigation, pre-absorb value
   s->result_mitigated = s->result_amount;

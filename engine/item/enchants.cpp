@@ -172,7 +172,12 @@ void enchant::initialize_item_enchant( item_t& item, std::vector<stat_pair_t>& s
         static constexpr unsigned weapon_dps_enchants[] = { 241, 250, 805, 943, 963, 1896, 1897, 4723, 4745, 4746 };
         if ( range::contains( weapon_dps_enchants, enchant.id ) )
         {
-          value = enchant.ench_amount[ i ] * item.weapon()->swing_time.total_seconds();
+          // wdmg1204b (the author's level 30 Outlaw log, two daggers): on normal weapon swings the points are damage PER HIT
+          // (Major Striking: main hand +10.2 dealt, off hand +6.3 - points x speed gave +19.8 / +9.9). Only Cat and Bear
+          // Form, whose attack power comes from weapon DPS, see them as +points weapon DPS (+18 AP on a 3.6 Pike and a 1.8
+          // dagger alike), so a druid's weapon gets points x speed.
+          value = enchant.ench_amount[ i ] *
+                  ( item.player->type == DRUID ? item.weapon()->swing_time.total_seconds() : 1.0 );
         }
         // It's possible this enchant type ignores scaling entirely, but as only a single case has been tested so far
         // (adamantite sharpening stone, item id 23529, enchant id 2713) further verification is required

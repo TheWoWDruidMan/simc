@@ -83,9 +83,24 @@ const dbc_item_data_t* find_consumable( const dbc_t& dbc, std::string_view name_
 // ITEM_SUBCLASS_FLASK.  Any elixir item whose effect resolves to a stat buff
 // now works, and scales with the character's level the way a flask does.
 
+// BracketSim giftarthas1204 (4 Dec 2026, the author: "make the engine aware of battle elixir and guardian elixir because then
+// that means people can use things like ghost elixir + gift of arthas"): elixir= may name two elixirs, a battle and a
+// guardian one, joined by "/". Each game-data elixir gets its own action (slot 0, slot 1). gift_of_arthas has no game data
+// in the engine and is not an action: player_t::assess_damage runs it.
+static std::vector<std::string> dbc_elixir_names( const player_t* p )
+{
+  std::vector<std::string> out;
+  for ( const auto& n : util::string_split<std::string>( p->elixir_str, "/" ) )
+    if ( !n.empty() && !util::str_compare_ci( n, "gift_of_arthas" ) )
+      out.push_back( n );
+  return out;
+}
+
 struct elixir_base_t : public dbc_consumable_base_t
 {
   bool guardian;
+  unsigned slot = 0;    // which name in elixir= this action drinks
+  bool usable = false;  // has a buff and is not a second elixir of the same kind
 
   elixir_base_t( player_t* p, std::string_view name, std::string_view options_str = "" )
     : dbc_consumable_base_t( p, name ), guardian( false )
@@ -109,12 +124,12 @@ struct elixir_base_t : public dbc_consumable_base_t
 
   std::string consumable_default() const override
   {
-    if ( !player->elixir_str.empty() )
-    {
-      return player->elixir_str;
-    }
-
-    return {};
+    if ( player->elixir_str.empty() )
+      return {};
+    if ( util::str_compare_ci( player->elixir_str, "disabled" ) )
+      return slot == 0 ? player->elixir_str : std::string();
+    auto names = dbc_elixir_names( player );
+    return slot < names.size() ? names[ slot ] : std::string();
   }
 
   // Elixirs carry the same reverse mapping flasks do: the effect's trigger
@@ -158,16 +173,32 @@ struct elixir_base_t : public dbc_consumable_base_t
   {
     dbc_consumable_base_t::init();
 
+    // Gift of Arthas: armed once per player, its debuff made on every enemy now (buffs are made before the fight). Before
+    // the background return: with elixir=gift_of_arthas alone, slot 0 has no game-data elixir and is disabled.
+    if ( slot == 0 && sim->allow_flasks && util::str_in_str_ci( player->elixir_str, "gift_of_arthas" ) )
+    {
+      player->gift_of_arthas = true;
+      for ( auto t : sim->target_list )
+        if ( !t->gift_of_arthas_debuff )
+          t->gift_of_arthas_debuff = make_buff( t, "gift_of_arthas" )
+                                         ->set_duration( timespan_t::from_seconds( 180 ) )
+                                         ->set_max_stack( 1 );
+    }
+
     if ( background )
       return;
 
     if ( auto buff = dynamic_cast<stat_buff_t*>( consumable_buff ) )
     {
       guardian = is_guardian();
-      if ( guardian )
-        player->consumables.guardian_elixir = buff;
-      else
-        player->consumables.battle_elixir = buff;
+      auto& held = guardian ? player->consumables.guardian_elixir : player->consumables.battle_elixir;
+      if ( held )
+      {
+        sim->error( "{} names two {} elixirs; only the first is used.", player->name(), guardian ? "guardian" : "battle" );
+        return;
+      }
+      held   = buff;
+      usable = true;
     }
   }
 
@@ -190,7 +221,11 @@ struct elixir_base_t : public dbc_consumable_base_t
 
 struct elixir_t : public elixir_base_t
 {
-  elixir_t( player_t* p, std::string_view options_str = "" ) : elixir_base_t( p, "elixir", options_str ) {}
+  elixir_t( player_t* p, std::string_view options_str = "", unsigned s = 0 )
+    : elixir_base_t( p, s == 0 ? "elixir" : "elixir2", options_str )
+  {
+    slot = s;
+  }
 };
 
 // ==========================================================================
@@ -1137,5 +1172,18 @@ void create_consumeable_actions( player_t* p )
   p->consumables.flask_action = new flask_t( p );
   p->consumables.augmentation_action = new augmentation_t( p );
   p->consumables.elixir_action = new elixir_t( p );
+  p->consumables.elixir2_action = new elixir_t( p, "", 1 );
+}
+
+void elixirs_on_arise( player_t* p )
+{
+  // A flask fills both elixir slots, so it keeps out the battle elixir, the guardian elixir and Gift of Arthas.
+  bool flask_up = p->consumables.flask && p->consumables.flask->check();
+  p->gift_of_arthas_active = p->gift_of_arthas && !flask_up;
+  if ( flask_up )
+    return;
+  for ( auto a : { p->consumables.elixir_action, p->consumables.elixir2_action } )
+    if ( auto e = dynamic_cast<elixir_base_t*>( a ); e && e->usable )
+      e->execute();
 }
 }  // namespace consumable

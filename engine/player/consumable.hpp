@@ -73,4 +73,6 @@ namespace consumable
 {
 action_t* create_action( player_t*, std::string_view name, std::string_view options );
 void create_consumeable_actions( player_t* );
+// BracketSim giftarthas1204: drink the battle and/or guardian elixir at arise (not under a flask), arm Gift of Arthas.
+void elixirs_on_arise( player_t* );
 }  // namespace consumable

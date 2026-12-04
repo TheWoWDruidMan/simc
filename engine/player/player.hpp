@@ -622,7 +622,14 @@ struct player_t : public actor_t
     action_t* food_action;
     action_t* augmentation_action;
     action_t* elixir_action;
+    action_t* elixir2_action;  // BracketSim giftarthas1204: the second of a battle + guardian elixir pair
   } consumables;
+
+  // BracketSim giftarthas1204 (4 Dec 2026): Gift of Arthas, a guardian elixir. gift_of_arthas = named in elixir=;
+  // _active = drunk this iteration (not under a flask); _debuff = on an enemy, the "+0.5 damage taken" its melee earned.
+  bool gift_of_arthas = false;
+  bool gift_of_arthas_active = false;
+  buff_t* gift_of_arthas_debuff = nullptr;
 
   struct buffs_t
   {
