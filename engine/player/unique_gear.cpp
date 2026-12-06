@@ -444,6 +444,13 @@ struct chance_on_hit_cb_t : public dbc_proc_callback_t
      * effect now rolls a PPM rate at 1.0 s on an auto attack and at the equipped weapon's own speed on an ability; a weapon
      * item or enchant whose chance is set from its weapon's speed rolls that chance on an ability and that chance x 1.0 /
      * speed on an auto attack. Bear form is not measured and is unchanged.
+     * WEAPON ITEMS CORRECTED (6 Dec 2026, a player's level 30 Feral log via the author, WarcraftLogs mLRkpJD6jzPQcBKy, 300 s
+     * dummy, The Jackhammer known by its proc 13533): the rule above was MEASURED on a trinket (Dragonspine) and applied to
+     * weapon items by analogy. The Jackhammer procs 4 / 385 cat auto attacks and 3 / 174 Shred, Rake and Ferocious Bite
+     * hits - the paw's 1.0 s (1.67%) on every hit, not its own 3.6 s (6.0%) on abilities (10.4 expected, p ~0.006); game
+     * uptime 20.4% where this rolled 50.0%. Same fight, Dragonspine still procs from abilities at the weapon's speed. So a
+     * weapon ITEM's own effect (source item, on a weapon) now rolls every cat hit as a 1.0 s swing; trinkets keep the rule
+     * above; weapon enchants (Crusader, Landslide) are not measured in Cat Form and keep it too.
      */
     if ( chance_on_hit_item && listener->type == DRUID && state && state->action && !rppm )
     {
@@ -456,7 +463,9 @@ struct chance_on_hit_cb_t : public dbc_proc_callback_t
       const double speed = mh.parsed.data.delay > 0 ? mh.parsed.data.delay / 1000.0 : 0.0;
       if ( cat_form && cat_form->check() && speed > 0 && ( ppm > 0 || ( hand && proc_chance > 0 ) ) )
       {
-        const bool swing        = state->action == listener->main_hand_attack;
+        // A weapon item's own effect rolls every cat hit at the paw's 1.0 s (6 Dec 2026, above).
+        const bool weapon_item  = hand && effect.source == SPECIAL_EFFECT_SOURCE_ITEM;
+        const bool swing        = weapon_item || state->action == listener->main_hand_attack;
         const double old_chance = proc_chance;
         const double old_ppm    = ppm;
         if ( ppm > 0 )
