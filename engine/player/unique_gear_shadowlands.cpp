@@ -2822,7 +2822,9 @@ void reactive_defense_matrix( special_effect_t& effect )
 
     void absorb_used( double amount, player_t* attacker ) override
     {
-      if ( attacker )
+      // BracketSim 7 Dec 2026: reflect only at an enemy. Self-damage (Hungering Shadowflame) has the player as its
+      // "attacker"; the reflect then hit the player and Guardian's Moonless Night stopped the sim (70 Guardian refresh).
+      if ( attacker && attacker->is_enemy() )
         damage_action->execute_on_target( attacker, amount );
     }
   };
