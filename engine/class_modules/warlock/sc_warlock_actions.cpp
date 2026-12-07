@@ -2533,14 +2533,8 @@ using namespace helpers;
         affected_by.deaths_embrace = p->talents.deaths_embrace.ok();
       }
 
-      // BracketSim legacy compatibility: Focused Malignancy (conduit 202).
-      double composite_target_multiplier( player_t* t ) const override
-      {
-        double m = warlock_spell_t::composite_target_multiplier( t );
-        if ( p()->legacy_conduits.has( 202 ) && td( t )->dots.unstable_affliction->is_ticking() )
-          m *= 1.0 + p()->legacy_conduits.percent( 202 );
-        return m;
-      }
+      // BracketSim legacy (7 Dec 2026, rapture1207): Focused Malignancy (conduit 202) gives nothing - it is a Malefic
+      // Rapture conduit and a player's logs show the extra UA tick at exactly 30% of the UA tick with it socketed.
 
       void impact( action_state_t* s ) override
       {
@@ -2698,9 +2692,8 @@ using namespace helpers;
 
       warlock_spell_t::execute();
 
-      // BracketSim legacy compatibility: Malefic Wrath (7031) - Malefic Rapture's stack now comes from Malefic Grasp.
-      if ( p()->shadowlands_legacy.malefic_wrath )
-        p()->buffs.legacy_malefic_wrath->trigger();
+      // BracketSim legacy (7 Dec 2026, rapture1207): Malefic Wrath (7031) is NOT fed from Malefic Grasp any more - it
+      // procs from Malefic Rapture, which Midnight no longer has (the author: turn it off), so its buff never rises.
 
       if ( soul_harvester() && p()->buffs.nightfall->check() )
       {
@@ -2753,9 +2746,8 @@ using namespace helpers;
     {
       double m = warlock_spell_t::composite_target_multiplier( t );
 
-      // BracketSim legacy compatibility: Focused Malignancy (conduit 202) - more against a target with Unstable Affliction.
-      if ( p()->legacy_conduits.has( 202 ) && td( t )->dots.unstable_affliction->is_ticking() )
-        m *= 1.0 + p()->legacy_conduits.percent( 202 );
+      // BracketSim legacy (7 Dec 2026, rapture1207): Focused Malignancy (conduit 202) gives nothing in game - a player's
+      // dummy logs: Malefic Grasp +10.0% with only UA up = the Withering Bolt talent alone (the conduit would add 15%).
 
       // NOTE: 2026-08-21 Malefic Grasp is affected by Withering Bolt
       if ( p()->talents.withering_bolt.ok() )
