@@ -16896,8 +16896,16 @@ void death_knight_t::spell_lookups()
   // Diseases
   spell.blood_plague = conditional_spell_lookup(
       spec.blood_death_knight->ok() || talent.unholy.superstrain.ok() || shadowlands_legacy.superstrain, 55078 );
+  /*
+   * BracketSim: Wither Away makes Exterminate apply Frost Fever for Frost (exterminate_aoe_t builds the
+   * frost_fever action), and the game applies it without Howling Blast. Gated on Howling Blast alone, a
+   * Frost Deathbringer without Howling Blast built frost_fever on spell id 0 and the whole run stopped:
+   * "could not find spell data for Action 'frost_fever' (0)" (7 Dec 2026, 80 Frost list refresh).
+   */
   spell.frost_fever = conditional_spell_lookup(
-      talent.frost.howling_blast.ok() || talent.unholy.superstrain.ok() || shadowlands_legacy.superstrain, 55095 );
+      talent.frost.howling_blast.ok() || talent.unholy.superstrain.ok() || shadowlands_legacy.superstrain ||
+          ( specialization() == DEATH_KNIGHT_FROST && talent.deathbringer.wither_away.ok() ),
+      55095 );
   spell.virulent_plague = conditional_spell_lookup(
       talent.unholy.outbreak.ok() || shadowlands_legacy.superstrain, 191587 );
 
