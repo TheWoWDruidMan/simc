@@ -1071,6 +1071,26 @@ void enchants::meta_gem_effect( special_effect_t& effect )
   effect.player->parse_passive_item_effect( effect.driver () );
 }
 
+/*
+ * BracketSim tempus1208 (8 Dec 2026, the author's level 70 Affliction log: Tempus Repit twice in a 145 s dummy pull, the sim
+ * never). Sinister Primal Diamond (gem 95347, enchant 5033): driver 137592 "Haste Trigger" carries the rate (1.35 RPPM
+ * with per-spec modifiers, 3 s cooldown) and triggers 137590 Tempus Repit, "Increases your haste by 30% for 10 sec". Its
+ * aura is Modify Spell Speed% (65), which the generic builder cannot turn into a buff ("No constructible buff or
+ * action"), so the gem simulated as its Crit alone. The buff is a percent haste buff, the driver keeps its own rate,
+ * flags and cooldown.
+ */
+static void sinister_primal_diamond( special_effect_t& effect )
+{
+  const spell_data_t* tempus = effect.player->find_spell( 137590 );
+  buff_t* b = buff_t::find( effect.player, "tempus_repit" );
+  if ( !b )
+    b = make_buff( effect.player, "tempus_repit", tempus )
+            ->set_default_value( tempus->effectN( 1 ).percent() )
+            ->set_pct_buff_type( STAT_PCT_BUFF_HASTE );
+  effect.custom_buff = b;
+  new dbc_proc_callback_t( effect.player, effect );
+}
+
 // Profession perks =========================================================
 
 struct engineering_effect_t : public action_t
@@ -2643,6 +2663,23 @@ static void the_lightning_capacitor( special_effect_t& effect )
 static void thunder_capacitor( special_effect_t& effect )
 {
   capacitor_effect( effect, "thunder_capacitor", "thunder_charge", 54843 );
+}
+
+/*
+ * BracketSim tempus1208 (8 Dec 2026): Capacitive Primal Diamond (gem 95346, enchant 5032). Driver 137595 "Lightning Strike
+ * Charges Trigger" carries the rate (19.27 RPPM, haste, per-spec modifiers) and the flags (white and yellow melee and
+ * ranged) but no trigger, so the generic builder made nothing ("No constructible buff or action") and the gem simulated
+ * as its stat alone. From the data: each proc adds a Capacitance charge (137596, 5 stacks, 60 s); at 5 they release a
+ * Lightning Strike (137597, Nature, AP coefficient 1.5) on the target. The driver keeps its own rate and flags.
+ */
+static void capacitive_primal_diamond( special_effect_t& effect )
+{
+  effect.name_str = "capacitive_primal_diamond";
+  auto charges = buff_t::find( effect.player, "capacitance" );
+  if ( !charges )
+    charges = make_buff( effect.player, "capacitance", effect.player->find_spell( 137596 ) );
+  auto strike = create_proc_action<generic_proc_t>( "lightning_strike_capacitive", effect, effect.player->find_spell( 137597 ) );
+  new lightning_capacitor_cb_t( effect, charges, strike );
 }
 
 /*
@@ -11468,6 +11505,8 @@ void unique_gear::register_special_effects()
    * Enchants
    */
   register_special_effect( { 44797, 55275, 55344 }, enchants::meta_gem_effect, false, true );
+  register_special_effect( 137592, sinister_primal_diamond ); /* Sinister Primal Diamond - Tempus Repit (tempus1208) */
+  register_special_effect( 137595, capacitive_primal_diamond ); /* Capacitive Primal Diamond - Lightning Strike (tempus1208) */
 
   /* The Burning Crusade */
   register_special_effect(  28093, "1PPM"                               ); /* Mongoose */
