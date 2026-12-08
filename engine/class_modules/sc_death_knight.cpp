@@ -18583,16 +18583,31 @@ void death_knight_t::schedule_ready( timespan_t delta_time, bool waiting )
 
 void death_knight_t::assess_damage( school_e school, result_amount_type type, action_state_t* s )
 {
+  // Blood Shield exists only for Blood (null for Frost/Unholy): read it only with the talent (8 Dec 2026, regress crash).
+  const bool blood_shield_before = talent.blood.bloody_reflection.ok() && buffs.blood_shield && buffs.blood_shield->up();
+
   parse_player_effects_t::assess_damage( school, type, s );
 
   // As of Mar 19 2026 bloody reflection only reflects if blood shield isn't consumed by the hit.
   // Consumption of the absorb will happen in the parent call to assess_damage, so if it is still up
   // at this point, then we can trigger the reflect
-  if ( talent.blood.bloody_reflection.ok() && cooldown.bloody_reflection_icd->up() &&
-        buffs.blood_shield->up() && s->result_type == result_amount_type::DMG_DIRECT )
+  // BracketSim (8 Dec 2026, two player raid logs; knowledge/engine-data/bloody-reflection-logs.md): the hit that USES UP
+  // Blood Shield reflects too, whatever the damage kind (periodic as well) and without checking the 500 ms cooldown
+  // (115/115 such hits reflected, 77/77 within 250 ms of the previous reflect). Every reflect goes back to the attacker
+  // (the talent text); a hit the Death Knight dealt itself reflects onto the Death Knight, so no enemy damage then (only
+  // an enemy attacker is hit: lessons/engine-porting 7 Dec, Reactive Defense Matrix).
+  if ( talent.blood.bloody_reflection.ok() )
   {
-    background_actions.bloody_reflection->execute_on_target( target );
-    cooldown.bloody_reflection_icd->start();
+    bool shield_used_up = blood_shield_before && !buffs.blood_shield->up();
+    bool shield_kept    = cooldown.bloody_reflection_icd->up() && buffs.blood_shield->up() &&
+                          s->result_type == result_amount_type::DMG_DIRECT;
+    if ( shield_used_up || shield_kept )
+    {
+      player_t* attacker = s->action ? s->action->player : target;
+      if ( attacker && attacker->is_enemy() && !attacker->is_sleeping() )
+        background_actions.bloody_reflection->execute_on_target( attacker );
+      cooldown.bloody_reflection_icd->start();
+    }
   }
 
   if ( specialization() == DEATH_KNIGHT_BLOOD && s->result == RESULT_PARRY )
