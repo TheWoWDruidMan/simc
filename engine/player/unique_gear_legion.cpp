@@ -3595,8 +3595,21 @@ struct bough_of_corruption_driver_t : public dbc_proc_callback_t
     return new poisoned_dreams_t( { target, listener }, eff, eff->trigger(), damage );
   }
 
+  // BracketSim 8 Dec 2026: Poisoned Dreams goes only on an enemy. The player's own periodic damage (Brewmaster
+  // Stagger) put it on the player, and every Poisoned Dreams hit then landed on the player - 13.95% of the 50
+  // Brewmaster list's "DPS" was damage to itself (the author: "bough of corruption trinkets seems sus on 50 brewmaster").
+  // Checked before the proc roll, so a self-tick never uses up the proc's RPPM/20 s cooldown either.
+  void trigger( const proc_data_t& data, player_t* t, action_state_t* s, proc_trigger_type_e type ) override
+  {
+    if ( !t || !t->is_enemy() )
+      return;
+    dbc_proc_callback_t::trigger( data, t, s, type );
+  }
+
   void execute( const spell_data_t*, player_t* t, action_state_t* ) override
   {
+    if ( !t || !t->is_enemy() )
+      return;
     get_debuff( t )->trigger();
   }
 };
