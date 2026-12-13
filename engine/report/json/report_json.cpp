@@ -838,6 +838,8 @@ void to_json( JsonOutput& arr, const ::report::json::report_configuration_t& rep
   root[ "specialization" ] = util::specialization_string( p.specialization() );
   root[ "profile_source" ] = util::profile_source_string( p.profile_source_ );
   root[ "talents" ] = p.talents_str;
+  if ( !p.talents_requested_str.empty() )
+    root[ "talents_requested" ] = p.talents_requested_str;
   root[ "party" ] = p.party;
   root[ "ready_type" ] = p.ready_type;
   root[ "bugs" ] = p.bugs;

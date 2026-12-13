@@ -14640,7 +14640,9 @@ void shaman_t::create_buffs()
   // Restoration
   //
   buff.spiritwalkers_grace =
-      make_buff( this, "spiritwalkers_grace", find_specialization_spell( "Spiritwalker's Grace" ) )
+      // BracketSim (13 Dec 2026, deep audit M-04): Spiritwalker's Grace is a class talent, not a spec spell - the spec
+      // lookup found nothing, so the cast never gave the buff (2.5 casts a fight in LightMovement, never up).
+      make_buff( this, "spiritwalkers_grace", talent.spiritwalkers_grace.spell() )
           ->set_cooldown( timespan_t::zero() );
   buff.tidal_waves =
       make_buff( this, "tidal_waves", spec.tidal_waves->ok() ? find_spell( 53390 ) : spell_data_t::not_found() );
@@ -15541,7 +15543,21 @@ void shaman_t::moving()
   }
   else
   {
-    halt();
+    // BracketSim (13 Dec 2026, deep audit M-04): below 85 a movement stopped every cast, but a shaman who took the
+    // Spiritwalker's Grace talent presses it mid-cast at any level, as above. Without the talent: halt, as before.
+    action_t* swg = talent.spiritwalkers_grace.ok() ? find_action( "spiritwalkers_grace" ) : nullptr;
+    if ( swg && executing && swg->ready() &&
+         ( ( executing->id == 51505 ) || ( executing->id == 421 ) || ( executing->id == 403 ) ) )
+    {
+      if ( sim->log )
+        sim->out_log.printf( "%s spiritwalkers_grace during spell cast, next cast (%s) should finish", name(),
+                             executing->name() );
+      swg->execute();
+    }
+    else
+    {
+      halt();
+    }
   }
 }
 

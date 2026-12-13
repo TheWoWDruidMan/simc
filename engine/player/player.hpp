@@ -187,6 +187,9 @@ struct player_t : public actor_t
   std::string race_str, professions_str, position_str;
   std::string class_talents_str, spec_talents_str, hero_talents_str;
   std::string omnium_talents_str;
+  // BracketSim (13 Dec 2026, deep audit M-06): the talent string as given, when the level rules dropped picks from it
+  // (hero below 71, apex below 81); talents_str is then the build that ran.
+  std::string talents_requested_str;
   // Specify in-game time of day to determine Night Elf racial
   enum timeofday_e { NIGHT_TIME, DAY_TIME, } timeofday;
   // Specify which loa Zandalari has chosen to determine racial
@@ -1195,6 +1198,7 @@ public:
   const spell_data_t* find_spell( util::string_view name, specialization_e s = SPEC_NONE ) const;
   const spell_data_t* find_spell( unsigned int id, specialization_e s ) const;
   const spell_data_t* find_spell( unsigned int id ) const;
+  bool taken_talent_spell( unsigned int id ) const;
 
   pet_t*      find_pet( util::string_view name ) const;
   item_t*     find_item_by_name( util::string_view name );

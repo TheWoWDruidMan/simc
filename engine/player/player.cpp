@@ -3628,6 +3628,22 @@ void player_t::init_talents()
   // BRACKETSIM (13 Nov 2026): no hero talents below level 71 (the game opens them at 71). Drop the hero picks, the
   // hero-tree choice and the active hero tree, so neither talent effects nor hero_tree.* rotation checks see them (with
   // only the talents zeroed, a level 30 Frost DK with Deathbringer picks followed the Deathbringer rotation: -1.3%).
+  // M-06 (13 Dec 2026): does the string carry a pick the two rules below drop? Only ranks above a node's free rank count
+  // (the hash's "purchased"): every character below 71 has the free hero nodes and below 81 the free apex rank, and
+  // counting those marked every low-level talent string as changed.
+  const bool level_rules_drop_picks = std::any_of( player_traits.begin(), player_traits.end(), [ this ]( const auto& t ) {
+    const auto tree  = std::get<0>( t );
+    const auto trait = trait_data_t::find( std::get<1>( t ), is_ptr() );
+    if ( !trait )
+      return false;
+    const unsigned free_rank = trait_data_t::is_granted( trait, specialization() ) ? 1U : 0U;
+    if ( std::get<2>( t ) <= free_rank )
+      return false;
+    if ( true_level < 71 && ( tree == talent_tree::HERO || tree == talent_tree::SELECTION ) )
+      return true;
+    return true_level < 81 && trait->node_type == NODE_TIERED &&
+           static_cast<talent_tree>( trait->tree_index ) == talent_tree::SPECIALIZATION;
+  } );
   if ( true_level < 71 )
   {
     range::erase_remove( player_traits, []( const auto& t ) {
@@ -3647,6 +3663,16 @@ void player_t::init_talents()
       return trait && trait->node_type == NODE_TIERED &&
              static_cast<talent_tree>( trait->tree_index ) == talent_tree::SPECIALIZATION;
     } );
+  }
+
+  // BRACKETSIM (13 Dec 2026, deep audit M-06): the report, the JSON and the saved profile showed the talent string as
+  // given while the picks above were dropped - a level 60 report listed a hero tree it never ran. talents_str is now
+  // the build that ran (re-running it gives the same result: the dropped picks did nothing at this level); the string
+  // as given is kept in talents_requested_str (JSON "talents_requested", a comment in the saved profile).
+  if ( level_rules_drop_picks && !talents_str.empty() )
+  {
+    talents_requested_str = talents_str;
+    talents_str = generate_traits_hash( this );
   }
 
   // Generate talent effect overrides based on parsed trait information
@@ -12685,7 +12711,10 @@ void player_t::replace_spells()
   }
 }
 
-static player_talent_t create_talent_obj( const player_t* player, const trait_data_t* trait )
+// The rank the player has in a trait after the level rules (0 = not taken). Split out of create_talent_obj (13 Dec 2026):
+// player_t::find_spell asks it, and a player_talent_t's constructor calls find_spell - asking through create_talent_obj
+// recursed until the stack ran out.
+static unsigned taken_talent_rank( const player_t* player, const trait_data_t* trait )
 {
   auto it = range::find_if( player->player_traits, [ trait ]( const auto& entry ) {
     return std::get<1>( entry ) == trait->id_trait_node_entry;
@@ -12715,6 +12744,13 @@ static player_talent_t create_talent_obj( const player_t* player, const trait_da
   {
     rank = 0U;
   }
+
+  return rank;
+}
+
+static player_talent_t create_talent_obj( const player_t* player, const trait_data_t* trait )
+{
+  const unsigned rank = taken_talent_rank( player, trait );
 
   if ( !rank )
   {
@@ -13032,6 +13068,20 @@ const spell_data_t* player_t::find_class_spell( util::string_view name, speciali
         return dbc::find_spell( this, spell );
       }
     }
+    else
+    {
+      // BracketSim (13 Dec 2026, deep audit M-05): abilities that became talents (Mind Freeze, Rebuke, ...) are no longer
+      // class abilities in the data, so their actions resolved no spell. The taken talent of that name teaches it.
+      for ( auto tree : { talent_tree::CLASS, talent_tree::SPECIALIZATION } )
+      {
+        auto talent = find_talent_spell( tree, name );
+        if ( talent.ok() && talent.rank() > 0 )
+        {
+          sim->print_debug( "BRACKETSIM_CLASS_SPELL_FROM_TALENT {} '{}' {}", *this, name, talent.spell()->id() );
+          return talent.spell();
+        }
+      }
+    }
   }
 
   return spell_data_t::not_found();
@@ -13105,9 +13155,35 @@ const spell_data_t* player_t::find_spell( unsigned int id ) const
     {
       return spell;
     }
+
+    // BracketSim (13 Dec 2026, deep audit M-01): a TAKEN talent's spell is the player's at any level (talent.cpp, 3 Oct),
+    // but a buff built from the same spell id here came back empty below the spell's level: a level 38 Protection
+    // Paladin cast Ardent Defender (31850, level 42 in the data) and got no buff, Guardian of Ancient Kings (86659) the
+    // same below 39. Only the exact spell of a class or spec talent the player has taken; max_aura_level still applies.
+    if ( spell->id() && as<int>( spell->level() ) > true_level &&
+         ( spell->max_aura_level() == 0 || as<int>( spell->max_aura_level() ) >= true_level ) &&
+         taken_talent_spell( id ) )
+    {
+      sim->print_debug( "BRACKETSIM_TALENT_SPELL_ABOVE_LEVEL {} {} '{}' spell_level={} player_level={}", *this, id,
+                        spell->name_cstr(), spell->level(), true_level );
+      return spell;
+    }
   }
 
   return spell_data_t::not_found();
+}
+
+bool player_t::taken_talent_spell( unsigned int id ) const
+{
+  for ( auto tree : { talent_tree::CLASS, talent_tree::SPECIALIZATION } )
+  {
+    for ( const auto* trait : trait_data_t::find_by_spell( tree, id, util::class_id( type ), _spec, dbc->ptr ) )
+    {
+      if ( taken_talent_rank( this, trait ) > 0 )
+        return true;
+    }
+  }
+  return false;
 }
 
 const spell_data_t* player_t::find_spell( unsigned int id, specialization_e s ) const
@@ -14318,6 +14394,12 @@ std::string player_t::create_profile( save_e stype )
 
   if ( stype & SAVE_TALENTS )
   {
+    if ( !talents_requested_str.empty() )
+    {
+      profile_str += "# talents as given (picks above dropped for level " + util::to_string( true_level ) + "): " +
+                     talents_requested_str + term;
+    }
+
     if ( !talents_str.empty() )
     {
       profile_str += "talents=" + talents_str + term;
