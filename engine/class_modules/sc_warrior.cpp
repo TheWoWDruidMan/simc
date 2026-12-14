@@ -1006,6 +1006,7 @@ public:
   action_t* legacy_vop_bladestorm = nullptr;  // BracketSim legacy: Vision of Perfection's Bladestorm (Arms)
   action_t* legacy_signet_storm = nullptr;    // BracketSim legacy: Signet of Tormented Kings' short Bladestorm/Ravager
   void init_spells() override;
+  std::unique_ptr<expr_t> create_expression( util::string_view name ) override;
   void init_items() override;
   void init_base_stats() override;
   void init_scaling() override;
@@ -8424,6 +8425,22 @@ struct warrior_proc_callback_t : public dbc_proc_callback_t
 }  // UNNAMED NAMESPACE
 
 // warrior_t::create_action  ================================================
+
+// BracketSim legacy (14 Dec 2026, dndexpr1214): a Venthyr's Condemn is built under Execute's name (it replaces
+// Execute - create_action "execute" / "condemn"), so action.condemn.<x> found no action and the sim refused the whole
+// APL ("No expression found"). Read the Execute action for it. Only reached when no action carries the name itself
+// (action_t::create_expression falls through to the player).
+std::unique_ptr<expr_t> warrior_t::create_expression( util::string_view name )
+{
+  auto splits = util::string_split<util::string_view>( name, "." );
+  if ( splits.size() == 3 && util::str_compare_ci( splits[ 0 ], "action" ) &&
+       util::str_compare_ci( splits[ 1 ], "condemn" ) && legacy_covenant.condemn->ok() )
+  {
+    if ( auto a = find_action( "execute" ) )
+      return a->create_expression( splits[ 2 ] );
+  }
+  return parse_player_effects_t::create_expression( name );
+}
 
 action_t* warrior_t::create_action( util::string_view name, util::string_view options_str )
 {
