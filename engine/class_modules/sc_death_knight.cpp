@@ -16143,6 +16143,18 @@ std::unique_ptr<expr_t> death_knight_t::create_expression( std::string_view name
     }
   }
 
+  // BracketSim legacy (14 Dec 2026, player report): a Night Fae's Death and Decay button builds the action
+  // "deaths_due" (legacy_deaths_due_t), so action.death_and_decay.<x> found no action and the sim refused the APL
+  // ("No expression found"). Read Death's Due for it, as Shadowlands' any_dnd did; any_dnd / dnd_any read the same
+  // Death and Decay action. Only reached when no action carries the name itself (action_t::create_expression).
+  if ( splits.size() == 3 && util::str_compare_ci( splits[ 0 ], "action" ) &&
+       ( util::str_compare_ci( splits[ 1 ], "death_and_decay" ) || util::str_compare_ci( splits[ 1 ], "any_dnd" ) ||
+         util::str_compare_ci( splits[ 1 ], "dnd_any" ) ) )
+  {
+    if ( auto a = find_action( legacy_covenant.deaths_due->ok() ? "deaths_due" : "death_and_decay" ) )
+      return a->create_expression( splits[ 2 ] );
+  }
+
   return player_t::create_expression( name_str );
 }
 
