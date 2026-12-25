@@ -1,4 +1,4 @@
-SimulationCraft 1210-01 for World of Warcraft 12.1.7.71263 Live
+SimulationCraft 1210-01 for World of Warcraft 12.1.7.71586 Live
 Name             : Block (desc=Passive) (id=107) [Passive] 
 Class            : Warrior, Paladin, Shaman
 School           : Physical
@@ -30,7 +30,7 @@ Attributes       : Not Shapeshifted (16), No Reflection (39), Taps immediately (
 Effects          :
 #1 (id=149)      : Dispel (38)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 1 | Target: Targeted Enemy (6)
-Description      : Purges the enemy target, removing $m1 beneficial Magic $leffect:effects;.$?(s147762&s51530)
+Description      : Purges the enemy target, removing $m1 beneficial Magic $leffect:effects;.$?(s147762&s51530)
 [ Successfully purging a target grants a stack of Maelstrom Weapon.][]
 
 Name             : Earth Shield (id=379) [Spell Family (11)] 
@@ -87,11 +87,11 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 0x7f | Target: Targeted Ally (21)
                    Affected School(s): All
                    Modified By: Earthen Harmony (382020 effect#3)
-Description      : Protects the target with an earthen shield, increasing your healing on them by $s1% and healing them for ${$379s1*(1+$s1/100)} when they take damage. This heal can only occur once every $?a462454[${$proccooldown+($462454s2/1000)}.1][$proccooldown] sec. $?a1217622[Lasts $d][Maximum $u charges].
-
+Description      : Protects the target with an earthen shield, increasing your healing on them by $s1% and healing them for ${$379s1*(1+$s1/100)} when they take damage. This heal can only occur once every $?a462454[${$proccooldown+($462454s2/1000)}.1][$proccooldown] sec. $?a1217622[Lasts $d][Maximum $u charges].
+
 $?s383010[Earth Shield can only be placed on the Shaman and one other target at a time. The Shaman can have up to two Elemental Shields active on them.][Earth Shield can only be placed on one target at a time. Only one Elemental Shield can be active on the Shaman.]
-Tooltip          : $?$w3!=0[Damage taken reduced by $w3%.
-
+Tooltip          : $?$w3!=0[Damage taken reduced by $w3%.
+
 ][]Heals for ${$w2*(1+$w1/100)} upon taking damage.
 
 Name             : Chain Heal (id=1064) [Spell Family (11)] 
@@ -148,7 +148,8 @@ Effects          :
 #1 (id=736)      : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Radius: 8 yards | Target: at Area (87)
 #2 (id=276084)   : Summon Guardian (28)
-                   Base Value: 2 | Scaled Value: 2 | Misc Value: 2630 | Misc Value 2: 3400 | Target: at Area (87)
+                   Base Value: 2 | Scaled Value: 2 | Summon NPC ID: 2630 | Summon Properties ID: 3400 | Control Type: Guardian (1) | Slot: Unknown(-1) | Target: at Area (87)
+                   Summon Flags: Help When Summoned (1), Despawn On Summoner Death (3), Don't Snap Sessile To Ground (20)
 Description      : Summons a totem at the target location for $d that slows the movement speed of enemies within $3600A1 yards by $3600s1%.
 
 Name             : Ghost Wolf (id=2645) [Spell Family (11)] 
@@ -181,7 +182,7 @@ Effects          :
 #6 (id=1052997)  : Apply Aura (6) | Shapeshift (36)
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Misc Value: 48 | Misc Value 2: 6 | Target: Self (1)
 Description      : Turn into a Ghost Wolf, increasing movement speed by $?s382215[${$s2+$382216s1}][$s2]% and preventing movement speed from being reduced below $s3%.
-Tooltip          : Increases movement speed by $?s382215[${$382216s1+$w2}][$w2]%.$?$w3!=0[
+Tooltip          : Increases movement speed by $?s382215[${$382216s1+$w2}][$w2]%.$?$w3!=0[
 Less hindered by effects that reduce movement speed.][]
 
 Name             : Earthbind (id=3600) [Spell Family (11)] 
@@ -248,13 +249,14 @@ Family Flags     : 6, 15, 29
 Attributes       : Is Ability (4), Not Shapeshifted (16), No Aura Icon (60), Can Be Multi Cast (229), Allow While Banished Aura State (299), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=1925)     : Summon Guardian (28)
-                   Base Value: 5 | Scaled Value: 5 | Misc Value: 3527 | Misc Value 2: 3402 | Target: Back Right of Self (42)
-Description      : Summons a totem at your feet for $d that heals $?s147074[two injured party or raid members][an injured party or raid member] within $52042A1 yards for $52042s1 every $5672t1 sec.
-
+                   Base Value: 5 | Scaled Value: 5 | Summon NPC ID: 3527 | Summon Properties ID: 3402 | Control Type: Guardian (1) | Slot: Unknown(-1) | Target: Back Right of Self (42)
+                   Summon Flags: Help When Summoned (1), Don't Snap Sessile To Ground (20)
+Description      : Summons a totem at your feet for $d that heals $?s147074[two injured party or raid members][an injured party or raid member] within $52042A1 yards for $52042s1 every $5672t1 sec.
+
 If you already know $?s157153[$@spellname157153][$@spellname5394], instead gain $392915s1 additional $Lcharge:charges; of $?s157153[$@spellname157153][$@spellname5394].
-Variables        : $purification=$?s16213[${1.95}][${1.0}]
-$soothe=$?s16205[${1.50}]?s16187[${1.25}][${1.0}]
-$rushing=$?s147074[${1.15}][${1.0}]
+Variables        : $purification=$?s16213[${1.95}][${1.0}]
+$soothe=$?s16205[${1.50}]?s16187[${1.25}][${1.0}]
+$rushing=$?s147074[${1.15}][${1.0}]
 $bonus=${$<purification>*$<soothe>*$<rushing>*(1+$@versadmg)}
 
 Name             : Healing Stream (id=5672) [Spell Family (11)] 
@@ -329,8 +331,8 @@ Effects          :
 #1 (id=3235)     : Direct Heal (10)
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | SP Coefficient: 11 | Target: Targeted Ally (21)
                    Modified By: Devout Spirit (319919 effect#1)
-Description      : A quick surge of healing energy that restores $s1 of a friendly target's health.$?a410673[
-
+Description      : A quick surge of healing energy that restores $s1 of a friendly target's health.$?a410673[
+
 |cFFFFFFFFConsumes Stormweaver for increased cast speed and healing.|r][]
 
 Name             : Earth Shock (id=8042) [Spell Family (11)] 
@@ -351,8 +353,8 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), Allow Class Abilit
 Effects          :
 #1 (id=3248)     : School Damage (2): nature
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | SP Coefficient: 7.90005 | PvP Coefficient: 0.916 | Target: Targeted Enemy (6)
-Description      : Instantly shocks the target with concussive force, causing $s1 Nature damage.$?a190493[
-
+Description      : Instantly shocks the target with concussive force, causing $s1 Nature damage.$?a190493[
+
 Earth Shock will consume all stacks of Fulmination to deal extra Nature damage to your target.][]
 
 Name             : Tremor Totem (id=8143) [Spell Family (11)] 
@@ -375,7 +377,8 @@ Family Flags     : 15, 29, 57
 Attributes       : Is Ability (4), Not Shapeshifted (16), No Aura Icon (60), No Aura Log (202), Can Be Multi Cast (229), Ignore Totem Requirements for Casting (293), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=3317)     : Summon Guardian (28)
-                   Base Value: 5 | Scaled Value: 5 | Misc Value: 5913 | Misc Value 2: 3406 | Target: Front Left of Self (44)
+                   Base Value: 5 | Scaled Value: 5 | Summon NPC ID: 5913 | Summon Properties ID: 3406 | Control Type: Guardian (1) | Slot: Unknown(-1) | Target: Front Left of Self (44)
+                   Summon Flags: Help When Summoned (1), Despawn On Summoner Death (3), Don't Snap Sessile To Ground (20)
 Description      : Summons a totem at your feet that shakes the ground around it for $d, removing Fear, Charm and Sleep effects from party and raid members within $8146a1 yards.
 
 Name             : Tremor Totem Effect (id=8146) [Spell Family (11)] 
@@ -453,8 +456,8 @@ Effects          :
 #1 (id=7980)     : Apply Aura (6) | Dummy (4)
                    Base Value: 100 | Scaled Value: 100 | Target: Self (1)
 Description      : Your direct heal criticals refund a percentage of your maximum mana: $<healingwave>% from Healing Wave, $<riptide>% from Riptide, and $<chainheal>% from Chain Heal.
-Variables        : $healingwave=${$m1/100*0.8}.2
-$riptide=${$m1/100*0.48}.2
+Variables        : $healingwave=${$m1/100*0.8}.2
+$riptide=${$m1/100*0.48}.2
 $chainheal=${$m1/100*0.2}.2
 
 Name             : Stormstrike (id=17364) [Spell Family (11)] 
@@ -488,8 +491,8 @@ Effects          :
 #4 (id=1160049)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 400 | Target: Self (1)
                    Modified By: Elemental Assault (210853 effect#3)
-Description      : Energizes both your weapons with lightning and delivers a massive blow to your target, dealing a total of ${$32175sw1+$32176sw1} Physical damage.$?s210853[
-
+Description      : Energizes both your weapons with lightning and delivers a massive blow to your target, dealing a total of ${$32175sw1+$32176sw1} Physical damage.$?s210853[
+
 Stormstrike has a $s4% chance to generate $210853m2 $Lstack:stacks; of Maelstrom Weapon.][]
 
 Name             : Reincarnation (desc=Passive) (id=20608) [Spell Family (11), Passive] 
@@ -511,8 +514,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #2 (id=332743)   : Apply Aura (6) | Dummy (4)
                    Base Value: 30 | Scaled Value: 30
-Description      : Allows you to resurrect yourself upon death with $21169s1% health and mana. This effect can occur only once every $s2 minutes.$?a381689[
-
+Description      : Allows you to resurrect yourself upon death with $21169s1% health and mana. This effect can occur only once every $s2 minutes.$?a381689[
+
 While you are at full health, Reincarnation cools down $381689s2% faster.][]
 
 Name             : Energized Shield (id=24499) [Spell Family (11)] 
@@ -545,7 +548,8 @@ Duration         : 24 seconds
 Attributes       : Not Shapeshifted (16), Can Be Multi Cast (229), Scales with Casting Item's Level (354)
 Effects          :
 #1 (id=15076)    : Summon Guardian (28)
-                   Base Value: 5 | Scaled Value: 5 | Misc Value: 15304 | Misc Value 2: 82 | Target: Back Right of Self (42)
+                   Base Value: 5 | Scaled Value: 5 | Summon NPC ID: 15304 | Summon Properties ID: 82 | Control Type: Guardian (1) | Slot: Unknown(-1) | Target: Back Right of Self (42)
+                   Summon Flags: Help When Summoned (1), Despawn On Summoner Death (3), Don't Snap Sessile To Ground (20)
 Description      : Summons a Mana Spring Totem with $s1 health at the feet of the caster for $d that restores $24853s1 mana every $24853t1 seconds to group members within $24853a1 yards.
 
 Name             : Windfury Attack (id=25504) [Spell Family (11)] 
@@ -571,7 +575,8 @@ Duration         : 35 seconds
 Attributes       : Not In Arena or Rated Battleground (144), Scales with Casting Item's Level (354)
 Effects          :
 #1 (id=193149)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | SP Coefficient: 1 | Misc Value: 15935 | Misc Value 2: 2141 | Target: Summoner in Area (32)
+                   Base Value: 0 | Scaled Value: 0 | SP Coefficient: 1 | Summon NPC ID: 15935 | Summon Properties ID: 2141 | Control Type: Guardian (1) | Slot: None (0) | Target: Summoner in Area (32)
+                   Summon Flags: Help When Summoned (1), Unit Clutter (22)
 Description      : Summons the Truesilver Boar to fight for you for 30 seconds.
 Tooltip          : The Truesilver Boar fights for you!
 
@@ -586,7 +591,8 @@ Effects          :
 #1 (id=16583)    : Apply Aura (6) | Proc Trigger Spell (42): Poison
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 1 | Trigger Spell: 26610 | Target: Self (1)
 #2 (id=16584)    : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | SP Coefficient: 1 | Misc Value: 15959 | Misc Value 2: 407 | Target: Summoner in Area (32)
+                   Base Value: 0 | Scaled Value: 0 | SP Coefficient: 1 | Summon NPC ID: 15959 | Summon Properties ID: 407 | Control Type: Guardian (1) | Slot: None (0) | Target: Summoner in Area (32)
+                   Summon Flags: Use Level Offset (2), Despawn On Summoner Death (3), Despawn When Expired (11)
 Description      : Every swing poisons your foe for $26610s1 damage every second for $26610d.
 Tooltip          : Every swing poisons your foe of $26610s1 damage.
 
@@ -618,7 +624,8 @@ Duration         : 35 seconds
 Attributes       : Scales with Casting Item's Level (354)
 Effects          :
 #1 (id=193306)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Value Multiplier: -45 | Misc Value: 17706 | Misc Value 2: 2141 | Target: Summoner in Area (32)
+                   Base Value: 0 | Scaled Value: 0 | Value Multiplier: -45 | Summon NPC ID: 17706 | Summon Properties ID: 2141 | Control Type: Guardian (1) | Slot: None (0) | Target: Summoner in Area (32)
+                   Summon Flags: Help When Summoned (1), Unit Clutter (22)
 Description      : Summons the Felsteel Boar to fight for you for 30 seconds.
 Tooltip          : Felsteel Boar!
 
@@ -838,7 +845,8 @@ Duration         : 35 seconds
 Attributes       : Not In Arena or Rated Battleground (144), Scales with Casting Item's Level (354)
 Effects          :
 #1 (id=193316)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Value Multiplier: -55 | Misc Value: 26238 | Misc Value 2: 2141 | Target: Summoner in Area (32)
+                   Base Value: 0 | Scaled Value: 0 | Value Multiplier: -55 | Summon NPC ID: 26238 | Summon Properties ID: 2141 | Control Type: Guardian (1) | Slot: None (0) | Target: Summoner in Area (32)
+                   Summon Flags: Help When Summoned (1), Unit Clutter (22)
 Description      : Summons the Khorium Boar to fight for you for 30 sec.
 
 Name             : Frozen Rune Weapon 2 (desc=Rank 2) (id=51385) [Spell Family (11), Passive, Hidden] 
@@ -910,7 +918,8 @@ Effects          :
 #1 (id=120544)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Radius: 8 yards | Target: at Area (87)
 #2 (id=287855)   : Summon Guardian (28)
-                   Base Value: 2 | Scaled Value: 2 | Misc Value: 60561 | Misc Value 2: 3404 | Target: at Area (87)
+                   Base Value: 2 | Scaled Value: 2 | Summon NPC ID: 60561 | Summon Properties ID: 3404 | Control Type: Guardian (1) | Slot: Unknown(-1) | Target: at Area (87)
+                   Summon Flags: Help When Summoned (1), Don't Snap Sessile To Ground (20)
 Description      : Summons a totem at the target location for $d. The totem pulses every $116943t1 sec, rooting all enemies within $64695A1 yards for $64695d. Enemies previously rooted by the totem instead suffer $116947s1% movement speed reduction.
 
 Name             : Thunderstorm (id=51490) [Spell Family (11)] 
@@ -967,8 +976,8 @@ Effects          :
 #2 (id=845772)   : Energize Power (30)
                    Base Value: 0 | Scaled Value: 0 | Resource: maelstrom | Target: Self (1)
                    Modified By: Lava Surge (77762 effect#2), Maelstrom (343725 effect#3)
-Description      : Hurls molten lava at the target, dealing $285452s1 Fire damage. Lava Burst will always critically strike if the target is affected by Flame Shock and its damage is increased by your critical strike chance.$?a343725[
-
+Description      : Hurls molten lava at the target, dealing $285452s1 Fire damage. Lava Burst will always critically strike if the target is affected by Flame Shock and its damage is increased by your critical strike chance.$?a343725[
+
 |cFFFFFFFFGenerates $343725s3 Maelstrom.|r][]
 
 Name             : Hex (desc=Frog) (id=51514) [Spell Family (11)] 
@@ -1029,8 +1038,8 @@ Attributes       : Not Shapeshifted (16), No Threat (42), No Aura Icon (60), Sup
 Effects          :
 #1 (id=43877)    : Dummy (3) | Attributes: Don't Fail Spell On Targeting Failure (20)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
-Description      : Summons two $?s262624[Elemental ][]Spirit $?s147783[Raptors][Wolves] that aid you in battle for $228562d. They are immune to movement-impairing effects, and each $?s262624[Elemental ][]Feral Spirit summoned grants you $?s262624[$224125s1%][$392375s1%] increased Physical$?s262624[ and $224125s1% increased Fire, Frost, or Nature][] damage dealt by your abilities.
-
+Description      : Summons two $?s262624[Elemental ][]Spirit $?s147783[Raptors][Wolves] that aid you in battle for $228562d. They are immune to movement-impairing effects, and each $?s262624[Elemental ][]Feral Spirit summoned grants you $?s262624[$224125s1%][$392375s1%] increased Physical$?s262624[ and $224125s1% increased Fire, Frost, or Nature][] damage dealt by your abilities.
+
 Feral Spirit generates one stack of Maelstrom Weapon immediately, and one stack every $333957t1 sec for $333957d.
 Variables        : $percent=$?s63271[${$58877m1*1.4}][${$58877m1}]
 
@@ -1049,8 +1058,8 @@ Attributes       : Is Ability (4), Passive (6), Do Not Display (Spellbook, Aura 
 Effects          :
 #1 (id=43915)    : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 7 | Target: Self (1)
-Description      : Casting Riptide grants $s1 $Lstack:stacks; of Tidal Waves. Tidal Waves reduces the cast time of your next Healing Wave or Chain Heal by $53390s1%.
-
+Description      : Casting Riptide grants $s1 $Lstack:stacks; of Tidal Waves. Tidal Waves reduces the cast time of your next Healing Wave or Chain Heal by $53390s1%.
+
 Can accumulate up to $53390U stacks.
 
 Name             : Cleanse Spirit (id=51886) [Spell Family (11)] 
@@ -1121,12 +1130,12 @@ Effects          :
 #3 (id=1282307)  : Apply Aura (6) | Modify Total Stat% (137) | Attributes: Suppress Points Stacking (6)
                    Base Value: 0 | Scaled Value: 0 | Stat: Int | Target: Self (1)
                    Modified By: Instinctive Imbuements (1270350 effect#2)
-Description      : The caster is surrounded by globes of water, granting $s2 mana per 5 sec. When a melee attack hits the caster, the caster regains $?s382033[${($382033s5/100+1)*$52128s1}][$52128s1]% of their mana. This effect can only occur once every $?a462454[${$proccooldown+($462454s2/1000)}.1][$proccooldown] sec. 
-
+Description      : The caster is surrounded by globes of water, granting $s2 mana per 5 sec. When a melee attack hits the caster, the caster regains $?s382033[${($382033s5/100+1)*$52128s1}][$52128s1]% of their mana. This effect can only occur once every $?a462454[${$proccooldown+($462454s2/1000)}.1][$proccooldown] sec. 
+
 $?s383010[The Shaman can have up to two Elemental Shields active on them.][Only one of your Elemental Shields can be active on you at once.]
-Tooltip          : Grants $w2 mana per 5 sec.
-Melee attacks against you trigger additional mana restoration.$?$w3>0[
-
+Tooltip          : Grants $w2 mana per 5 sec.
+Melee attacks against you trigger additional mana restoration.$?$w3>0[
+
 Intellect increased by $w3%.][]
 
 Name             : Water Shield (id=52128) [Spell Family (11)] 
@@ -1187,7 +1196,8 @@ Duration         : 35 seconds
 Attributes       : Scales with Casting Item's Level (354)
 Effects          :
 #1 (id=193480)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Value Multiplier: -45 | Misc Value: 30568 | Misc Value 2: 2141 | Target: Summoner in Area (32)
+                   Base Value: 0 | Scaled Value: 0 | Value Multiplier: -45 | Summon NPC ID: 30568 | Summon Properties ID: 2141 | Control Type: Guardian (1) | Slot: None (0) | Target: Summoner in Area (32)
+                   Summon Flags: Help When Summoned (1), Unit Clutter (22)
 Description      : Summons a Phantom Boar to fight for you for 30 seconds.
 Tooltip          : Phantom Boar!
 
@@ -1370,10 +1380,10 @@ Effects          :
 #3 (id=1033576)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
                    Modified By: Molten Assault (334033 effect#2)
-Description      : Charges your off-hand weapon with lava and burns your target, dealing $s1 Fire damage.
-
-Damage is increased by $s2% if your offhand weapon is imbued with Flametongue Weapon. $?s334033[Lava Lash will spread Flame Shock from your target to $s3 nearby targets.][]$?s334046[
-
+Description      : Charges your off-hand weapon with lava and burns your target, dealing $s1 Fire damage.
+
+Damage is increased by $s2% if your offhand weapon is imbued with Flametongue Weapon. $?s334033[Lava Lash will spread Flame Shock from your target to $s3 nearby targets.][]$?s334046[
+
 Lava Lash increases the damage of Flame Shock on its target by $334168s1% for $334168d.][]
 
 Name             : Elemental Fury (id=60188) [Spell Family (11), Passive, Hidden] 
@@ -1480,8 +1490,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 3691 | Radius: 0 - 8 yards | Target: at Area (87) -> at Enemy in Area (16)
 #4 (id=1014496)  : Dummy (3)
                    Base Value: 6 | Scaled Value: 6 | Radius: 8 yards | Target: at Area (87) -> at Enemy in Area (16)
-Description      : Causes the earth within $a1 yards of the target location to tremble and break, dealing ${$s4*$77478s1} Nature damage over $d and has a $77478s2% chance to knock the enemy down. Multiple uses of Earthquake may overlap.
-
+Description      : Causes the earth within $a1 yards of the target location to tremble and break, dealing ${$s4*$77478s1} Nature damage over $d and has a $77478s2% chance to knock the enemy down. Multiple uses of Earthquake may overlap.
+
 |cFFFFFFFFThis spell is cast at a selected location.|r
 
 Name             : Earthgrab (id=64695) [Spell Family (11)] 
@@ -1530,7 +1540,7 @@ Effects          :
 #8 (id=1316515)  : Apply Aura (6) | Modify Damage Taken% (87)
                    Base Value: 25 | Scaled Value: 25 | PvP Coefficient: 0 | Misc Value: 0x7f | Target: Self (1)
                    Affected School(s): All
-Description      : Reduces the damage your pet takes from area of effect attacks by an additional $s1%.
+Description      : Reduces the damage your pet takes from area of effect attacks by an additional $s1%.
 Reduces the range at which enemies detect your pet.
 
 Name             : Pillar of Flame (desc=Rank 1) (id=67714) [Spell Family (11)] 
@@ -1590,8 +1600,8 @@ Effects          :
                    Base Value: -30 | Scaled Value: -30 | Misc Value: 10 | Target: Self (1)
                    Affected Spells: Chain Heal (1064), Healing Wave (77472)
                    Family Flags: 8, 80
-Description      : Unleash elemental forces of Life, healing a friendly target for $s1.
-
+Description      : Unleash elemental forces of Life, healing a friendly target for $s1.
+
 Increases the healing of your next Riptide, Chain Heal, or Healing Wave by $s2% and reduces its cast time by $s3%.
 Tooltip          : Increases the healing of your next Riptide, Chain Heal, or Healing Wave by $w2% and reduces its cast time by $w3%.
 
@@ -1644,10 +1654,10 @@ Effects          :
                    Base Value: 6 | Scaled Value: 6
 #5 (id=1322369)  : Trigger Spell (64): Healing Rain
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1298679 | Radius: 0 - 11 yards | Target: at Area (87) -> At Ally in Area (31)
-Description      : Blanket the target area in healing rains, restoring ${$73921m1*6*2/$t2} health to up to $s4 allies over $d.
-
+Description      : Blanket the target area in healing rains, restoring ${$73921m1*6*2/$t2} health to up to $s4 allies over $d.
+
 You can only have one Healing Rain active at a time.
-Tooltip          : Your Healing Rain is currently active.
+Tooltip          : Your Healing Rain is currently active.
 $?$w1!=0[Magic damage taken reduced by $w1%.][]
 
 Name             : Healing Rain (id=73921) [Spell Family (11)] 
@@ -1721,9 +1731,9 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 2 | Misc Value: 22 | Target: Self (1)
                    Affected Spells: Searing Bolt (3606), Flametongue Attack (10444), Lava Burst (51505), Lava Lash (60103), Earthquake (77478), Elemental Blast (117014), Crash Lightning (187874), Lightning Bolt (188196), Flame Shock (188389), Chain Lightning (188443), Chain Lightning (191732), Lightning Shield (192109), Crash Lightning (195592), Frost Shock (196840), Sundering (197214), Chain Lightning (211094), Lightning Shield (273324), Strength of Earth (273466), Lightning Conduit (275394), Lava Burst (285452), Lightning Lasso (305484), Lightning Lasso (305485), Fae Transfusion (328928), Fire Nova (333977), Ascendance (344548), Tempest (452201), Awakening Storms (455130), Tremor (455622), Searing Volley (458147), Surging Bolt (458267), Tempest Overload (463351), Ascendance (467263), Sundering (467283), Flametongue Attack (467386), Flametongue Attack (467390), Doom Winds (469270), Voltaic Blaze (470057), Flame Shock (470411), Primordial Fire (1218113), Primordial Frost (1218116), Primordial Lightning (1218118), Crash Lightning (Unleashed) (1252431), Crash Lightning (1252433), Voltaic Blaze (1259101)
                    Family Flags: 56
-Description      : Increases your chance to trigger Stormsurge and Windfury Weapon by ${$m3}.2%, and increases all Fire, Frost, and Nature damage you deal by ${$77223m1}.1%.$?s201845[
-
-$@spellicon201845 $@spellname201845
+Description      : Increases your chance to trigger Stormsurge and Windfury Weapon by ${$m3}.2%, and increases all Fire, Frost, and Nature damage you deal by ${$77223m1}.1%.$?s201845[
+
+$@spellicon201845 $@spellname201845
 $@spelldesc201845][]
 
 Name             : Mastery: Deep Healing (id=77226) [Spell Family (11), Passive] 
@@ -1818,8 +1828,8 @@ Effects          :
 #1 (id=68166)    : Apply Aura (6) | Dummy (4)
                    Base Value: 10 | Scaled Value: 10 | Target: Self (1)
 Description      : Flame Shock periodic damage has a chance to reset the remaining cooldown on Lava Burst and cause your next Lava Burst to be instant.
-Variables        : $volcanic=$?a408572[${$408572s3}][${0}]
-$igneous=$?a279830[${$279830s1}][${0}]
+Variables        : $volcanic=$?a408572[${$408572s3}][${0}]
+$igneous=$?a279830[${$279830s1}][${0}]
 $chance=${$s1+$<volcanic>+$<igneous>}
 
 Name             : Lava Surge (id=77762) [Spell Family (11)] 
@@ -1964,7 +1974,8 @@ Duration         : 35 seconds
 Attributes       : Item Cast With Owner Skill (88), Scales with Casting Item's Level (354)
 Effects          :
 #1 (id=193468)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Value Multiplier: -45 | Misc Value: 51359 | Misc Value 2: 2141 | Target: Summoner in Area (32)
+                   Base Value: 0 | Scaled Value: 0 | Value Multiplier: -45 | Summon NPC ID: 51359 | Summon Properties ID: 2141 | Control Type: Guardian (1) | Slot: None (0) | Target: Summoner in Area (32)
+                   Summon Flags: Help When Summoned (1), Unit Clutter (22)
 Description      : Commands the spirit of Cliffwatcher Longhorn to fight for you for 30 seconds.
 Tooltip          : Spirit of Cliffwatcher Longhorn
 
@@ -1997,7 +2008,7 @@ Effects          :
                    Base Value: -10 | Scaled Value: -10 | Misc Value: 0x7f | Radius: 10 yards | Target: Self (1)
                    Modified By: Spouting Spirits (462383 effect#1)
 Description      : The Spirit Link Totem reduces damage taken by all party and raid members within $98007a1 yards by $98007s1%. Every $98017t1 sec, the health of all affected players is redistributed, such that each player ends up with the same percentage of their maximum health.
-Tooltip          : Damage taken reduced by $s1%.
+Tooltip          : Damage taken reduced by $s1%.
 Health periodically normalized among other affected party and raid members.
 
 Name             : Spirit Link Totem (id=98008) [Spell Family (11)] 
@@ -2025,7 +2036,8 @@ Effects          :
 #1 (id=104832)   : Dummy (3)
                    Base Value: 2 | Scaled Value: 2 | Radius: 10 yards | Target: at Area (87)
 #2 (id=323958)   : Summon Guardian (28)
-                   Base Value: 2 | Scaled Value: 2 | Misc Value: 53006 | Misc Value 2: 3399 | Target: at Area (87)
+                   Base Value: 2 | Scaled Value: 2 | Summon NPC ID: 53006 | Summon Properties ID: 3399 | Control Type: Guardian (1) | Slot: Unknown(-1) | Target: at Area (87)
+                   Summon Flags: Help When Summoned (1), Don't Snap Sessile To Ground (20)
 Description      : Summons a totem at the target location for $d, which reduces damage taken by all party and raid members within $98007a1 yards by $98007s1%. Immediately and every $98017t1 sec, the health of all affected players is redistributed evenly.
 
 Name             : Spirit Link (id=98017) [Spell Family (11), Hidden] 
@@ -2101,7 +2113,8 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), No Aura Icon (60), Ext
 Aura Interrupt   : Raid Encounter End or M+ Start (41)
 Effects          :
 #1 (id=119337)   : Summon Guardian (28)
-                   Base Value: 5 | Scaled Value: 5 | Misc Value: 59764 | Misc Value 2: 5204 | Target: Back Right of Self (42)
+                   Base Value: 5 | Scaled Value: 5 | Summon NPC ID: 59764 | Summon Properties ID: 5204 | Control Type: Guardian (1) | Slot: Unknown(-1) | Target: Back Right of Self (42)
+                   Summon Flags: Help When Summoned (1), Despawn On Summoner Death (3), Don't Snap Sessile To Ground (20)
 #2 (id=247825)   : Apply Aura (6) | Periodic Dummy (226): every 2 seconds
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 #3 (id=1045054)  : Apply Aura (6) | Dummy (4)
@@ -2109,8 +2122,8 @@ Effects          :
 #4 (id=1258516)  : Apply Aura (6) | Modify All Haste% (193)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
                    Modified By: Preeminence (462443 effect#3)
-Description      : Summons a totem at your feet for $d, which pulses every $t2 sec, healing all party or raid members within $114942A1 yards for $114942s1.
-
+Description      : Summons a totem at your feet for $d, which pulses every $t2 sec, healing all party or raid members within $114942A1 yards for $114942s1.
+
 Healing reduced beyond $s1 targets.
 
 Name             : Ancestral Guidance (id=108281) [Spell Family (11)] 
@@ -2152,7 +2165,8 @@ Labels           : 16: Class Spells
 Attributes       : No 'Summon + Dest from Client' Targeting Pathing Requirement (277), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=119344)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 (delta=1) | Misc Value: 47319 | Misc Value 2: 1881 | Target: at Area (87)
+                   Base Value: 0 | Scaled Value: 0 (delta=1) | Summon NPC ID: 47319 | Summon Properties ID: 1881 | Control Type: None (0) | Slot: None (0) | Target: at Area (87)
+                   Summon Flags: Ignore Summoners Phase (15)
 #2 (id=204731)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: at Area (87)
 Description      : Relocates your active totems to the specified location.
@@ -2228,11 +2242,11 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Delay: 10_ms | Trigger Spell: 384352 | Target: Self (1)
 #17 (id=1336124) : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 10 | Target: Self (1)
-Description      : Transform into an Air Ascendant for $114051d and unleash Doom Winds, reducing the cooldown and cost of Stormstrike by $114051s9%, and transforming your auto attack and Stormstrike into Wind attacks which bypass armor and have a $114089r yd range.
-
+Description      : Transform into an Air Ascendant for $114051d and unleash Doom Winds, reducing the cooldown and cost of Stormstrike by $114051s9%, and transforming your auto attack and Stormstrike into Wind attacks which bypass armor and have a $114089r yd range.
+
 Maelstrom Weapon spenders have a ${$1252197s1/10}.1% chance to unleash Doom Winds per Maelstrom Weapon spent while Ascendance is not active.
-Tooltip          : Transformed into a powerful Air Ascendant. Auto attacks have a $114089r yard range, Stormstrike is empowered and has a $114089r yard range.$?s384411[
-
+Tooltip          : Transformed into a powerful Air Ascendant. Auto attacks have a $114089r yard range, Stormstrike is empowered and has a $114089r yard range.$?s384411[
+
 Generating $w17 $lstack:stacks; of Maelstrom Weapon every $384437t1 sec.][]
 
 Name             : Ascendance (id=114052) [Spell Family (11)] 
@@ -2288,11 +2302,11 @@ Effects          :
                    Base Value: -20 | Scaled Value: -20 | Misc Value: 12 | Target: Self (1)
                    Affected Spells: Chain Heal (1064)
                    Family Flags: 8
-Description      : Immediately heals for $294020s1 split between allies within $294020A1 yds and transforms into a Water Ascendant for $d.
-
+Description      : Immediately heals for $294020s1 split between allies within $294020A1 yds and transforms into a Water Ascendant for $d.
+
 While ascended, Chain Heal jumps to $s9 additional allies with $s17% healing reduced for all jumps, Healing Wave always critical heals and heals $s14 additional $Lally:allies; at $s15% effectiveness, and the mana cost of Chain Heal and Healing Wave is reduced by $s16%.
-Tooltip          : Transformed into a powerful Water Ascendant. Chain Heal jumps to $s9 additional allies with no healing reduced per jump, Healing Wave always critical heals and heals $s14 additional $Lally:allies; at $s15% effectiveness, and the mana cost of Chain Heal and Healing Wave is reduced by $s16%.$?a462443[
-
+Tooltip          : Transformed into a powerful Water Ascendant. Chain Heal jumps to $s9 additional allies with no healing reduced per jump, Healing Wave always critical heals and heals $s14 additional $Lally:allies; at $s15% effectiveness, and the mana cost of Chain Heal and Healing Wave is reduced by $s16%.$?a462443[
+
 Haste increased by $w3%.][]
 
 Name             : Restorative Mists (id=114083) [Spell Family (11)] 
@@ -2693,7 +2707,7 @@ Effects          :
 #11 (id=1312900) : Apply Aura (6) | Modify Healing Taken% from Caster (504)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc134732
-Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
+Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
 Damage taken increased by $w2.][]
 
 Name             : Shaman (id=137038) [Spell Family (11), Passive, Hidden] 
@@ -3171,14 +3185,14 @@ Attributes       : Passive (6), Not In Spellbook (143), Allow Class Ability Proc
 Effects          :
 #1 (id=210781)   : Apply Aura (6) | Unknown(451)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Increases the effect of your pet's Combat Experience to $156843m2% increased damage. Your pet now gains the following abilities, regardless of its active spec:
-|cFFFFFFFF
-Spiked Collar
-Roar of Sacrifice
-Cornered
-Boar's Speed
-Last Stand
-Blood of the Rhino
+Description      : Increases the effect of your pet's Combat Experience to $156843m2% increased damage. Your pet now gains the following abilities, regardless of its active spec:
+|cFFFFFFFF
+Spiked Collar
+Roar of Sacrifice
+Cornered
+Boar's Speed
+Last Stand
+Blood of the Rhino
 Great Stamina|r
 
 Name             : Combat Experience (id=156843) [Spell Family (9), Passive] 
@@ -3215,7 +3229,8 @@ Attributes       : Dismiss Pet First (32), No Aura Icon (60), Can Proc From Proc
 Aura Interrupt   : Change Specialization (38), Change Talent (46), Change Glyph (47)
 Effects          :
 #1 (id=219277)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 77936 | Misc Value 2: 3489 | Radius: 5 yards | Target: Back Left of Self (43)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 77936 | Summon Properties ID: 3489 | Control Type: Guardian (1) | Slot: Unknown(-1) | Radius: 5 yards | Target: Back Left of Self (43)
+                   Summon Flags: Despawn On Summoner Death (3), Join Summoners Spawn Group (9), Despawn When Expired (11), Save Pet Autocasts (14), Despawn On Summoner Logout (17), Unit Clutter (22)
 #2 (id=355422)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #3 (id=706796)   : Apply Aura (6) | Dummy (4)
@@ -3250,7 +3265,8 @@ Attributes       : No Aura Icon (60), Can Proc From Procs (122), No Aura Log (20
 Aura Interrupt   : Leave World (19), Change Specialization (38), Change Talent (46), Change Glyph (47)
 Effects          :
 #1 (id=219302)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 77942 | Misc Value 2: 3490 | Radius: 5 yards | Target: Front Left of Self (44)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 77942 | Summon Properties ID: 3490 | Control Type: Guardian (1) | Slot: Unknown(-1) | Radius: 5 yards | Target: Front Left of Self (44)
+                   Summon Flags: Despawn On Summoner Death (3), Join Summoners Spawn Group (9), Despawn When Expired (11), Save Pet Autocasts (14), Despawn On Summoner Logout (17), Unit Clutter (22)
 #2 (id=219303)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #3 (id=713501)   : Apply Aura (6) | Proc Trigger Spell (42): Wind Gust
@@ -3311,8 +3327,8 @@ Effects          :
 #2 (id=219410)   : Apply Aura (6) | Modify Damage Done% (79)
                    Base Value: 30 | Scaled Value: 30 | Misc Value: 0x7f | Target: Self (1)
                    Affected School(s): All
-Description      : Call down a lightning strike on an enemy, dealing $s1 Nature damage, and leaving the Storm Elemental charged with energy for $d.
-
+Description      : Call down a lightning strike on an enemy, dealing $s1 Nature damage, and leaving the Storm Elemental charged with energy for $d.
+
 While charged, the Storm Elemental's damage is increased by $s2%.
 Tooltip          : Damage done increased by $w2%.
 
@@ -3339,11 +3355,11 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5
 #3 (id=899571)   : Dummy (3)
                    Base Value: 5 | Scaled Value: 5
-Description      : Channel the energy of the storms at your target, causing $269005s1 Nature damage to all enemies within $269005A1 yards every $t1 sec. Deals reduced damage beyond $s3 targets.
-
+Description      : Channel the energy of the storms at your target, causing $269005s1 Nature damage to all enemies within $269005A1 yards every $t1 sec. Deals reduced damage beyond $s3 targets.
+
 The damage of this ability increases by $s2% every time it deals damage.
-Tooltip          : Suffering $<damage> Nature damage every $t1 sec.
-
+Tooltip          : Suffering $<damage> Nature damage every $t1 sec.
+
 Damage increases by $s2% every $t1 sec.
 Variables        : $damage=${0.1*($SP*1.8)*(1+$@versadmg)*(1+0.01*$137040m3)}
 
@@ -3390,9 +3406,9 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 0.684 | PvP Coefficient: 1.3 | Target: Self (1)
 #6 (id=1181697)  : Apply Aura (6) | Modify Guardian Damage Done% (531)
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 0.684 | PvP Coefficient: 1.3 | Target: Self (1)
-Description      : All Elemental damage increased by ${$s3}.1%.
-
-Your Lightning Bolt,$?s454009[ Tempest,][] Lava Burst, and Chain Lightning casts have a ${$s1}.1% chance to trigger a second cast on the same target, dealing $s2% of normal damage and generating less Maelstrom.
+Description      : All Elemental damage increased by ${$s3}.1%.
+
+Your Lightning Bolt,$?s454009[ Tempest,][] Lava Burst, and Chain Lightning casts have a ${$s1}.1% chance to trigger a second cast on the same target, dealing $s2% of normal damage and generating less Maelstrom.
 
 
 Name             : Earthen Rage (id=170374) [Spell Family (11), Passive] 
@@ -3508,7 +3524,7 @@ Effects          :
 #5 (id=256845)   : Apply Aura (6) | Modify Expertise% (240)
                    Base Value: 12 | Scaled Value: 12 | Target: Self (1)
 Description      : $@spelldesc134732
-Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
+Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
 Damage taken increased by $w2.][]
 
 Name             : Elemental Bellows (id=184919) [Spell Family (11), Passive] 
@@ -3618,8 +3634,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | AP Coefficient: 1.83617 | PvP Coefficient: 1.8 | Radius: 8 yards | Target: Enemies in Cone to Targeted Enemy (104)
 #2 (id=739957)   : Dummy (3)
                    Base Value: 6 | Scaled Value: 6 | Target: Self (1)
-Description      : Electrocutes all enemies in front of you, dealing $s1 Nature damage. 
-
+Description      : Electrocutes all enemies in front of you, dealing $s1 Nature damage. 
+
 Enhances your weapons for $187878d, causing Stormstrike and Lava Lash to discharge $195592s1 Nature damage split between up to $195592i enemies in front of you. $?s1252373[Multiple applications may overlap.][]
 Variables        : $CAP=$?$OWB==0[${$AP*0.98}][${($AP+$OAP)*2/3}]--2H, DW
 
@@ -3675,8 +3691,8 @@ Effects          :
                    Base Value: -20 | Scaled Value: -20 | Misc Value: 3 | Target: Self (1)
                    Affected Spells: Maelstrom Weapon (187881)
                    Family Flags: 100
-Description      : When you deal damage with a melee weapon, you have a chance to generate Maelstrom Weapon, stacking up to $344179u times. 
-
+Description      : When you deal damage with a melee weapon, you have a chance to generate Maelstrom Weapon, stacking up to $344179u times. 
+
 Each stack of Maelstrom Weapon reduces the cast time of your next Lightning Bolt or Chain Lightning by $s5% and increases its damage by $s3%.
 
 Name             : Maelstrom Weapon (id=187881) [Spell Family (11), Hidden] 
@@ -3746,12 +3762,12 @@ Attributes       : Not Shapeshifted (16), Doesn't Reset Swing Timer if Instant (
 Effects          :
 #1 (id=274643)   : School Damage (2): nature
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | SP Coefficient: 1.7 | Target: Targeted Enemy (6)
-Description      : Hurls a bolt of lightning at the target, dealing $s1 Nature damage.$?a343725[
-
-|cFFFFFFFFGenerates $343725s1 Maelstrom.|r]?a383303[
-
-|cFFFFFFFFConsumes Maelstrom Weapon for increased cast speed and damage.|r]?a187880[
-
+Description      : Hurls a bolt of lightning at the target, dealing $s1 Nature damage.$?a343725[
+
+|cFFFFFFFFGenerates $343725s1 Maelstrom.|r]?a383303[
+
+|cFFFFFFFFConsumes Maelstrom Weapon for increased cast speed and damage.|r]?a187880[
+
 |cFFFFFFFFConsumes Maelstrom Weapon for increased cast speed.|r][]
 
 Name             : Flame Shock (id=188389) [Spell Family (11)] 
@@ -3787,12 +3803,12 @@ Effects          :
                    Affected Spells: Earth Shock (8042), Lightning Bolt Overload (45284), Chain Lightning Overload (45297), Earthquake (61882), Earthquake (77478), Elemental Blast (117014), Elemental Blast Overload (120588), Lightning Bolt (188196), Chain Lightning (188443), Chain Lightning (211094), Lightning Bolt (214815), Lightning Bolt Overload (214816), Earthquake (298762), Earthquake Overload (298765), Earthquake (329801), Earthquake (336740), Elemental Blast (344645), Earth Shock Overload (381725), Tempest (452201), Earthquake (462620), Tempest Overload (463351)
                    Family Flags: 0, 1, 20, 63, 64, 83, 96, 98, 107, 108
                    Modified By: Inferno Arc (1259047 effect#1)
-Description      : Sears the target with fire, causing $s1 Volcanic damage and then an additional $o2 Volcanic damage over $d.
-
-Flame Shock can be applied to a maximum of $I targets.$?a137039[][
-
-If Flame Shock is dispelled, a volcanic eruption wells up beneath the dispeller, exploding for $204395s1 Volcanic damage and knocking them into the air.]$?a343725[
-
+Description      : Sears the target with fire, causing $s1 Volcanic damage and then an additional $o2 Volcanic damage over $d.
+
+Flame Shock can be applied to a maximum of $I targets.$?a137039[][
+
+If Flame Shock is dispelled, a volcanic eruption wells up beneath the dispeller, exploding for $204395s1 Volcanic damage and knocking them into the air.]$?a343725[
+
 |cFFFFFFFFGenerates $343725s11 Maelstrom.|r][]
 Tooltip          : Suffering $w2 Volcanic damage every $t2 sec.
 
@@ -3845,12 +3861,12 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | SP Coefficient: 1.164 | Chain Multiplier: 1 | Chain Targets: 3 | Target: Targeted Enemy (6)
 #2 (id=325428)   : Dummy (3)
                    Base Value: 4 | Scaled Value: 4
-Description      : Hurls a lightning bolt at the enemy, dealing $s1 Nature damage and then jumping to additional nearby enemies. Affects $x1 total targets$?a383303[
-
-|cFFFFFFFFConsumes Maelstrom Weapon for increased cast speed and damage.|r]?a187880[
-
-|cFFFFFFFFConsumes Maelstrom Weapon for increased cast speed.|r][]$?a343725[
-
+Description      : Hurls a lightning bolt at the enemy, dealing $s1 Nature damage and then jumping to additional nearby enemies. Affects $x1 total targets$?a383303[
+
+|cFFFFFFFFConsumes Maelstrom Weapon for increased cast speed and damage.|r]?a187880[
+
+|cFFFFFFFFConsumes Maelstrom Weapon for increased cast speed.|r][]$?a343725[
+
 |cFFFFFFFFGenerates $343725s5 Maelstrom per target hit.|r][]
 
 Name             : Fire Elemental (id=188592) [Spell Family (11)] 
@@ -3870,7 +3886,8 @@ Family Flags     : 55
 Attributes       : Not Shapeshifted (16), No Threat (42), No Aura Icon (60), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Suppress Target Procs (113), Do Not Display Range (126), Aura Points On Client (268), Reset cooldown upon ending an encounter (333), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=275512)   : Summon Guardian (28)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 95061 | Misc Value 2: 3213 | Radius: 5 yards | Target: Left of Self (50)
+                   Base Value: 1 | Scaled Value: 1 | Summon NPC ID: 95061 | Summon Properties ID: 3213 | Control Type: Guardian (1) | Slot: Unknown(-1) | Radius: 5 yards | Target: Left of Self (50)
+                   Summon Flags: Help When Summoned (1), Despawn On Summoner Death (3), Join Summoners Spawn Group (9), Despawn When Expired (11), Save Pet Autocasts (14), Despawn On Summoner Logout (17), Unit Clutter (22)
 #2 (id=739139)   : Apply Aura (6) | Add Percent Modifier (108): Spell Tick Time (19)
                    Base Value: -25 | Scaled Value: -25 | PvP Coefficient: 0.52 | Misc Value: 19 | Target: Self (1)
                    Affected Spells: Flame Shock (188389), Flame Shock (470411)
@@ -3907,7 +3924,8 @@ Family Flags     : 54
 Attributes       : Not Shapeshifted (16), No Threat (42), Allow While Not Shapeshifted (caster form) (83), Suppress Target Procs (113), Do Not Display Range (126), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=275537)   : Summon Guardian (28)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 95072 | Misc Value 2: 3215 | Radius: 5 yards | Target: Left of Self (50) -> Self (1)
+                   Base Value: 1 | Scaled Value: 1 | Summon NPC ID: 95072 | Summon Properties ID: 3215 | Control Type: Guardian (1) | Slot: Unknown(-1) | Radius: 5 yards | Target: Left of Self (50) -> Self (1)
+                   Summon Flags: Despawn On Summoner Death (3), Join Summoners Spawn Group (9), Despawn When Expired (11), Despawn On Summoner Logout (17)
 Description      : $@spelldesc198103
 
 Name             : Shattered Earth (id=188912) [Spell Family (11)] 
@@ -3957,11 +3975,11 @@ Attributes       : Passive (6), Can Proc From Procs (122)
 Effects          :
 #1 (id=279203)   : Apply Aura (6) | Proc Trigger Spell (42): Fulmination
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 0.1 | Trigger Spell: 260111 | Target: Self (1)
-Description      : Lightning Bolt, Lava Burst, Chain Lighting, and their Overload spells have a $h% chance to generate a stack of Fulmination, up to $260111u stacks. 
-
-Earth Shock $?s117014[and Elemental Blast ][]will discharge all stacks of Fulmination on the target, causing an extra $260113s1 Nature damage per stack of Fulmination.
-
-Earthquake's cast time is reduced by $s2% per stack of Fulmination, and Earthquake deals $s3% more damage for each stack of Fulmination.
+Description      : Lightning Bolt, Lava Burst, Chain Lighting, and their Overload spells have a $h% chance to generate a stack of Fulmination, up to $260111u stacks. 
+
+Earth Shock $?s117014[and Elemental Blast ][]will discharge all stacks of Fulmination on the target, causing an extra $260113s1 Nature damage per stack of Fulmination.
+
+Earthquake's cast time is reduced by $s2% per stack of Fulmination, and Earthquake deals $s3% more damage for each stack of Fulmination.
 
 
 Name             : Stormkeeper (id=191634) [Spell Family (11)] 
@@ -4002,13 +4020,13 @@ Effects          :
 #5 (id=1299824)  : Dummy (3)
                    Base Value: 2 | Scaled Value: 2
                    Modified By: Shaman Elemental 12.0 Class Set 4pc (1264863 effect#3)
-Description      : Charge yourself with lightning, causing your next $s5 Lightning $lBolt:Bolts; to be instant cast and deal $s2% more damage, or cause your next $s5 Chain $LLightning:Lightings; to be instant cast and trigger an Elemental Overload on every target.$?a1264863[
-
-Additionally, increases Lightning Bolt and Chain Lightning damage by ${$1264863s2}.1%.][]$?a1264762[
-
+Description      : Charge yourself with lightning, causing your next $s5 Lightning $lBolt:Bolts; to be instant cast and deal $s2% more damage, or cause your next $s5 Chain $LLightning:Lightings; to be instant cast and trigger an Elemental Overload on every target.$?a1264863[
+
+Additionally, increases Lightning Bolt and Chain Lightning damage by ${$1264863s2}.1%.][]$?a1264762[
+
 |cFFFFFFFFGenerates $1264762s2 Maelstrom.|r][]
-Tooltip          : Your next Lightning Bolt will be instant cast  and deal $s2% increased damage, or your next Chain Lightning will be instant cast and cause an Elemental Overload to trigger on every target hit.$?a1264863[
-
+Tooltip          : Your next Lightning Bolt will be instant cast  and deal $s2% increased damage, or your next Chain Lightning will be instant cast and cause an Elemental Overload to trigger on every target hit.$?a1264863[
+
 Additionally, increases Lightning Bolt and Chain Lightning damage by ${$W4}.1%.][]
 
 Name             : Fury of the Storms (id=191717) [Spell Family (11), Passive, Hidden] 
@@ -4121,7 +4139,8 @@ Effects          :
 #1 (id=281742)   : Dummy (3)
                    Base Value: 8 | Scaled Value: 8 | Radius: 8 yards | Target: at Area (87)
 #2 (id=324844)   : Summon Guardian (28)
-                   Base Value: 2 | Scaled Value: 2 | Misc Value: 61245 | Misc Value 2: 3407 | Target: at Area (87)
+                   Base Value: 2 | Scaled Value: 2 | Summon NPC ID: 61245 | Summon Properties ID: 3407 | Control Type: Guardian (1) | Slot: Unknown(-1) | Target: at Area (87)
+                   Summon Flags: Help When Summoned (1), Don't Snap Sessile To Ground (20)
 Description      : Summons a totem at the target location that gathers electrical energy from the surrounding air and explodes after $s2 sec, stunning all enemies within $118905A1 yards for $118905d.
 
 Name             : Gust of Wind (id=192063) [Spell Family (11)] 
@@ -4168,7 +4187,8 @@ Family Flags     : 15, 29
 Attributes       : Is Ability (4), Not Shapeshifted (16), No 'Summon + Dest from Client' Targeting Pathing Requirement (277), Reset cooldown upon ending an encounter (333), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=281765)   : Summon Guardian (28)
-                   Base Value: 2 | Scaled Value: 2 | Misc Value: 97285 | Misc Value 2: 3695 | Radius: 10 yards | Target: At Ally in Area (31)
+                   Base Value: 2 | Scaled Value: 2 | Summon NPC ID: 97285 | Summon Properties ID: 3695 | Control Type: Guardian (1) | Slot: Unknown(-1) | Radius: 10 yards | Target: At Ally in Area (31)
+                   Summon Flags: Help When Summoned (1), Don't Snap Sessile To Ground (20)
 Description      : Summons a totem at the target location for $d, continually granting all allies who pass within $a1 yards $192082s1% increased movement speed for $192082d.
 
 Name             : Wind Rush Totem (id=192078) [Spell Family (11), Passive] 
@@ -4256,13 +4276,13 @@ Effects          :
 #5 (id=868289)   : Apply Aura (6) | Dummy (4) | Attributes: Suppress Points Stacking (6)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
                    Modified By: Surging Shields (382033 effect#1)
-Description      : Surround yourself with a shield of lightning for $d.
-
-Melee attackers have a $h% chance to suffer $192109s1 Nature damage$?a137041[ and have a $s3% chance to generate a stack of Maelstrom Weapon]?a137040[ and have a $s4% chance to generate $s5 Maelstrom][].
-
+Description      : Surround yourself with a shield of lightning for $d.
+
+Melee attackers have a $h% chance to suffer $192109s1 Nature damage$?a137041[ and have a $s3% chance to generate a stack of Maelstrom Weapon]?a137040[ and have a $s4% chance to generate $s5 Maelstrom][].
+
 $?s383010[The Shaman can have up to two Elemental Shields active on them.][Only one Elemental Shield can be active on the Shaman at a time.]
-Tooltip          : Chance to deal $192109s1 Nature damage when you take melee damage$?a137041[ and have a $s3% chance to generate a stack of Maelstrom Weapon]?a137040[ and have a $s4% chance to generate $s5 Maelstrom][].$?$w4>0[
-
+Tooltip          : Chance to deal $192109s1 Nature damage when you take melee damage$?a137041[ and have a $s3% chance to generate a stack of Maelstrom Weapon]?a137040[ and have a $s4% chance to generate $s5 Maelstrom][].$?$w4>0[
+
 $pri increased by $w4%.][]
 
 Name             : Lightning Shield (id=192109) [Spell Family (11)] 
@@ -4321,8 +4341,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
 #2 (id=1018767)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Calls forth a Greater Storm Elemental to hurl gusts of wind at your enemies for $157299d.
-
+Description      : Calls forth a Greater Storm Elemental to hurl gusts of wind at your enemies for $157299d.
+
 While the Storm Elemental is active, casting Lightning Bolt$?a454009[, Tempest,][] or Chain Lightning increases your haste by $263806s1%, stacking up to $263806u times.
 
 Name             : Stormlash (id=195222) [Spell Family (11)] 
@@ -4345,7 +4365,7 @@ Effects          :
 #2 (id=316393)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Radius: 40 yards | Target: Raid in Area (56)
 Description      : $@spelldesc195255
-Tooltip          : Empowered with lightning.
+Tooltip          : Empowered with lightning.
 Attacks and spellcasts have a chance to deal additional Nature damage.
 
 Name             : Stormstrike (id=195573) [Spell Family (11), Hidden] 
@@ -4412,10 +4432,10 @@ Effects          :
 #4 (id=1182039)  : Energize Power (30)
                    Base Value: 0 | Scaled Value: 0 | Resource: maelstrom | Target: Self (1)
                    Modified By: Maelstrom (343725 effect#10)
-Description      : Chills the target with frost, causing $s1 Frost damage and reducing the target's movement speed by $s2% for $d.$?a343725&a210714[
-
-|cFFFFFFFFGenerates ${$343725s10+$343725s7} Maelstrom.|r]?a343725[
-
+Description      : Chills the target with frost, causing $s1 Frost damage and reducing the target's movement speed by $s2% for $d.$?a343725&a210714[
+
+|cFFFFFFFFGenerates ${$343725s10+$343725s7} Maelstrom.|r]?a343725[
+
 |cFFFFFFFFGenerates $343725s10 Maelstrom.|r][]
 Tooltip          : Movement speed reduced by $s2%.
 
@@ -4542,8 +4562,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
 #2 (id=811561)   : Dummy (3)
                    Base Value: 100 | Scaled Value: 100
-Description      : Calls forth a Greater Fire Elemental to rain destruction on your enemies for $188592d. 
-
+Description      : Calls forth a Greater Fire Elemental to rain destruction on your enemies for $188592d. 
+
 While the Fire Elemental is active, Flame Shock deals damage ${100*(1/(1+$188592s2/100)-1)}% faster, and newly applied Flame Shocks last $188592s3% longer.
 Tooltip          : $188592s2%
 
@@ -4605,9 +4625,9 @@ Effects          :
 #1 (id=291648)   : Apply Aura (6) | Dummy (4)
                    Base Value: 30 | Scaled Value: 30 | Misc Value: 4 | Target: Self (1)
 Description      : While Feral Spirits are active, Chain Lightning and Crash Lightning causes your wolves to attack all nearby enemies for $<damage> Physical damage every $198486t1 sec for the next $198486d.
-Variables        : $apScalar=${1.13}
-$spiritPhysBuff=${(1+($392375s1/100))*(1+($392375s1/100))}
-$baselinePassiveBuff=${(1+($137041m13/100))}
+Variables        : $apScalar=${1.13}
+$spiritPhysBuff=${(1+($392375s1/100))*(1+($392375s1/100))}
+$baselinePassiveBuff=${(1+($137041m13/100))}
 $damage=${$198455s1*$<apScalar>*$<baselinePassiveBuff>}
 
 Name             : Alpha Wolf (id=198453) [Spell Family (11)] 
@@ -4707,7 +4727,8 @@ Labels           : 83
 Attributes       : Not Shapeshifted (16), No Threat (42), No Aura Icon (60), Allow While Not Shapeshifted (caster form) (83), Suppress Target Procs (113), Do Not Display Range (126), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=291773)   : Summon Guardian (28)
-                   Base Value: 2 | Scaled Value: 2 | Misc Value: 100820 | Misc Value 2: 1161 | Target: Self (1)
+                   Base Value: 2 | Scaled Value: 2 | Summon NPC ID: 100820 | Summon Properties ID: 1161 | Control Type: Guardian (1) | Slot: None (0) | Target: Self (1)
+                   Summon Flags: Join Summoners Spawn Group (9), Despawn When Expired (11), Save Pet Autocasts (14), Unit Clutter (22), Summoned At Group Formation Position (27)
 Description      : $@spelldesc51533
 Variables        : $percent=$?s63271[${$58877m1*1.4}][${$58877m1}]
 
@@ -4953,8 +4974,8 @@ Effects          :
 #3 (id=1027012)  : Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Effect 1 (3)
                    Base Value: 20 | Scaled Value: 20 | Misc Value: 3 | Misc Value 2: 1935 (Label)
                    Affected Spells (Label): Hot Hand (215785)
-Description      : Melee auto-attacks with Flametongue Weapon active have a $h% chance to reduce the cooldown of Lava Lash by ${100*(1-(100/(100+$m2)))}% and increase the damage of Lava Lash by $s3% for $215785d.
-
+Description      : Melee auto-attacks with Flametongue Weapon active have a $h% chance to reduce the cooldown of Lava Lash by ${100*(1-(100/(100+$m2)))}% and increase the damage of Lava Lash by $s3% for $215785d.
+
 May not occur during an active Hot Hand.
 
 Name             : Stomp (id=202044) [Spell Family (11)] 
@@ -4976,7 +4997,7 @@ Effects          :
 #2 (id=297756)   : Apply Aura (6) | Taunt (11)
                    Base Value: 1 | Scaled Value: 1 | Radius: 0 - 8 yards | Mechanic: Heal | Target: At Enemy (53) -> at Enemy in Area (16)
 Description      : Shakes the ground with thundering force, doing ${$<damage>} Nature damage to all enemies within $A1 yards, and Provoking them. This ability causes a moderate amount of additional threat.
-Variables        : $ce=$?s152244[${1.85}][${1.5}]
+Variables        : $ce=$?s152244[${1.85}][${1.5}]
 $damage=${$<ce>*($RAP*0.250)}
 
 Name             : Feral Swipe (id=202045) [Spell Family (11)] 
@@ -5016,8 +5037,8 @@ Effects          :
                    Base Value: -15000 | Scaled Value: -15000 | Misc Value: 11 | Target: Self (1)
                    Affected Spells: Hex (51514)
                    Family Flags: 47
-Description      : Your Hex target is slowed by $378080s1% during Hex and for $378080d after it ends.
-
+Description      : Your Hex target is slowed by $378080s1% during Hex and for $378080d after it ends.
+
 Reduces the cooldown of Hex by ${($m1/1000)*-1} sec.
 
 Name             : Control of Lava (id=204395) [Spell Family (11)] 
@@ -5162,7 +5183,7 @@ Effects          :
 #1 (id=307454)   : Apply Aura (6) | Proc Trigger Spell (42): (195256)
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 195256 | Radius: 0 - 10 yards | Target: Source (22) -> Ally in Area (30)
 Description      : Whenever you attack with enhanced weapons you have a chance to enhance up to $s1 allies, causing their attacks and spellcasts to deal additional Nature damage.
-Tooltip          : Empowered with lightning.
+Tooltip          : Empowered with lightning.
 Attacks and spellcasts have a chance to deal additional Nature damage.
 
 Name             : Eye of the Twisting Nether (id=207994) [Spell Family (4), Passive] 
@@ -5453,8 +5474,8 @@ Effects          :
 #2 (id=341410)   : Apply Aura (6) | Dummy (4)
                    Base Value: 10 | Scaled Value: 10 | Target: Self (1)
                    Modified By: Enhancement Shaman (137041 effect#12), Charged Conduit (468625 effect#2)
-Description      : $?s454009[Tempest, ][]$?s137040[Earth Shock, Elemental Blast, and Earthquake][Lightning Bolt and Chain Lightning] make your target a Lightning Rod for $197209d.
- 
+Description      : $?s454009[Tempest, ][]$?s137040[Earth Shock, Elemental Blast, and Earthquake][Lightning Bolt and Chain Lightning] make your target a Lightning Rod for $197209d.
+ 
 Lightning Rods take $s2% of all damage you deal with $?s454009[Tempest, Lightning Bolt,][Lightning Bolt] and Chain Lightning.
 
 Name             : Icefury (id=210714) [Spell Family (11)] 
@@ -5488,8 +5509,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Resource: maelstrom | Target: Self (1)
 #4 (id=1173035)  : Apply Aura (6) | Dummy (4) | Attributes: Suppress Points Stacking (6)
                    Base Value: 4 | Scaled Value: 4 | Target: Self (1)
-Description      : Hurls frigid ice at the target, dealing $s1 Frost damage and causing your next Frost Shock to deal $s2% increased damage, damage $s4 additional $Ltarget:targets;, and generate $343725s7 additional Maelstrom.
-
+Description      : Hurls frigid ice at the target, dealing $s1 Frost damage and causing your next Frost Shock to deal $s2% increased damage, damage $s4 additional $Ltarget:targets;, and generate $343725s7 additional Maelstrom.
+
 |cFFFFFFFFGenerates $343725s8 Maelstrom.|r
 Tooltip          : Frost Shock damage increased by $w2%.
 
@@ -5545,7 +5566,8 @@ Cooldown         : 1200 seconds
 Attributes       : Allow Item Spell In PvP (13), Not Shapeshifted (16)
 Effects          :
 #1 (id=312331)   : Summon Guardian (28)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 106378 | Misc Value 2: 61 | Target: Front Left of Self (44)
+                   Base Value: 1 | Scaled Value: 1 | Summon NPC ID: 106378 | Summon Properties ID: 61 | Control Type: Guardian (1) | Slot: None (0) | Target: Front Left of Self (44)
+                   Summon Flags: Help When Summoned (1)
 Description      : Summons one of Vol'jin's Serpent Wards at the feet of the caster for $d that repeatedly attacks any encroaching critters within $210859r yards for $210859s1 Fire damage.
 
 Name             : Flame Spit (id=210859) [Spell Family (11), Hidden] 
@@ -5879,8 +5901,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | SP Coefficient: 6.28695 | PvP Coefficient: 0.89 | Target: Targeted Enemy (6)
 #2 (id=326662)   : Energize Power (30)
                    Base Value: 0 | Scaled Value: 0 | Resource: maelstrom | Target: Self (1)
-Description      : Hurls frigid ice at the target, dealing $?a382032[${$s1*($382032s1+$168534s2)/100}][${$s1*$168534s2/100}] Frost damage.
-
+Description      : Hurls frigid ice at the target, dealing $?a382032[${$s1*($382032s1+$168534s2)/100}][${$s1*$168534s2/100}] Frost damage.
+
 |cFFFFFFFFGenerates $s2 Maelstrom.|r
 
 Name             : Stormbringer (id=222251) 
@@ -5925,8 +5947,8 @@ Effects          :
                    Affected Spells: Windfury Attack (25504), Stormstrike (32175), Stormstrike Off-Hand (32176), Windfury Attack (33750), Windstrike (115357), Windstrike Off-Hand (115360), Sundering (197214), Alpha Wolf (198455), Feral Lunge (215802), Fire Nova (333977), Doom Winds (384352), Tremor (455622), Doom Winds (466772), Sundering (467283), Doom Winds (469270), Primordial Fire (1218113), Primordial Frost (1218116), Primordial Lightning (1218118)
                    Family Flags: 58
 Description      : $@spelldesc262624
-Tooltip          : Increases Fire damage dealt from your abilities by $s1%.
-
+Tooltip          : Increases Fire damage dealt from your abilities by $s1%.
+
 Increases Physical damage dealt from your abilities by $s3%.
 
 Name             : Icy Edge (id=224126) [Spell Family (11)] 
@@ -5959,10 +5981,10 @@ Effects          :
                    Affected Spells: Windfury Attack (25504), Stormstrike (32175), Stormstrike Off-Hand (32176), Windfury Attack (33750), Windstrike (115357), Windstrike Off-Hand (115360), Sundering (197214), Alpha Wolf (198455), Feral Lunge (215802), Fire Nova (333977), Doom Winds (384352), Tremor (455622), Doom Winds (466772), Sundering (467283), Doom Winds (469270), Primordial Fire (1218113), Primordial Frost (1218116), Primordial Lightning (1218118)
                    Family Flags: 58
 Description      : $@spelldesc262624
-Tooltip          : Increases Frost damage dealt from your abilities by $s1%.
-
+Tooltip          : Increases Frost damage dealt from your abilities by $s1%.
+
 Increases Physical damage dealt from your abilities by $s3%.
-Variables        : $mastery=$?s77223[${1+0.01*$77223m1}][${1}]
+Variables        : $mastery=$?s77223[${1+0.01*$77223m1}][${1}]
 $damage=${($AP*0.35)*(1+($137041s1/100))*$<mastery>*(1+$@versadmg)}
 
 Name             : Crackling Surge (id=224127) [Spell Family (11)] 
@@ -5998,8 +6020,8 @@ Effects          :
                    Affected Spells: Windfury Attack (25504), Stormstrike (32175), Stormstrike Off-Hand (32176), Windfury Attack (33750), Windstrike (115357), Windstrike Off-Hand (115360), Sundering (197214), Alpha Wolf (198455), Feral Lunge (215802), Fire Nova (333977), Doom Winds (384352), Tremor (455622), Doom Winds (466772), Sundering (467283), Doom Winds (469270), Primordial Fire (1218113), Primordial Frost (1218116), Primordial Lightning (1218118)
                    Family Flags: 58
 Description      : $@spelldesc262624
-Tooltip          : Increases Nature damage dealt from your abilities by $s1%.
-
+Tooltip          : Increases Nature damage dealt from your abilities by $s1%.
+
 Increases Physical damage dealt from your abilities by $s3%.
 
 Name             : Pristine Proto-Scale Girdle (id=224837) [Spell Family (11), Passive] 
@@ -6125,7 +6147,8 @@ Family Flags     : 86
 Attributes       : Do Not Log (8), Allow Cast While Dead (23), Ignore Line of Sight (66), Not an Action (92), Always AOE Line of Sight (186), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=340437)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 113845 | Misc Value 2: 3934 | Target: at Self (18)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 113845 | Summon Properties ID: 3934 | Control Type: Guardian (1) | Slot: Unknown(-1) | Target: at Self (18)
+                   Summon Flags: Help When Summoned (1), Cannot Dismiss (5), Join Summoners Spawn Group (9), Do Not Toggle (10), Despawn When Expired (11)
 Description      : $@spelldesc105174
 
 Name             : Feral Spirit (id=228562) [Spell Family (11)] 
@@ -6145,7 +6168,8 @@ Family Flags     : 48
 Attributes       : Not Shapeshifted (16), No Threat (42), No Aura Icon (60), Allow While Not Shapeshifted (caster form) (83), Suppress Target Procs (113), Do Not Display Range (126), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=344190)   : Summon Guardian (28)
-                   Base Value: 2 | Scaled Value: 2 | Misc Value: 29264 | Misc Value 2: 1161 | Radius: 3 yards | Target: at Target Back (65)
+                   Base Value: 2 | Scaled Value: 2 | Summon NPC ID: 29264 | Summon Properties ID: 1161 | Control Type: Guardian (1) | Slot: None (0) | Radius: 3 yards | Target: at Target Back (65)
+                   Summon Flags: Join Summoners Spawn Group (9), Despawn When Expired (11), Save Pet Autocasts (14), Unit Clutter (22), Summoned At Group Formation Position (27)
                    Modified By: Shaman Enhancement 11.0 Class Set 4pc (453708 effect#1)
 Description      : $@spelldesc51533
 Variables        : $percent=$?s63271[${$58877m1*1.4}][${$58877m1}]
@@ -6162,7 +6186,7 @@ Effects          :
 #1 (id=344495)   : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 Description      : $@spelldesc134732
-Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
+Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
 Damage taken increased by $w2.][]
 
 Name             : Furious Winds (id=228887) [Spell Family (11)] 
@@ -6259,7 +6283,7 @@ Effects          :
                    Base Value: 10 | Scaled Value: 10 | Target: Self (1)
 #4 (id=1050632)  : Apply Aura (6) | Periodic Trigger Spell (23): Tidebringer every 10 seconds
                    Base Value: 1 | Scaled Value: 1 | Trigger Spell: 236502 | Target: Self (1)
-Description      : Every $t4 sec, the cast time of your next Chain Heal is reduced by $236502m1%, and jump distance increased by $236502m2%. Maximum of $m2 charges.
+Description      : Every $t4 sec, the cast time of your next Chain Heal is reduced by $236502m1%, and jump distance increased by $236502m2%. Maximum of $m2 charges.
 
 
 Name             : Tidebringer (id=236502) [Spell Family (11)] 
@@ -6373,10 +6397,10 @@ Attributes       : Passive (6), Include In Advanced Combat Log (72), Not In Aren
 Effects          :
 #1 (id=463968)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Gain one of the following talents based on your specialization:
-
-|cFFFFFFFFElemental:|r Echo of the Elements
-|cFFFFFFFFEnhancement:|r Landslide
+Description      : Gain one of the following talents based on your specialization:
+
+|cFFFFFFFFElemental:|r Echo of the Elements
+|cFFFFFFFFEnhancement:|r Landslide
 |cFFFFFFFFRestoration:|r Echo of the Elements
 
 Name             : Soul of the Farseer (id=247600) [Spell Family (11), Passive] 
@@ -6515,8 +6539,8 @@ Effects          :
 #3 (id=843163)   : Apply Aura (6) | Dummy (4)
                    Base Value: 20 | Scaled Value: 20 | Misc Value: 22 | Target: Self (1)
 Description      : $@spelldesc190493
-Tooltip          : Your next Earth Shock $?s117014[or Elemental Blast ][]will deal an additional ${$s1*$260113s1} Nature damage to the target.
-
+Tooltip          : Your next Earth Shock $?s117014[or Elemental Blast ][]will deal an additional ${$s1*$260113s1} Nature damage to the target.
+
 Your next Earthquake's cast time is reduced by ${$min(-$s2,100)}%, and your next Earthquake's damage is increased by $s3%.
 
 Name             : Master of the Elements (id=260734) [Spell Family (11)] 
@@ -6576,7 +6600,7 @@ Effects          :
                    Base Value: -5 | Scaled Value: -5 | Misc Value: 0x7f | Target: Self (1)
                    Affected School(s): All
 Description      : $@spelldesc260878
-Tooltip          : Movement speed increased by $s1%
+Tooltip          : Movement speed increased by $s1%
 Damage taken reduced by $s2%.
 
 Name             : Spirit Wolf (id=260882) [Spell Family (11), Hidden] 
@@ -6626,7 +6650,8 @@ Family Flags     : 48
 Attributes       : Not Shapeshifted (16), No Threat (42), No Aura Icon (60), Allow While Not Shapeshifted (caster form) (83), Suppress Target Procs (113), Do Not Display Range (126), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=623979)   : Summon Guardian (28)
-                   Base Value: 2 | Scaled Value: 2 | Misc Value: 100820 | Misc Value 2: 1161 | Target: Self (1)
+                   Base Value: 2 | Scaled Value: 2 | Summon NPC ID: 100820 | Summon Properties ID: 1161 | Control Type: Guardian (1) | Slot: None (0) | Target: Self (1)
+                   Summon Flags: Join Summoners Spawn Group (9), Despawn When Expired (11), Save Pet Autocasts (14), Unit Clutter (22), Summoned At Group Formation Position (27)
                    Modified By: Shaman Enhancement 11.0 Class Set 4pc (453708 effect#1)
 Description      : $@spelldesc51533
 Variables        : $percent=$?s63271[${$58877m1*1.4}][${$58877m1}]
@@ -6794,7 +6819,8 @@ Family Flags     : 48
 Attributes       : Not Shapeshifted (16), No Threat (42), No Aura Icon (60), Allow While Not Shapeshifted (caster form) (83), Suppress Target Procs (113), Do Not Display Range (126), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=722305)   : Summon Guardian (28)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 138121 | Misc Value 2: 1161 | Target: Self (1)
+                   Base Value: 1 | Scaled Value: 1 | Summon NPC ID: 138121 | Summon Properties ID: 1161 | Control Type: Guardian (1) | Slot: None (0) | Target: Self (1)
+                   Summon Flags: Join Summoners Spawn Group (9), Despawn When Expired (11), Save Pet Autocasts (14), Unit Clutter (22), Summoned At Group Formation Position (27)
 Description      : $@spelldesc51533
 Variables        : $percent=$?s63271[${$58877m1*1.4}][${$58877m1}]
 
@@ -7207,7 +7233,8 @@ Labels           : 292
 Attributes       : No Threat (42), Suppress Target Procs (113), Do Not Display Range (126), Aura Points On Client (268), Scales with Casting Item's Level (354)
 Effects          :
 #1 (id=728392)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 140787 | Misc Value 2: 4340 | Radius: 5 yards | Target: Left of Self (50)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 140787 | Summon Properties ID: 4340 | Control Type: Guardian (1) | Slot: Unknown(-1) | Radius: 5 yards | Target: Left of Self (50)
+                   Summon Flags: Help When Summoned (1), Despawn On Summoner Death (3), Join Summoners Spawn Group (9), Despawn When Expired (11), Save Pet Autocasts (14), Despawn On Summoner Logout (17), Unit Clutter (22)
 Description      : $@spelldesc275381
 
 Name             : Spark Elemental (id=275386) [Spell Family (11)] 
@@ -7223,7 +7250,8 @@ Labels           : 292
 Attributes       : No Threat (42), Suppress Target Procs (113), Do Not Display Range (126), Aura Points On Client (268), Scales with Casting Item's Level (354)
 Effects          :
 #1 (id=728393)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 140789 | Misc Value 2: 4340 | Radius: 5 yards | Target: Left of Self (50)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 140789 | Summon Properties ID: 4340 | Control Type: Guardian (1) | Slot: Unknown(-1) | Radius: 5 yards | Target: Left of Self (50)
+                   Summon Flags: Help When Summoned (1), Despawn On Summoner Death (3), Join Summoners Spawn Group (9), Despawn When Expired (11), Save Pet Autocasts (14), Despawn On Summoner Logout (17), Unit Clutter (22)
 Description      : $@spelldesc275381
 
 Name             : Lightning Conduit (id=275389) [Spell Family (11), Hidden] 
@@ -7715,8 +7743,8 @@ Effects          :
 #2 (id=845773)   : Energize Power (30)
                    Base Value: 0 | Scaled Value: 0 | Resource: maelstrom | Target: Self (1)
                    Modified By: Maelstrom (343725 effect#4)
-Description      : Hurls molten lava at the target, dealing $?a382032[${$s1*($382032s1+$168534s2)/100}][${$s1*$168534s2/100}] Fire damage. Lava Burst will always critically strike if the target is affected by Flame Shock.
-
+Description      : Hurls molten lava at the target, dealing $?a382032[${$s1*($382032s1+$168534s2)/100}][${$s1*$168534s2/100}] Fire damage. Lava Burst will always critically strike if the target is affected by Flame Shock.
+
 Generates $343725s4 Maelstrom.|r
 
 Name             : Tectonic Thunder (id=286967) [Spell Family (11)] 
@@ -7882,7 +7910,8 @@ Triggered By     : Thunderaan's Fury (287801)
 Attributes       : No Aura Cancel (31), Aura Points On Client (268)
 Effects          :
 #1 (id=751010)   : Summon Guardian (28)
-                   Base Value: 5 | Scaled Value: 5 | Misc Value: 148432 | Misc Value 2: 3755 | Radius: 2.5 yards | Target: Left of Self (50)
+                   Base Value: 5 | Scaled Value: 5 | Summon NPC ID: 148432 | Summon Properties ID: 3755 | Control Type: Guardian (1) | Slot: None (0) | Radius: 2.5 yards | Target: Left of Self (50)
+                   Summon Flags: Help When Summoned (1), Join Summoners Spawn Group (9), Don't Snap Sessile To Ground (20), Unit Clutter (22)
 #2 (id=751018)   : Apply Aura (6) | Add Percent Modifier (108): Spell Proc Chance (18)
                    Base Value: 100 | Scaled Value: 100 | Misc Value: 18 | Target: Self (1)
                    Affected Spells: Windfury Weapon (33757), Windfury Weapon (319773)
@@ -7965,7 +7994,7 @@ Effects          :
 #2 (id=755727)   : Apply Aura (6) | Decrease Movement Speed% (33)
                    Base Value: 0 | Scaled Value: 0 | Mechanic: Snare | Target: Targeted Enemy (6)
 Description      : $@spelldesc61882
-Tooltip          : Suffering Physical damage every $61882t2 sec with a chance to be knocked down.$?$w2!=0[
+Tooltip          : Suffering Physical damage every $61882t2 sec with a chance to be knocked down.$?$w2!=0[
 Movement speed reduced by $w2%.][]
 
 Name             : Earthquake (id=290432) 
@@ -8117,7 +8146,7 @@ Attributes       : Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not
 Effects          :
 #1 (id=803022)   : Server Side Script (77)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : $@spelldesc2645
+Description      : $@spelldesc2645
 
 
 Name             : Flametongue Weapon (desc=Weapon Imbue) (id=318038) [Spell Family (11)] 
@@ -8182,7 +8211,7 @@ Effects          :
 #3 (id=829511)   : Apply Aura (6) | Dummy (4)
                    Base Value: 30 | Scaled Value: 30 | Misc Value: 22 | Target: Self (1)
 Description      : $@spelldesc61882
-Tooltip          : Cast time of your next Earthquake reduced by $w1%.
+Tooltip          : Cast time of your next Earthquake reduced by $w1%.
 Damage of your next earthquake increased by $w2%.
 
 Name             : Windfury Weapon (id=319773) [Spell Family (11), Hidden] 
@@ -8247,8 +8276,8 @@ Effects          :
                    Affected Spells (Category): Stormstrike (17364), Windstrike (115356)
 #3 (id=1185758)  : Apply Aura (6) | Proc Trigger Spell (42): Stormblast
                    Base Value: 1 | Scaled Value: 1 | Trigger Spell: 470466 | Target: Self (1)
-Description      : Stormstrike has an additional charge.
-
+Description      : Stormstrike has an additional charge.
+
 Stormsurge now also causes your next Stormstrike to deal $s1% additional damage as Nature damage, stacking up to $470466u times.
 
 Name             : Chain Harvest (desc=Venthyr) (id=320674) [Spell Family (11)] 
@@ -8272,10 +8301,10 @@ Effects          :
                    Base Value: 3 | Scaled Value: 3 | Target: Current Target (25)
 #2 (id=807997)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Radius: 0 - 20 yards | Target: at Target (63) -> at any in Area (8)
-Description      : Send a wave of anima at the target, which then jumps to additional nearby targets. Deals $320752s1 Shadow damage to up to 5 enemies, and restores $320751s1 health to up to 5 allies.
-
-For each target critically struck, the cooldown of Chain Harvest is reduced by 5 sec.$?s168534[
-
+Description      : Send a wave of anima at the target, which then jumps to additional nearby targets. Deals $320752s1 Shadow damage to up to 5 enemies, and restores $320751s1 health to up to 5 allies.
+
+For each target critically struck, the cooldown of Chain Harvest is reduced by 5 sec.$?s168534[
+
 Generates $368583s1 Maelstrom per target damaged or healed.][]
 
 Name             : Surge of Earth (id=320746) [Spell Family (11)] 
@@ -8452,7 +8481,8 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Aura Icon (60),
 Aura Interrupt   : Leave World (19), Enter World (22)
 Effects          :
 #1 (id=813920)   : Summon Guardian (28)
-                   Base Value: 5 | Scaled Value: 5 | Misc Value: 166523 | Misc Value 2: 4715 | Target: at Area (87)
+                   Base Value: 5 | Scaled Value: 5 | Summon NPC ID: 166523 | Summon Properties ID: 4715 | Control Type: Guardian (1) | Slot: Unknown(-1) | Target: at Area (87)
+                   Summon Flags: Help When Summoned (1), Don't Snap Sessile To Ground (20)
 #2 (id=813921)   : Apply Aura (6) | Dummy (4)
                    Base Value: 3 | Scaled Value: 3 | Target: Self (1)
 #3 (id=813922)   : Dummy (3)
@@ -8465,8 +8495,8 @@ Effects          :
                    Base Value: 6 | Scaled Value: 6 | Radius: 8 yards | Target: at Area (87)
 #7 (id=814138)   : Apply Aura (6) | Override Action Spell (Misc w/ Base) (332): Vesper Totem overrides Vesper Totem
                    Base Value: 324519 | Scaled Value: 324519 | Misc Value: 324386 | Target: Self (1)
-Description      : Summon a totem at the target location for $d. Your next $s2 damage spells or abilities will cause the totem to radiate $324520s1 Arcane damage to up to $324520I enemies near the totem, and your next $s4 healing spells will heal up to $s6 allies near the totem for $324522s1 health.
-
+Description      : Summon a totem at the target location for $d. Your next $s2 damage spells or abilities will cause the totem to radiate $324520s1 Arcane damage to up to $324520I enemies near the totem, and your next $s4 healing spells will heal up to $s6 allies near the totem for $324522s1 health.
+
 Casting this ability again while the totem is active will relocate the totem.
 
 Name             : Vesper Totem (desc=Kyrian) (id=324519) [Spell Family (11)] 
@@ -8540,7 +8570,7 @@ Effects          :
                    Affected School(s): All
                    Modified By: Spouting Spirits (462383 effect#1)
 Description      : $@spelldesc98008
-Tooltip          : Damage taken reduced by $s1%.
+Tooltip          : Damage taken reduced by $s1%.
 Health periodically normalized among other affected party and raid members.
 
 Name             : Primordial Wave (desc=Necrolord) (id=326059) [Spell Family (11)] 
@@ -8569,8 +8599,8 @@ Effects          :
                    Base Value: 80 | Scaled Value: 80 | Target: Current Target (25)
 #4 (id=871501)   : Dummy (3)
                    Base Value: 150 | Scaled Value: 150 | Target: Current Target (25)
-Description      : Blast your target with a Primordial Wave, dealing $327162s1 Shadow damage and apply Flame Shock to an enemy, or $?a137039[heal an ally for $327163s1 and apply Riptide to them][heal an ally for $327163s1].
-
+Description      : Blast your target with a Primordial Wave, dealing $327162s1 Shadow damage and apply Flame Shock to an enemy, or $?a137039[heal an ally for $327163s1 and apply Riptide to them][heal an ally for $327163s1].
+
 Your next $?a137040[Lava Burst]?a137041[Lightning Bolt][Healing Wave] will also hit all targets affected by your $?a137040|a137041[Flame Shock][Riptide] for $?a137039[$s2%]?a137040[$s3%][$s4%] of normal $?a137039[healing][damage].
 
 Name             : Primordial Wave (desc=Necrolord) (id=327161) [Spell Family (11), Hidden] 
@@ -8666,10 +8696,10 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 328933 | Target: Self (1)
 #4 (id=871384)   : Dummy (3)
                    Base Value: 3 | Scaled Value: 3 | Target: Self (1)
-Description      : Transfer the life force of up to $328928I enemies in the targeted area, dealing ${($328928s1*$d/$t2) + $328928s1} Nature damage evenly split to each enemy target over $d. $?a137041[
-
-Fully channeling Fae Transfusion generates $s4 $Lstack:stacks; of Maelstrom Weapon.][]
-
+Description      : Transfer the life force of up to $328928I enemies in the targeted area, dealing ${($328928s1*$d/$t2) + $328928s1} Nature damage evenly split to each enemy target over $d. $?a137041[
+
+Fully channeling Fae Transfusion generates $s4 $Lstack:stacks; of Maelstrom Weapon.][]
+
 Pressing Fae Transfusion again within $328933d will release $s1% of all damage from Fae Transfusion, healing up to $328930s2 allies within $328930A1 yds.
 
 Name             : Fae Transfusion (desc=Night Fae) (id=328928) [Spell Family (11)] 
@@ -8785,10 +8815,10 @@ Effects          :
 #1 (id=823191)   : Apply Aura (6) | Area Trigger (395)
                    Base Value: 100 | Scaled Value: 100 | Misc Value: 3691 | Target: Current Target (25)
 Description      : $@spelldesc61882
-Variables        : $mawPower=$?a329580[${1+($329580m5/100)}][${1}]
-$maelSup=$?a443447[${1+($443447s3/100)}][${1}]
-$warWithinSet=$?a453684[${1+($453684s2/100)}][${1}]
-$voltaicSurge=$?a454919[${1+($454919s1/100)}][${1}]
+Variables        : $mawPower=$?a329580[${1+($329580m5/100)}][${1}]
+$maelSup=$?a443447[${1+($443447s3/100)}][${1}]
+$warWithinSet=$?a453684[${1+($453684s2/100)}][${1}]
+$voltaicSurge=$?a454919[${1+($454919s1/100)}][${1}]
 $damage=${$SPN*0.5*$d/$t2*(1+$@versadmg)*(($137040s1+100)/100)*$<mawPower>*$<maelSup>*$<warWithinSet>*$<voltaicSurge>}
 
 Name             : Echo of the Elements (id=333919) [Spell Family (11), Passive, Hidden] 
@@ -9029,7 +9059,7 @@ Effects          :
                    Affected Spells: Chain Heal (1064), Healing Wave (77472)
                    Family Flags: 8, 80
 Description      : $@spelldesc335891
-Tooltip          : Cast time of Healing Wave and Chain Heal reduced by $s1%.
+Tooltip          : Cast time of Healing Wave and Chain Heal reduced by $s1%.
 Mana cost of Healing Wave and Chain Heal reduced by $s2%.
 
 Name             : Jonat's Natural Focus (id=335893) [Spell Family (11), Passive] 
@@ -9145,8 +9175,8 @@ Attributes       : Passive (6), Can Proc From Procs (122), Aura Points On Client
 Effects          :
 #1 (id=832819)   : Apply Aura (6) | Proc Trigger Spell (42): Doom Winds
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 335903 | Target: Self (1)
-Description      : Dropping Windfury Totem grants you $335903s1% chance to gain Windfury Weapon and increases Windfury Weapon damage by $335903s3% for $335903d. 
-
+Description      : Dropping Windfury Totem grants you $335903s1% chance to gain Windfury Weapon and increases Windfury Weapon damage by $335903s3% for $335903d. 
+
 This can only occur once every $335904d.
 
 Name             : Doom Winds (id=335903) [Spell Family (11)] 
@@ -9425,10 +9455,10 @@ Effects          :
 #1 (id=834318)   : Apply Aura (6) | Area Trigger (395)
                    Base Value: 100 | Scaled Value: 100 | Misc Value: 3691 | Target: Current Target (25)
 Description      : $@spelldesc61882
-Variables        : $mawPower=$?a329580[${1+($329580m5/100)}][${1}]
-$maelSup=$?a443447[${1+($443447s3/100)}][${1}]
-$warWithinSet=$?a453684[${1+($453684s2/100)}][${1}]
-$voltaicSurge=$?a454919[${1+($454919s1/100)}][${1}]
+Variables        : $mawPower=$?a329580[${1+($329580m5/100)}][${1}]
+$maelSup=$?a443447[${1+($443447s3/100)}][${1}]
+$warWithinSet=$?a453684[${1+($453684s2/100)}][${1}]
+$voltaicSurge=$?a454919[${1+($454919s1/100)}][${1}]
 $damage=${$SPN*0.5*$d/$t2*(1+$@versadmg)*(($137040s1+100)/100)*$<mawPower>*$<maelSup>*$<warWithinSet>*$<voltaicSurge>}
 
 Name             : Ancestral Reminder (id=336741) [Spell Family (11), Passive] 
@@ -9893,7 +9923,8 @@ Family Flags     : 48
 Attributes       : Not Shapeshifted (16), No Threat (42), No Aura Icon (60), Allow While Not Shapeshifted (caster form) (83), Suppress Target Procs (113), Do Not Display Range (126), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=903616)   : Summon Guardian (28)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 184091 | Misc Value 2: 1161 | Target: Self (1)
+                   Base Value: 1 | Scaled Value: 1 | Summon NPC ID: 184091 | Summon Properties ID: 1161 | Control Type: Guardian (1) | Slot: None (0) | Target: Self (1)
+                   Summon Flags: Join Summoners Spawn Group (9), Despawn When Expired (11), Save Pet Autocasts (14), Unit Clutter (22), Summoned At Group Formation Position (27)
 Description      : $@spelldesc51533
 Variables        : $percent=$?s63271[${$58877m1*1.4}][${$58877m1}]
 
@@ -9911,7 +9942,8 @@ Family Flags     : 48
 Attributes       : Not Shapeshifted (16), No Threat (42), No Aura Icon (60), Allow While Not Shapeshifted (caster form) (83), Suppress Target Procs (113), Do Not Display Range (126), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=903620)   : Summon Guardian (28)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 184092 | Misc Value 2: 1161 | Target: Self (1)
+                   Base Value: 1 | Scaled Value: 1 | Summon NPC ID: 184092 | Summon Properties ID: 1161 | Control Type: Guardian (1) | Slot: None (0) | Target: Self (1)
+                   Summon Flags: Join Summoners Spawn Group (9), Despawn When Expired (11), Save Pet Autocasts (14), Unit Clutter (22), Summoned At Group Formation Position (27)
 Description      : $@spelldesc51533
 Variables        : $percent=$?s63271[${$58877m1*1.4}][${$58877m1}]
 
@@ -9929,7 +9961,8 @@ Family Flags     : 48
 Attributes       : Not Shapeshifted (16), No Threat (42), No Aura Icon (60), Allow While Not Shapeshifted (caster form) (83), Suppress Target Procs (113), Do Not Display Range (126), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=903621)   : Summon Guardian (28)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 184093 | Misc Value 2: 1161 | Target: Self (1)
+                   Base Value: 1 | Scaled Value: 1 | Summon NPC ID: 184093 | Summon Properties ID: 1161 | Control Type: Guardian (1) | Slot: None (0) | Target: Self (1)
+                   Summon Flags: Join Summoners Spawn Group (9), Despawn When Expired (11), Save Pet Autocasts (14), Unit Clutter (22), Summoned At Group Formation Position (27)
 Description      : $@spelldesc51533
 Variables        : $percent=$?s63271[${$58877m1*1.4}][${$58877m1}]
 
@@ -9949,7 +9982,8 @@ Family Flags     : 48
 Attributes       : Not Shapeshifted (16), No Threat (42), No Aura Icon (60), Allow While Not Shapeshifted (caster form) (83), Suppress Target Procs (113), Do Not Display Range (126), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=903636)   : Summon Guardian (28)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 29264 | Misc Value 2: 1161 | Radius: 3 yards | Target: at Target Back (65)
+                   Base Value: 1 | Scaled Value: 1 | Summon NPC ID: 29264 | Summon Properties ID: 1161 | Control Type: Guardian (1) | Slot: None (0) | Radius: 3 yards | Target: at Target Back (65)
+                   Summon Flags: Join Summoners Spawn Group (9), Despawn When Expired (11), Save Pet Autocasts (14), Unit Clutter (22), Summoned At Group Formation Position (27)
 Description      : $@spelldesc51533
 Variables        : $percent=$?s63271[${$58877m1*1.4}][${$58877m1}]
 
@@ -10370,7 +10404,7 @@ Effects          :
                    Affected Spells: Healing Surge (8004), Healing Wave (77472)
                    Family Flags: 7, 80
                    Modified By: Elemental Shaman (137040 effect#8)
-Description      : Your Healing $?a137039[Wave][Surge] is $s1% more effective on yourself.
+Description      : Your Healing $?a137039[Wave][Surge] is $s1% more effective on yourself.
 
 
 Name             : Call of Fire (id=378255) [Spell Family (11), Passive] 
@@ -10385,9 +10419,9 @@ Attributes       : Passive (6), No Aura Icon (60), Do Not Log on Learn (355)
 Effects          :
 #1 (id=1006598)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Ascendance summons a $?a117013[Primal][Greater] Fire Elemental to rain destruction on your enemies for $188592d. 
-
-While the Fire Elemental is active, Flame Shock deals damage ${100*(1/(1+$188592s2/100)-1)}% faster, and newly applied Flame Shocks last $188592s3% longer.
+Description      : Ascendance summons a $?a117013[Primal][Greater] Fire Elemental to rain destruction on your enemies for $188592d. 
+
+While the Fire Elemental is active, Flame Shock deals damage ${100*(1/(1+$188592s2/100)-1)}% faster, and newly applied Flame Shocks last $188592s3% longer.
 
 
 Name             : Flames of the Cauldron (id=378266) [Spell Family (11), Passive, Hidden] 
@@ -10411,8 +10445,8 @@ Effects          :
 #3 (id=1268048)  : Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Cooldown (11)
                    Base Value: -1500 | Scaled Value: -1500 | PvP Coefficient: 2 | Misc Value: 11 | Misc Value 2: 4143 (Label) | Target: Self (1)
                    Affected Spells (Label): Voltaic Blaze (470057), Voltaic Blaze (1259101)
-Description      : Reduces the cooldown of Flame Shock and Voltaic Blaze by ${$s2/-1000}.1 sec.
-
+Description      : Reduces the cooldown of Flame Shock and Voltaic Blaze by ${$s2/-1000}.1 sec.
+
 Flame Shock deals damage ${100*(1/(1+$m1/100)-1)}% faster.
 
 Name             : Deeply Rooted Elements (id=378270) [Spell Family (11), Passive, Hidden] 
@@ -10438,11 +10472,11 @@ Effects          :
                    Base Value: 6 | Scaled Value: 6 | Target: Self (1)
 #4 (id=1006633)  : Apply Aura (6) | Dummy (4)
                    Base Value: 7 | Scaled Value: 7 | Target: Self (1)
-Description      : $?a137039[Casting Riptide]?a137040[Each Maelstrom spent][Each stack of Maelstrom Weapon consumed] has a $?a137039[$s4]?a137040[${$s2/100}.2][${$s3/10}.1]% chance to activate Ascendance for ${$m1/1000}.1 sec.
-
-$?a137039[$@spellicon114052 $@spellname114052
-$@spelldesc114052]?a137040[$@spellicon114050 $@spellname114050
-$@spelldesc114050][$@spellicon114051 $@spellname114051
+Description      : $?a137039[Casting Riptide]?a137040[Each Maelstrom spent][Each stack of Maelstrom Weapon consumed] has a $?a137039[$s4]?a137040[${$s2/100}.2][${$s3/10}.1]% chance to activate Ascendance for ${$m1/1000}.1 sec.
+
+$?a137039[$@spellicon114052 $@spellname114052
+$@spelldesc114052]?a137040[$@spellicon114050 $@spellname114050
+$@spelldesc114050][$@spellicon114051 $@spellname114051
 Transform into an Air Ascendant for $114051d and unleash Doom Winds, reducing the cooldown and cost of Stormstrike by $114051s9%, and transforming your auto attack and Stormstrike into Wind attacks which bypass armor and have a $114089r yd range.]
 
 Name             : Acid Rain (id=378443) [Spell Family (11), Passive, Hidden] 
@@ -10490,7 +10524,7 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | SP Coefficient: 1 | PvP Coefficient: 1.3 | Radius: 0 - 11 yards | Target: at Area (87) -> at Enemy in Area (16)
 #2 (id=1017380)  : Dummy (3)
                    Base Value: 5 | Scaled Value: 5
-Description      : $@spelldesc378443
+Description      : $@spelldesc378443
 
 
 Name             : Greater Purge (id=378773) [Spell Family (11)] 
@@ -10657,8 +10691,8 @@ Effects          :
 #2 (id=1283600)  : Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Effect 1 (3)
                    Base Value: 50 | Scaled Value: 50 | Misc Value: 3 | Misc Value 2: 5951 (Label) | Target: Self (1)
                    Affected Spells (Label): Brimming with Life (381684)
-Description      : Stamina increased by $s1%.
-
+Description      : Stamina increased by $s1%.
+
 While you are at full health, Reincarnation cools down $s2% faster.
 
 Name             : Swelling Maelstrom (id=381707) [Spell Family (11), Passive, Hidden] 
@@ -10677,8 +10711,8 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
                    Affected Spells: Earth Shock (8042), Earthquake (61882), Earthquake (77478), Elemental Blast (117014), Elemental Blast Overload (120588), Earthquake (298762), Earthquake Overload (298765), Earthquake (329801), Earthquake (336740), Elemental Blast (344645), Earth Shock Overload (381725), Earthquake (462620)
                    Family Flags: 20, 83, 98, 108
-Description      : Increases your maximum Maelstrom by $s1.
-
+Description      : Increases your maximum Maelstrom by $s1.
+
 Increases Earth Shock, Elemental Blast, and Earthquake damage by $s2%.
 
 Name             : Eye of the Storm (id=381708) [Spell Family (11), Passive, Hidden] 
@@ -10709,8 +10743,8 @@ Effects          :
 #5 (id=1020403)  : Apply Aura (6) | Add Flat Modifier (107): Spell Effect 4 (32)
                    Base Value: -10 | Scaled Value: -10 | Misc Value: 32 | Target: Self (1)
                    Family Flags: 46
-Description      : Reduces the Maelstrom cost of Earth Shock and Earthquake by $s1.
-
+Description      : Reduces the Maelstrom cost of Earth Shock and Earthquake by $s1.
+
 Reduces the Maelstrom cost of Elemental Blast by $s3.
 
 Name             : Earth Shock Overload (id=381725) [Spell Family (11)] 
@@ -10744,8 +10778,8 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1012743)  : Apply Aura (6) | Dummy (4)
                    Base Value: 50 | Scaled Value: 50 | Target: Self (1)
-Description      : Earth Shock, Elemental Blast, and Earthquake can trigger your Mastery: Elemental Overload at $s1% effectiveness.
-
+Description      : Earth Shock, Elemental Blast, and Earthquake can trigger your Mastery: Elemental Overload at $s1% effectiveness.
+
 Overloaded Earthquakes do not knock enemies down.
 
 Name             : Primordial Bond (id=381755) [Spell Family (11)] 
@@ -10854,8 +10888,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 225 (coefficient=0.001) | Target: Self (1)
 #5 (id=1306903)  : Apply Aura (6) | Dummy (4) | Scaling Class: Restore Health/Resource (-2)
                    Base Value: 0 | Scaled Value: 225 (coefficient=0.001) | Target: Self (1)
-Description      : Your $?!s137041[Lava Burst][]$?s137039[ and Riptide][]$?s137041[Stormstrike][] casts restore $?a137040[$381931s1]?a137041[$404550s1][$404551s1] mana to you and $s1 allies nearest to you within $395192a1 yards.
-
+Description      : Your $?!s137041[Lava Burst][]$?s137039[ and Riptide][]$?s137041[Stormstrike][] casts restore $?a137040[$381931s1]?a137041[$404550s1][$404551s1] mana to you and $s1 allies nearest to you within $395192a1 yards.
+
 Allies can only benefit from one Shaman's Mana Spring effect at a time, prioritizing healers.
 
 Name             : Mana Spring (id=381931) [Spell Family (11)] 
@@ -10998,8 +11032,8 @@ Effects          :
                    Family Flags: 41
                    Modified By: Earthsurge (455590 effect#3)
 Description      : $@spelldesc382021
-Tooltip          : Heals $w1 every $t1 sec.$?$w2>0[
-
+Tooltip          : Heals $w1 every $t1 sec.$?$w2>0[
+
 Receiving $w2% increased healing from $@auracaster.][]
 
 Name             : Improved Flametongue Weapon (id=382027) [Spell Family (11), Passive, Hidden] 
@@ -11102,10 +11136,10 @@ Effects          :
                    Family Flags: 70
 #5 (id=1013230)  : Apply Aura (6) | Dummy (4)
                    Base Value: 50 | Scaled Value: 50 | Target: Self (1)
-Description      : Increases the damage dealt by Lightning Shield by $s3%$?s137040[ and causes it to generate an additional $s1 Maelstrom when triggered][]$?s137041[ and it has an additional $s2% chance to trigger Maelstrom Weapon when triggered][].
-
-Increases the healing done by Earth Shield by $s4%.
-
+Description      : Increases the damage dealt by Lightning Shield by $s3%$?s137040[ and causes it to generate an additional $s1 Maelstrom when triggered][]$?s137041[ and it has an additional $s2% chance to trigger Maelstrom Weapon when triggered][].
+
+Increases the healing done by Earth Shield by $s4%.
+
 $?s137039[Increases the amount of mana recovered when Water Shield is triggered by $s5%.][]
 
 Name             : Flow of the Tides (id=382039) [Spell Family (11), Passive, Hidden] 
@@ -11124,8 +11158,8 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 17 | Target: Self (1)
                    Affected Spells: Chain Heal (1064)
                    Family Flags: 8
-Description      : Chain Heal bounces an additional time and casting Chain Heal on a target affected by Riptide consumes Riptide, increasing the healing of your Chain Heal by $s1%.
-
+Description      : Chain Heal bounces an additional time and casting Chain Heal on a target affected by Riptide consumes Riptide, increasing the healing of your Chain Heal by $s1%.
+
 
 
 Name             : Surging Elements (id=382042) [Spell Family (11), Passive, Hidden] 
@@ -11242,10 +11276,10 @@ Effects          :
 #4 (id=1164399)  : Apply Aura (6) | Apply Percent Modifier w/ Label (218): Spell Range (5)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 5 | Misc Value 2: 3795 (Label) | Target: Self (1)
                    Affected Spells (Label): Chain Heal (458357)
-Description      : Increases the radius of your totem effects by $s3%.
-
-Increases the duration of your Earthbind and Earthgrab Totems by ${$s1/1000} sec.
-
+Description      : Increases the radius of your totem effects by $s3%.
+
+Increases the duration of your Earthbind and Earthgrab Totems by ${$s1/1000} sec.
+
 Increases the duration of your $?s157153[Cloudburst][Healing Stream], Tremor, Poison Cleansing, $?s137039[Ancestral Protection, Earthen Wall, ][]and Wind Rush Totems by ${$s2/1000}.1 sec.
 
 Name             : Winds of Al'Akir (id=382215) [Spell Family (11), Passive, Hidden] 
@@ -11336,8 +11370,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
                    Affected Spells: Earthliving Weapon (382024)
                    Family Flags: 81
-Description      : Earthliving receives $s1% additional benefit from Mastery: Deep Healing.
-
+Description      : Earthliving receives $s1% additional benefit from Mastery: Deep Healing.
+
 Healing Wave always triggers Earthliving on its target.
 
 Name             : Living Stream (id=382482) [Spell Family (11), Passive, Hidden] 
@@ -11484,8 +11518,8 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1014653)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Increases the number of Elemental Shields you can have active on yourself by 1.
-
+Description      : Increases the number of Elemental Shields you can have active on yourself by 1.
+
 You can have Earth Shield on yourself and one ally at the same time.
 
 Name             : Poison Cleansing Totem (id=383013) [Spell Family (11)] 
@@ -11512,7 +11546,8 @@ Effects          :
 #1 (id=1014656)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0
 #2 (id=1014657)  : Summon Guardian (28)
-                   Base Value: 5 | Scaled Value: 5 | Misc Value: 5923 | Misc Value 2: 5428 | Target: Front Left of Self (44)
+                   Base Value: 5 | Scaled Value: 5 | Summon NPC ID: 5923 | Summon Properties ID: 5428 | Control Type: Guardian (1) | Slot: Unknown(-1) | Target: Front Left of Self (44)
+                   Summon Flags: Help When Summoned (1), Don't Snap Sessile To Ground (20)
 Description      : Summons a totem at your feet that removes all Poison effects from a nearby party or raid member within $403922a yards every $383014t1 sec for $d.
 
 Name             : Poison Cleansing (id=383014) [Spell Family (11)] 
@@ -11675,8 +11710,8 @@ Effects          :
                    Affected School(s): All
                    Modified By: Earthen Harmony (382020 effect#3)
 Description      : $@spelldesc974
-Tooltip          : $?$w3!=0[Damage taken reduced by $w3%.
-
+Tooltip          : $?$w3!=0[Damage taken reduced by $w3%.
+
 ][]Heals for ${$w2*(1+$w1/100)} upon taking damage.
 
 Name             : Overflowing Maelstrom (id=384143) [Spell Family (11), Passive, Hidden] 
@@ -11698,8 +11733,8 @@ Effects          :
                    Base Value: 10 | Scaled Value: 10 | Target: Self (1)
 #5 (id=1310803)  : Apply Aura (6) | Dummy (4)
                    Base Value: 10 | Scaled Value: 10 | Target: Self (1)
-Description      : Maelstrom Weapon can now stack $s1 additional times.
-
+Description      : Maelstrom Weapon can now stack $s1 additional times.
+
 Each Maelstrom Weapon stacks consumed grants Overflowing Maelstrom, reducing the cast time of your next Healing Surge or Chain Heal by $s3%, and increasing their healing by $s4% up to $s5 times. This effect can be accumulated up to $410681u times.
 
 Name             : Raging Maelstrom (id=384149) [Spell Family (11), Passive, Hidden] 
@@ -11738,11 +11773,11 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Delay: 2_ms | Trigger Spell: 466772 | Target: Self (1)
 #2 (id=1183511)  : Trigger Spell (64): Doom Winds
                    Base Value: 0 | Scaled Value: 0 | Delay: 100_ms | Trigger Spell: 469270 | Target: at Self (18)
-Description      : Unleash a devastating storm around yourself, dealing $469270s1 Stormstrike damage every $466772s5 sec to nearby enemies for $466772d.
-
-Increases your chance to activate Windfury Weapon by $466772s1%, and the damage of Windfury Weapon by $466772s2%.
+Description      : Unleash a devastating storm around yourself, dealing $469270s1 Stormstrike damage every $466772s5 sec to nearby enemies for $466772d.
 
-Tooltip          : Chance to activate Windfury Weapon increased to ${$319773h}.1%.
+Increases your chance to activate Windfury Weapon by $466772s1%, and the damage of Windfury Weapon by $466772s2%.
+
+Tooltip          : Chance to activate Windfury Weapon increased to ${$319773h}.1%.
 Damage dealt by Windfury Weapon increased by $s2%.
 
 Name             : Elemental Weapons (id=384355) [Spell Family (11), Passive, Hidden] 
@@ -11832,8 +11867,8 @@ Effects          :
 #6 (id=1273323)  : Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Effect 1 (3)
                    Base Value: 2000 | Scaled Value: 2000 | Misc Value: 3 | Misc Value 2: 4093 (Label) | Target: Self (1)
                    Affected Spells (Label): Deeply Rooted Elements (378270)
-Description      : Doom Winds and Deeply Rooted Elements last ${$s5/1000} sec longer, and the cooldown of Ascendance is reduced by ${$s4/-1000} sec.
-
+Description      : Doom Winds and Deeply Rooted Elements last ${$s5/1000} sec longer, and the cooldown of Ascendance is reduced by ${$s4/-1000} sec.
+
 During Doom Winds or Ascendance, Stormstrike and Crash Lightning consume up to $s1 Maelstrom Weapon to discharge a Lightning Bolt or Chain Lightning at $s2% effectiveness at your enemy, whichever you most recently used.
 
 Name             : Lightning Strikes (id=384450) [Spell Family (11), Passive, Hidden] 
@@ -12661,7 +12696,7 @@ Effects          :
                    Base Value: 50 | Scaled Value: 50 | PvP Coefficient: 0.5 | Misc Value: 3 | Misc Value 2: 1114 (Label) | Target: Self (1)
                    Affected Spells (Label): Frost Shock (289439)
 Description      : $@spelldesc405566
-Tooltip          : Maelstrom generated from Lava Burst, Lightning Bolt, Icefury, and Frost Shock increased by $s1%.
+Tooltip          : Maelstrom generated from Lava Burst, Lightning Bolt, Icefury, and Frost Shock increased by $s1%.
 Critical damage dealt by Earthquake, Chain Lightning, and Lava Beam increased by $s2%.
 
 Name             : Stormweaver (desc=PvP Talent) (id=410673) [Spell Family (11), Passive, Hidden] 
@@ -12995,7 +13030,8 @@ Family Flags     : 48
 Attributes       : Not Shapeshifted (16), No Threat (42), No Aura Icon (60), Allow While Not Shapeshifted (caster form) (83), Suppress Target Procs (113), Do Not Display Range (126), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=1105027)  : Summon Guardian (28)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 212489 | Misc Value 2: 1161 | Target: Self (1)
+                   Base Value: 1 | Scaled Value: 1 | Summon NPC ID: 212489 | Summon Properties ID: 1161 | Control Type: Guardian (1) | Slot: None (0) | Target: Self (1)
+                   Summon Flags: Join Summoners Spawn Group (9), Despawn When Expired (11), Save Pet Autocasts (14), Unit Clutter (22), Summoned At Group Formation Position (27)
 Description      : $@spelldesc51533
 Variables        : $percent=$?s63271[${$58877m1*1.4}][${$58877m1}]
 
@@ -13095,8 +13131,8 @@ Effects          :
 #5 (id=1144388)  : Apply Aura (6) | Modify Cooldown Charge (Category) (411)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 1228 (Category) | Target: Self (1)
                    Affected Spells (Category): Riptide (61295)
-Description      : Lava Burst gains an additional charge and deals $s2% increased damage.$?a137039[
-
+Description      : Lava Burst gains an additional charge and deals $s2% increased damage.$?a137039[
+
 Riptide gains an additional charge and heals for $s3% more.][]
 
 Name             : Ancient Fellowship (id=443423) [Spell Family (11), Passive, Hidden] 
@@ -13249,9 +13285,9 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1139366)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : When an Ancestor departs, they cast $?a137040[Elemental Blast at a nearby enemy.][Hydrobubble on a nearby injured ally.
-
-$@spellicon444490 |cFFFFFFFF$@spellname444490|r
+Description      : When an Ancestor departs, they cast $?a137040[Elemental Blast at a nearby enemy.][Hydrobubble on a nearby injured ally.
+
+$@spellicon444490 |cFFFFFFFF$@spellname444490|r
 $@spelldesc444490]
 
 Name             : Maelstrom Supremacy (id=443447) [Spell Family (11), Passive, Hidden] 
@@ -13273,8 +13309,8 @@ Effects          :
                    Base Value: 25 | Scaled Value: 25 | PvP Coefficient: 0.8 | Target: Self (1)
                    Affected Spells: Chain Heal (1064), Healing Surge (8004), Healing Wave (77472), Downpour (207778), Downpour (462603)
                    Family Flags: 7, 8, 33, 80
-Description      : $?a137040[Increases the damage of Earth Shock, Elemental Blast, and Earthquake by $s1%.
-
+Description      : $?a137040[Increases the damage of Earth Shock, Elemental Blast, and Earthquake by $s1%.
+
 Increases the healing of Healing Surge and Chain Heal by $s2%.][Increases the healing done by Healing Wave, Downpour, and Chain Heal by $s2%.]
 
 Name             : Primordial Capacity (id=443448) [Spell Family (11), Passive, Hidden] 
@@ -13298,8 +13334,8 @@ Effects          :
                    Family Flags: 105
 #4 (id=1303703)  : Apply Aura (6) | Dummy (4)
                    Base Value: 2 | Scaled Value: 2 | Target: Self (1)
-Description      : Increases your maximum $?a137040[Maelstrom by $s1.][mana by $s2%.
-
+Description      : Increases your maximum $?a137040[Maelstrom by $s1.][mana by $s2%.
+
 Tidal Waves can now stack up to ${$s3+$s4} times.]
 
 Name             : Latent Wisdom (id=443449) [Spell Family (11), Passive, Hidden] 
@@ -13335,8 +13371,8 @@ Effects          :
 #1 (id=1139370)  : Apply Aura (6) | Dummy (4)
                    Base Value: 12 | Scaled Value: 12 | Target: Self (1)
                    Modified By: Heed My Call (443444 effect#2)
-Description      : $?a137040[Stormkeeper calls an Ancestor to your side for $445624d.][Unleash Life calls an Ancestor to your side for $s1 sec.]
-
+Description      : $?a137040[Stormkeeper calls an Ancestor to your side for $445624d.][Unleash Life calls an Ancestor to your side for $s1 sec.]
+
 Whenever you cast a healing or damaging spell, the Ancestor will cast a similar spell.
 
 Name             : Offering from Beyond (id=443451) [Spell Family (11), Passive, Hidden] 
@@ -13408,8 +13444,8 @@ Effects          :
                    Base Value: -100 | Scaled Value: -100 | Misc Value: 14 | Target: Self (1)
                    Affected Spells: Hex (51514)
                    Family Flags: 47
-Description      : Your next healing or damaging spell$?a1246131[ or Hex][] is instant, costs no mana, and deals $s6% increased damage and healing.
-
+Description      : Your next healing or damaging spell$?a1246131[ or Hex][] is instant, costs no mana, and deals $s6% increased damage and healing.
+
 If you know Nature's Swiftness, it is replaced by Ancestral Swiftness and causes Ancestral Swiftness to call an Ancestor to your side for $445624d.
 Tooltip          : Your next healing or damaging spell $?a1246131[or Hex ][]is instant, costs no mana, and deals $s6% increased damage and healing.
 
@@ -13434,8 +13470,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 1 | Target: Chain Heal Ally (45)
 #3 (id=1145492)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Chain Heal Ally (45)
-Description      : Surrounds your target in a protective water bubble for $d.
-
+Description      : Surrounds your target in a protective water bubble for $d.
+
 The shield absorbs the next $?a443449[${$s1*(1+$443449s1/100)}][$s1] incoming damage, but the absorb amount decays fully over its duration.
 Tooltip          : Absorbs $w1 damage.
 
@@ -13459,13 +13495,14 @@ Family Flags     : 15, 29
 Attributes       : Not Shapeshifted (16), No 'Summon + Dest from Client' Targeting Pathing Requirement (277), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=1141708)  : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 225409 | Misc Value 2: 5967 | Target: at Area (87)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 225409 | Summon Properties ID: 5967 | Control Type: Guardian (1) | Slot: Unknown(-1) | Target: at Area (87)
+                   Summon Flags: Help When Summoned (1), Don't Snap Sessile To Ground (20)
 #2 (id=1174985)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Radius: 10 yards | Target: at Area (87)
 #3 (id=1322409)  : Dummy (3)
                    Base Value: 25000 | Scaled Value: 25000
-Description      : $?a137039[Summons a totem at the target location that maintains Healing Rain with $455630s3% increased effectiveness for $d.
-
+Description      : $?a137039[Summons a totem at the target location that maintains Healing Rain with $455630s3% increased effectiveness for $d.
+
 |cFFFFFFFFReplaces Healing Rain.|r][Summons a totem at the target location that creates a Tremor immediately and every $455593t1 sec for $455622s1 Flamestrike damage. Damage reduced beyond $455622s2 targets. Lasts $d.]
 
 Name             : Whirling Elements (id=445024) [Spell Family (11), Passive, Hidden] 
@@ -13481,16 +13518,16 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1141749)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Elemental motes orbit around your Surging Totem. Your abilities consume the motes for enhanced effects. 
-
-$?a137041[|cFFFFFFFFAir:|r $@spelldesc453409
-
-|cFFFFFFFFEarth:|r $@spelldesc453406
-
-|cFFFFFFFFFire:|r $@spelldesc453405][|cFFFFFFFFWater:|r $@spelldesc453407
-
-|cFFFFFFFFAir:|r $@spelldesc453409
-
+Description      : Elemental motes orbit around your Surging Totem. Your abilities consume the motes for enhanced effects. 
+
+$?a137041[|cFFFFFFFFAir:|r $@spelldesc453409
+
+|cFFFFFFFFEarth:|r $@spelldesc453406
+
+|cFFFFFFFFFire:|r $@spelldesc453405][|cFFFFFFFFWater:|r $@spelldesc453407
+
+|cFFFFFFFFAir:|r $@spelldesc453409
+
 |cFFFFFFFFEarth:|r $@spelldesc453406]
 
 Name             : Totemic Rebound (id=445025) [Spell Family (11), Passive, Hidden] 
@@ -13549,8 +13586,8 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1141752)  : Apply Aura (6) | Dummy (4)
                    Base Value: -5000 | Scaled Value: -5000 | Target: Self (1)
-Description      : Successfully removing a harmful effect with Tremor Totem or Poison Cleansing Totem, or controlling an enemy with Capacitor Totem or Earthgrab Totem reduces the cooldown of the totem used by $/1000;s1 sec.
-
+Description      : Successfully removing a harmful effect with Tremor Totem or Poison Cleansing Totem, or controlling an enemy with Capacitor Totem or Earthgrab Totem reduces the cooldown of the totem used by $/1000;s1 sec.
+
 Cannot occur more than once every $457676d per totem.
 
 Name             : Imbuement Mastery (id=445028) [Spell Family (11), Passive, Hidden] 
@@ -13579,9 +13616,9 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 #5 (id=1180731)  : Apply Aura (6) | Dummy (4)
                    Base Value: 300 | Scaled Value: 300 | Target: Self (1)
-Description      : $?a137041[Increases the chance for Windfury Weapon to trigger by $s1% and increases its damage by $s2%.
-
-When Flametongue Weapon triggers from Windfury Weapon attacks, it has a chance to gather a whirl of flame around the target, dealing $s5% of its damage to all nearby enemies.][Increases the duration of your Earthliving effect by ${$s3/1000} sec.]
+Description      : $?a137041[Increases the chance for Windfury Weapon to trigger by $s1% and increases its damage by $s2%.
+
+When Flametongue Weapon triggers from Windfury Weapon attacks, it has a chance to gather a whirl of flame around the target, dealing $s5% of its damage to all nearby enemies.][Increases the duration of your Earthliving effect by ${$s3/1000} sec.]
 
 
 Name             : Amplification Core (id=445029) [Spell Family (11), Passive, Hidden] 
@@ -13676,9 +13713,9 @@ Effects          :
                    Base Value: 100 | Scaled Value: 100 | Misc Value: 15 | Target: Self (1)
                    Affected Spells: Flametongue Attack (10444), Flametongue Weapon (318038), Flametongue Weapon (319778), Flametongue Attack (467386), Flametongue Attack (467390)
                    Family Flags: 21
-Description      : $?a137041[Increases the critical strike chance of Flametongue Weapon by $s1%, and its critical strike damage by $s2%.][Learn a new weapon imbue, Tidecaller's Guard.
-
-$@spellicon457481 $@spellname457481
+Description      : $?a137041[Increases the critical strike chance of Flametongue Weapon by $s1%, and its critical strike damage by $s2%.][Learn a new weapon imbue, Tidecaller's Guard.
+
+$@spellicon457481 $@spellname457481
 $@spelldesc457481 ]
 
 Name             : Lively Totems (id=445034) [Spell Family (11), Passive, Hidden] 
@@ -13700,8 +13737,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #3 (id=1180357)  : Apply Aura (6) | Dummy (4)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
-Description      : $?a137041[Lava Lash has a chance to summon a Searing Totem to hurl Searing Bolts that deal $3606s1 Fire damage to a nearby enemy. Lasts $458101d.
-
+Description      : $?a137041[Lava Lash has a chance to summon a Searing Totem to hurl Searing Bolts that deal $3606s1 Fire damage to a nearby enemy. Lasts $458101d.
+
 Lava Lash and Voltaic Blaze cause your Searing Totems to shoot a Searing Volley at up to $s3 nearby enemies for $458147s1 Fire damage.][When you summon a Healing Tide Totem, Healing Stream Totem, or Spirit Link Totem you cast a free instant Chain Heal at $458221s2% effectiveness.]
 
 Name             : Splitstream (id=445035) [Spell Family (11), Passive, Hidden] 
@@ -13723,8 +13760,8 @@ Effects          :
                    Family Flags: 110
 #3 (id=1164018)  : Apply Aura (6) | Dummy (4)
                    Base Value: 30 | Scaled Value: 30 | PvP Coefficient: 0.5 | Target: Self (1)
-Description      : $?a137041[While Hot Hand is active Lava Lash shatters the earth, causing a Sundering at $s1% effectiveness.][Your Healing Stream Totems heals an additional ally at $s3% effectiveness.
-
+Description      : $?a137041[While Hot Hand is active Lava Lash shatters the earth, causing a Sundering at $s1% effectiveness.][Your Healing Stream Totems heals an additional ally at $s3% effectiveness.
+
 Healing Tide Totem healing increased by $s2%.]
 
 Name             : Totemic Coordination (id=445036) [Spell Family (11), Passive, Hidden] 
@@ -13764,7 +13801,8 @@ Attributes       : Do Not Display Range (126), Allow Class Ability Procs (416), 
 Aura Interrupt   : Change Specialization (38), Change Talent (46)
 Effects          :
 #1 (id=1142587)  : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 221177 | Misc Value 2: 5910 | Radius: 3 yards | Target: Left of Self (50)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 221177 | Summon Properties ID: 5910 | Control Type: Guardian (1) | Slot: None (0) | Radius: 3 yards | Target: Left of Self (50)
+                   Summon Flags: Help When Summoned (1), Join Summoners Spawn Group (9), Despawn When Expired (11), Guardian Acts Like Pet (19), Unit Clutter (22)
 #2 (id=1145059)  : Trigger Spell (64): Call of the Ancestors
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 447206 | Target: Self (1)
 Description      : $@spelldesc443450
@@ -13826,8 +13864,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Stat: Int | Target: Self (1)
                    Modified By: Ancestral Influence (1270446 effect#1)
 Description      : $@spelldesc443450
-Tooltip          : An Ancestor is at your side. Whenever you cast a spell, the Ancestor will cast a similar spell.$?$W2>0[
-
+Tooltip          : An Ancestor is at your side. Whenever you cast a spell, the Ancestor will cast a similar spell.$?$W2>0[
+
 Intellect increased by ${$W2}.1%.][]
 
 Name             : Lava Burst (id=447419) [Spell Family (11)] 
@@ -14026,10 +14064,10 @@ Effects          :
                    Modified By: Elemental Shaman (137040 effect#26), Enhancement Shaman (137041 effect#17), Enhancement Shaman (137041 effect#27)
 #3 (id=1184273)  : Dummy (3)
                    Base Value: 5 | Scaled Value: 5
-Description      : Calls down a tremendous lightning strike that deals $s1 Nature damage to your target and ${$m1*$m2/100} Nature damage to enemies within $A1 yds of your target. Damage reduced beyond $s3 targets.$?a383303[
-
-|cFFFFFFFFConsumes Maelstrom Weapon for increased cast speed and damage.|r]?a187880[
-
+Description      : Calls down a tremendous lightning strike that deals $s1 Nature damage to your target and ${$m1*$m2/100} Nature damage to enemies within $A1 yds of your target. Damage reduced beyond $s3 targets.$?a383303[
+
+|cFFFFFFFFConsumes Maelstrom Weapon for increased cast speed and damage.|r]?a187880[
+
 |cFFFFFFFFConsumes Maelstrom Weapon for increased cast speed.|r][]
 
 Name             : Whirling Fire (id=453405) [Spell Family (11)] 
@@ -14235,8 +14273,8 @@ Effects          :
                    Base Value: 200 | Scaled Value: 200 | Target: Self (1)
 #3 (id=1156241)  : Apply Aura (6) | Dummy (4)
                    Base Value: 6 | Scaled Value: 6 | Target: Self (1)
-Description      : $?s137040[Each Maelstrom spent has a ${$s1/100}.2% chance to upgrade][Each Maelstrom Weapon spent has a ${$s2/100}.2% chance to upgrade] your next Lightning Bolt to Tempest.
-
+Description      : $?s137040[Each Maelstrom spent has a ${$s1/100}.2% chance to upgrade][Each Maelstrom Weapon spent has a ${$s2/100}.2% chance to upgrade] your next Lightning Bolt to Tempest.
+
 $@spelltooltip452201
 
 Name             : Tempest (id=454015) [Spell Family (11)] 
@@ -14342,9 +14380,9 @@ Effects          :
                    Family Flags: 111
 #2 (id=1276808)  : Apply Aura (6) | Dummy (4)
                    Base Value: 12000 | Scaled Value: 12000 | Target: Self (1)
-Description      : $?s137040[Reduces the cooldown of Stormkeeper by ${$s1/-1000} sec.][Doom Winds summons a Nature Feral Spirit for ${$s2/1000} sec.
-
-$@spellicon469314$@spellname469314
+Description      : $?s137040[Reduces the cooldown of Stormkeeper by ${$s1/-1000} sec.][Doom Winds summons a Nature Feral Spirit for ${$s2/1000} sec.
+
+$@spellicon469314$@spellname469314
 An Elemental Spirit infused with Nature magic, granting the summoner with $224125s1% increased Nature damage and $224125s3% Physical damage for ${$s2/1000} sec.]
 
 Name             : Nature's Protection (id=454027) [Spell Family (11), Passive, Hidden] 
@@ -14442,8 +14480,8 @@ Effects          :
                    Base Value: 60000 | Scaled Value: 60000 | Target: Self (1)
 #2 (id=1180815)  : Apply Aura (6) | Dummy (4)
                    Base Value: 10 | Scaled Value: 10 | Target: Self (1)
-Description      : Spending $?s137040[Maelstrom][Maelstrom Weapon stacks] grants you $454394s1% haste for $454394d.
-
+Description      : Spending $?s137040[Maelstrom][Maelstrom Weapon stacks] grants you $454394s1% haste for $454394d.
+
 Multiple applications may overlap.
 
 Name             : Unlimited Power (id=454394) [Spell Family (11)] 
@@ -14515,7 +14553,7 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1158270)  : Apply Aura (6) | Proc Trigger Spell (42): Storm Swell
                    Base Value: 3 | Scaled Value: 3 | Trigger Spell: 455089 | Target: Self (1)
-Description      : Tempest grants ${$455089s1*$mas}% Mastery for $455089d.
+Description      : Tempest grants ${$455089s1*$mas}% Mastery for $455089d.
 
 
 Name             : Storm Swell (id=455089) [Spell Family (11)] 
@@ -14550,8 +14588,8 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1158280)  : Apply Aura (6) | Dummy (4)
                    Base Value: 3 | Scaled Value: 3 | Target: Self (1)
-Description      : $?s137040[Casting Tempest grants a charge of Stormkeeper.][Tempest causes your next Chain Lightning to be instant cast, deal $455097s2% increased damage, and cast an additional time.
-
+Description      : $?s137040[Casting Tempest grants a charge of Stormkeeper.][Tempest causes your next Chain Lightning to be instant cast, deal $455097s2% increased damage, and cast an additional time.
+
 Can accumulate up to $470532U charges.]
 
 Name             : Arc Discharge (id=455097) [Spell Family (11)] 
@@ -14622,9 +14660,9 @@ Effects          :
 #2 (id=1158319)  : Apply Aura (6) | Dummy (4)
                    Base Value: 10 | Scaled Value: 10 | Target: Self (1)
                    Modified By: Enhancement Shaman (137041 effect#12), Charged Conduit (468625 effect#2)
-Description      : $?s137040[Lightning Rod targets now also take $s2% of the damage that Tempest deals, and Tempest also applies Lightning Rod effect.][Gain the effects of the Lightning Rod talent:
-
-$@spellicon210689 $@spellname210689
+Description      : $?s137040[Lightning Rod targets now also take $s2% of the damage that Tempest deals, and Tempest also applies Lightning Rod effect.][Gain the effects of the Lightning Rod talent:
+
+$@spellicon210689 $@spellname210689
 $@spelldesc210689]
 
 Name             : Awakening Storms (id=455129) [Spell Family (11), Passive, Hidden] 
@@ -14869,8 +14907,8 @@ Effects          :
 #1 (id=1162722)  : Enchant Item Temporary (54)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 7528 | Target: Self (1)
 Description      : $@spelldesc457481
-Tooltip          : Your healing done is increased by $w1%.
-
+Tooltip          : Your healing done is increased by $w1%.
+
 Healing Stream Totem lasts an additional ${$w2/1000} sec.
 
 Name             : Tidecaller's Guard (id=457496) [Spell Family (11)] 
@@ -14903,8 +14941,8 @@ Effects          :
                    Family Flags: 41
                    Modified By: Enhanced Imbues (462796 effect#8)
 Description      : $@spelldesc457481
-Tooltip          : Your healing done is increased by ${$w2}.1%.
-
+Tooltip          : Your healing done is increased by ${$w2}.1%.
+
 Healing Stream Totem lasts an additional ${$w1/1000}.1 sec.
 
 Name             : Earthsurge (id=457566) [Spell Family (11)] 
@@ -14961,7 +14999,7 @@ Effects          :
                    Affected Spells: Searing Bolt (3606), Earth Shock (8042), Flametongue Attack (10444), Windfury Attack (25504), Stormstrike (32175), Stormstrike Off-Hand (32176), Windfury Attack (33750), Lightning Bolt Overload (45284), Chain Lightning Overload (45297), Thunderstorm (51490), Lava Burst (51505), Lava Lash (60103), Earthquake (77478), Windstrike (115357), Windstrike Off-Hand (115360), Elemental Blast (117014), Elemental Blast Overload (120588), Earthen Rage (170379), Crash Lightning (187874), Lightning Bolt (188196), Flame Shock (188389), Chain Lightning (188443), Lightning Blast (191726), Chain Lightning (191732), Lightning Shield (192109), Crash Lightning (195592), Frost Shock (196840), Sundering (197214), Icefury (210714), Chain Lightning (211094), Feral Lunge (215802), Icefury Overload (219271), Stormfury (269005), Lightning Shield (273324), Strength of Earth (273466), Lightning Conduit (275394), Rumbling Tremors (279556), Lava Burst (285452), Lava Burst Overload (285466), Tectonic Thunder (286967), Earthquake Overload (298765), Chain Harvest (320752), Fae Transfusion (328928), Fire Nova (333977), Ascendance (344548), Acid Rain (378597), Earth Shock Overload (381725), Doom Winds (384352), Tempest (452201), Awakening Storms (455130), Tremor (455622), Searing Volley (458147), Surging Bolt (458267), Thunderstrike (462763), Tempest Overload (463351), Doom Winds (466772), Ascendance (467263), Sundering (467283), Flametongue Attack (467386), Flametongue Attack (467390), Doom Winds (469270), Voltaic Blaze (470057), Flame Shock (470411), Primordial Fire (1218113), Primordial Frost (1218116), Primordial Lightning (1218118), Crash Lightning (Unleashed) (1252431), Crash Lightning (1252433), Voltaic Blaze (1259101)
                    Family Flags: 39
 Description      : $@spelldesc453685
-Tooltip          : Critical strike chance increased by $s1%.
+Tooltip          : Critical strike chance increased by $s1%.
 Critical damage dealt increased by $s2%.
 
 Name             : Oversized Totems (id=458016) [Spell Family (11), Hidden] 
@@ -14994,7 +15032,8 @@ Triggered By     : Lively Totems (445034)
 Attributes       : Allow Class Ability Procs (416)
 Effects          :
 #1 (id=1163858)  : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 2523 | Misc Value 2: 3211 | Radius: 3 yards | Target: at Random (72)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 2523 | Summon Properties ID: 3211 | Control Type: Guardian (1) | Slot: None (0) | Radius: 3 yards | Target: at Random (72)
+                   Summon Flags: Help When Summoned (1), Join Summoners Spawn Group (9), Don't Snap Sessile To Ground (20)
 #2 (id=1169524)  : Trigger Spell (64): Lively Totems
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 461242 | Target: Self (1)
 Description      : $@spelldesc445034
@@ -15276,7 +15315,7 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 #3 (id=1172935)  : Apply Aura (6) | Dummy (4)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
-Description      : Spirit Link Totem reduces damage taken by an additional $s1%, and it restores $462384s1 health to all nearby allies $m2 $Lsecond:seconds; after it is dropped. Healing reduced beyond $s3 targets.
+Description      : Spirit Link Totem reduces damage taken by an additional $s1%, and it restores $462384s1 health to all nearby allies $m2 $Lsecond:seconds; after it is dropped. Healing reduced beyond $s3 targets.
 
 
 Name             : Spouting Spirits (id=462384) [Spell Family (11)] 
@@ -15388,10 +15427,10 @@ Effects          :
                    Base Value: -1000 | Scaled Value: -1000 | Misc Value: 38 | Target: Self (1)
                    Affected Spells: Earth Shield (974), Water Shield (52127), Water Shield (52128), Earth Shield (383648)
                    Family Flags: 37, 42
-Description      : When refreshing Earth Shield, your target is healed for $462477s1 for each stack of Earth Shield they are missing.$?c3[
-
-When refreshing Water Shield, you are refunded $462479s1 mana for each stack of Water Shield missing.][]
-
+Description      : When refreshing Earth Shield, your target is healed for $462477s1 for each stack of Earth Shield they are missing.$?c3[
+
+When refreshing Water Shield, you are refunded $462479s1 mana for each stack of Water Shield missing.][]
+
 Additionally, Earth Shield$?c3[ and Water Shield][] can consume charges ${$s2/-1000}.1 sec faster.
 
 Name             : Reactive Warding (id=462477) [Spell Family (11)] 
@@ -15437,9 +15476,9 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1172315)  : Apply Aura (6) | Dummy (4)
                    Base Value: 100 | Scaled Value: 100 | Target: Self (1)
-Description      : Casting $?a455630[Surging Totem][Healing Rain] grants a use of Downpour for $462488d.
-
-$@spellicon207778 $@spellname207778
+Description      : Casting $?a455630[Surging Totem][Healing Rain] grants a use of Downpour for $462488d.
+
+$@spellicon207778 $@spellname207778
 $@spelldesc207778
 
 Name             : Downpour (id=462488) [Spell Family (11)] 
@@ -15540,8 +15579,8 @@ Effects          :
                    Base Value: 6 | Scaled Value: 6 | Radius: 8 yards | Target: At Enemy (53) -> at Enemy in Area (16)
 #5 (id=1176623)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
-Description      : Causes the earth within $a1 yards of your target to tremble and break, dealing ${$s4*$77478s1} Nature damage over $d and has a $77478s2% chance to knock the enemy down. Multiple uses of Earthquake may overlap.
-
+Description      : Causes the earth within $a1 yards of your target to tremble and break, dealing ${$s4*$77478s1} Nature damage over $d and has a $77478s2% chance to knock the enemy down. Multiple uses of Earthquake may overlap.
+
 |cFFFFFFFFThis spell is cast at your target.|r
 
 Name             : Storm Frenzy (id=462695) [Spell Family (11), Passive, Hidden] 
@@ -15828,8 +15867,8 @@ Effects          :
                    Base Value: 2 | Scaled Value: 2 | Radius: 100 yards | Target: Targeted Ally or Raid (118)
 #2 (id=1286687)  : Remove Aura (203): Skyfury Highlight
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1271904 | Radius: 100 yards | Target: Targeted Ally or Raid (118)
-Description      : Harness the fury of the Windlord to grant a target ally $s1% Mastery and empower their auto attacks to have a $h% chance to instantly strike again for $d.
-
+Description      : Harness the fury of the Windlord to grant a target ally $s1% Mastery and empower their auto attacks to have a $h% chance to instantly strike again for $d.
+
 If the target is in your party or raid, all party and raid members will be affected.
 Tooltip          : Mastery increased by $w1% and auto attacks have a $h% chance to instantly strike again.
 
@@ -15871,8 +15910,8 @@ Effects          :
 #2 (id=1173079)  : Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Effect 5 (33)
                    Base Value: 6 | Scaled Value: 6 | Misc Value: 33 | Misc Value 2: 6934 (Label) | Target: Self (1)
                    Affected Spells (Label): Storm Elemental (157299), Primal Storm Elemental (157319), Fire Elemental (188592), Lesser Primal Storm Elemental (462990), Lesser Fire Elemental (462992), Lesser Storm Elemental (462993)
-Description      : While a Fire Elemental is active, your Fire damage dealt is increased by $s1%.
-
+Description      : While a Fire Elemental is active, your Fire damage dealt is increased by $s1%.
+
 While a Storm Elemental is active, your Nature damage dealt is increased by $s1%.
 
 Name             : Everlasting Elements (id=462867) [Spell Family (11), Passive, Hidden] 
@@ -15912,7 +15951,8 @@ Attributes       : Dismiss Pet First (32), No Aura Icon (60), Can Proc From Proc
 Aura Interrupt   : Leave World (19), Change Specialization (38), Change Talent (46), Change Glyph (47)
 Effects          :
 #1 (id=1173282)  : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 229798 | Misc Value 2: 6057 | Target: at Area (87)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 229798 | Summon Properties ID: 6057 | Control Type: Guardian (1) | Slot: Unknown(-1) | Target: at Area (87)
+                   Summon Flags: Despawn On Summoner Death (3), Join Summoners Spawn Group (9), Despawn When Expired (11), Save Pet Autocasts (14), Despawn On Summoner Logout (17), Unit Clutter (22)
 #2 (id=1173283)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #3 (id=1173284)  : Apply Aura (6) | Proc Trigger Spell (42): Wind Gust
@@ -15946,7 +15986,8 @@ Family Flags     : 55
 Attributes       : Not Shapeshifted (16), No Threat (42), No Aura Icon (60), Include In Advanced Combat Log (72), Allow While Not Shapeshifted (caster form) (83), Suppress Target Procs (113), Do Not Display Range (126), Aura Points On Client (268), Reset cooldown upon ending an encounter (333), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=1173297)  : Summon Guardian (28)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 229800 | Misc Value 2: 6054 | Radius: 5 yards | Target: Left of Self (50)
+                   Base Value: 1 | Scaled Value: 1 | Summon NPC ID: 229800 | Summon Properties ID: 6054 | Control Type: Guardian (1) | Slot: Unknown(-1) | Radius: 5 yards | Target: Left of Self (50)
+                   Summon Flags: Help When Summoned (1), Despawn On Summoner Death (3), Join Summoners Spawn Group (9), Despawn When Expired (11), Save Pet Autocasts (14), Despawn On Summoner Logout (17), Unit Clutter (22)
 #2 (id=1173298)  : Apply Aura (6) | Add Percent Modifier (108): Spell Tick Time (19)
                    Base Value: -25 | Scaled Value: -25 | PvP Coefficient: 0.52 | Misc Value: 19 | Target: Self (1)
                    Affected Spells: Flame Shock (188389), Flame Shock (470411)
@@ -15985,7 +16026,8 @@ Attributes       : Dismiss Pet First (32), No Aura Icon (60), Can Proc From Proc
 Aura Interrupt   : Change Specialization (38), Change Talent (46), Change Glyph (47)
 Effects          :
 #1 (id=1173302)  : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 229801 | Misc Value 2: 6056 | Target: at Area (87)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 229801 | Summon Properties ID: 6056 | Control Type: Guardian (1) | Slot: Unknown(-1) | Target: at Area (87)
+                   Summon Flags: Despawn On Summoner Death (3), Join Summoners Spawn Group (9), Despawn When Expired (11), Save Pet Autocasts (14), Despawn On Summoner Logout (17), Unit Clutter (22)
 #2 (id=1173303)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #3 (id=1173304)  : Apply Aura (6) | Dummy (4)
@@ -16142,9 +16184,9 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 #6 (id=1273057)  : Apply Aura (6) | Cast Linked Spell w/ Value (285): Static Accumulation
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 384437 | Target: Self (1)
-Description      : $@spelldesc384352
+Description      : $@spelldesc384352
 
-Tooltip          : Chance to activate Windfury Weapon increased to ${$319773h}.1%.
+Tooltip          : Chance to activate Windfury Weapon increased to ${$319773h}.1%.
 Damage dealt by Windfury Weapon increased by $s2%.
 
 Name             : Ascendance (id=467263) [Spell Family (11)] 
@@ -16176,8 +16218,8 @@ Attributes       : Passive (6)
 Effects          :
 #1 (id=1180316)  : Apply Aura (6) | Dummy (4)
                    Base Value: 40 | Scaled Value: 40 | Target: Self (1)
-Description      : Sundering grants you Hot Hand for 8 sec.
-
+Description      : Sundering grants you Hot Hand for 8 sec.
+
 While Hot Hand is active, Lava Lash casts Sundering at $s1% effectiveness. Sundering cast from this effect does not incapacitate.
 
 Name             : Sundering (id=467283) [Spell Family (11)] 
@@ -16294,8 +16336,8 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
 #3 (id=1181762)  : Apply Aura (6) | Dummy (4)
                    Base Value: 100 | Scaled Value: 100 | Target: Self (1)
-Description      : You have a chance to get struck by lightning, increasing your movement speed by $468226s2% for $468226d. The effectiveness is increased to $s3% in outdoor areas.
-
+Description      : You have a chance to get struck by lightning, increasing your movement speed by $468226s2% for $468226d. The effectiveness is increased to $s3% in outdoor areas.
+
 You call down a Thunderstorm when you Reincarnate.
 
 Name             : Lightning Conduit (id=468226) [Spell Family (11)] 
@@ -16404,9 +16446,9 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 4 | Target: Self (1)
 #2 (id=1255865)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 4 | Target: Self (1)
-Description      : Casting Sundering summons $s1 Fire Feral $lSpirit:Spirits; and Doom Winds summons $s2 Nature Feral $lSpirit:Spirits; by your side for $469322d.
-
-$@spellicon469314$@spellname469314
+Description      : Casting Sundering summons $s1 Fire Feral $lSpirit:Spirits; and Doom Winds summons $s2 Nature Feral $lSpirit:Spirits; by your side for $469322d.
+
+$@spellicon469314$@spellname469314
 An Elemental Spirit $?s147783[Raptor][Wolf] infused with Fire or Nature magic, granting the summoner with $224125s1% increased Fire or Nature damage and $224125s3% Physical damage for $469322d.
 
 Name             : Feral Spirit (id=469322) [Spell Family (11)] 
@@ -16428,7 +16470,8 @@ Family Flags     : 48
 Attributes       : Not Shapeshifted (16), No Threat (42), No Aura Icon (60), Allow While Not Shapeshifted (caster form) (83), Suppress Target Procs (113), Do Not Display Range (126), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=1183601)  : Summon Guardian (28)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 233036 | Misc Value 2: 1161 | Target: Right of Self (49)
+                   Base Value: 1 | Scaled Value: 1 | Summon NPC ID: 233036 | Summon Properties ID: 1161 | Control Type: Guardian (1) | Slot: None (0) | Target: Right of Self (49)
+                   Summon Flags: Join Summoners Spawn Group (9), Despawn When Expired (11), Save Pet Autocasts (14), Unit Clutter (22), Summoned At Group Formation Position (27)
                    Modified By: Shaman Enhancement 11.0 Class Set 4pc (453708 effect#1)
 Description      : $@spelldesc469314
 Tooltip          : Fire damage increased by $s2%.
@@ -16467,7 +16510,8 @@ Family Flags     : 48
 Attributes       : Not Shapeshifted (16), No Threat (42), No Aura Icon (60), Allow While Not Shapeshifted (caster form) (83), Suppress Target Procs (113), Do Not Display Range (126), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=1183623)  : Summon Guardian (28)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 233039 | Misc Value 2: 1161 | Target: Right of Self (49)
+                   Base Value: 1 | Scaled Value: 1 | Summon NPC ID: 233039 | Summon Properties ID: 1161 | Control Type: Guardian (1) | Slot: None (0) | Target: Right of Self (49)
+                   Summon Flags: Join Summoners Spawn Group (9), Despawn When Expired (11), Save Pet Autocasts (14), Unit Clutter (22), Summoned At Group Formation Position (27)
                    Modified By: Shaman Enhancement 11.0 Class Set 4pc (453708 effect#1)
 Description      : $@spelldesc469314
 Tooltip          : Physical damage increased by $s2%.
@@ -16505,7 +16549,8 @@ Family Flags     : 48
 Attributes       : Not Shapeshifted (16), No Threat (42), No Aura Icon (60), Allow While Not Shapeshifted (caster form) (83), Suppress Target Procs (113), Do Not Display Range (126), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=1183627)  : Summon Guardian (28)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 233038 | Misc Value 2: 1161 | Target: Right of Self (49)
+                   Base Value: 1 | Scaled Value: 1 | Summon NPC ID: 233038 | Summon Properties ID: 1161 | Control Type: Guardian (1) | Slot: None (0) | Target: Right of Self (49)
+                   Summon Flags: Join Summoners Spawn Group (9), Despawn When Expired (11), Save Pet Autocasts (14), Unit Clutter (22), Summoned At Group Formation Position (27)
                    Modified By: Shaman Enhancement 11.0 Class Set 4pc (453708 effect#1)
 Description      : $@spelldesc469314
 Tooltip          : Frost damage increased by $s2%.
@@ -16544,7 +16589,8 @@ Family Flags     : 48
 Attributes       : Not Shapeshifted (16), No Threat (42), No Aura Icon (60), Allow While Not Shapeshifted (caster form) (83), Suppress Target Procs (113), Do Not Display Range (126), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=1183630)  : Summon Guardian (28)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 233037 | Misc Value 2: 1161 | Target: Right of Self (49)
+                   Base Value: 1 | Scaled Value: 1 | Summon NPC ID: 233037 | Summon Properties ID: 1161 | Control Type: Guardian (1) | Slot: None (0) | Target: Right of Self (49)
+                   Summon Flags: Join Summoners Spawn Group (9), Despawn When Expired (11), Save Pet Autocasts (14), Unit Clutter (22), Summoned At Group Formation Position (27)
                    Modified By: Shaman Enhancement 11.0 Class Set 4pc (453708 effect#1)
 Description      : $@spelldesc469314
 Tooltip          : Lightning damage increased by $s2%.
@@ -16591,10 +16637,10 @@ Effects          :
                    Modified By: Maelstrom (343725 effect#14)
 #4 (id=1267980)  : Dummy (3)
                    Base Value: 5 | Scaled Value: 5 | Target: Targeted Enemy (6)
-Description      : Instantly shocks the target and $s4 enemies within $A1 yds with blazing thunder, applying Flame Shock and dealing $1259101s1 Nature damage. Always critically strikes.$?a343725[
-
-|cFFFFFFFFGenerates $343725s14 Maelstrom.|r][
-
+Description      : Instantly shocks the target and $s4 enemies within $A1 yds with blazing thunder, applying Flame Shock and dealing $1259101s1 Nature damage. Always critically strikes.$?a343725[
+
+|cFFFFFFFFGenerates $343725s14 Maelstrom.|r][
+
 Generates $s2 $Lstack:stacks; of Maelstrom Weapon.]
 
 Name             : Coalescing Water (id=470076) [Spell Family (11), Passive, Hidden] 
@@ -16804,8 +16850,8 @@ Effects          :
 #2 (id=1198561)  : Apply Aura (6) | Dummy (4)
                    Base Value: 40 | Scaled Value: 40 | Target: Targeted Ally (21)
 Description      : $@spelldesc1215538
-Tooltip          : Healing $s1 every $t sec.
-
+Tooltip          : Healing $s1 every $t sec.
+
 |cFFFFFFFFInsurance!|r is consumed to heal for $1215540s1 if brought below $s2% health.
 
 Name             : Insurance! (id=1215540) [Spell Family (11)] 
@@ -16982,11 +17028,11 @@ Effects          :
                    Base Value: 150 | Scaled Value: 150 | PvP Coefficient: 0.6666 | Trigger Spell: 1218125 | Target: Self (1)
 #3 (id=1206347)  : Apply Aura (6) | Dummy (4)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
-Description      : Sundering transforms into a single use Primordial Storm for $1218125d after it is cast.
-
-$@spellicon1218047$@spellname1218047
-Devastate nearby enemies with a Primordial Storm dealing $1218113s1 Flamestrike, $1218116s1 Froststrike, $1218118s1 Stormstrike damage, and unleashing a Lightning Bolt or a Chain Lightning at $s2% effectiveness. Deals reduced damage beyond $s3 targets.
-
+Description      : Sundering transforms into a single use Primordial Storm for $1218125d after it is cast.
+
+$@spellicon1218047$@spellname1218047
+Devastate nearby enemies with a Primordial Storm dealing $1218113s1 Flamestrike, $1218116s1 Froststrike, $1218118s1 Stormstrike damage, and unleashing a Lightning Bolt or a Chain Lightning at $s2% effectiveness. Deals reduced damage beyond $s3 targets.
+
 |cFFFFFFFFConsumes Maelstrom Weapon for increased damage.|r
 
 Name             : Primordial Storm (id=1218090) [Spell Family (11)] 
@@ -17009,8 +17055,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Delay: 300_ms | Trigger Spell: 1218116 | Target: Self (1)
 #3 (id=1202696)  : Trigger Spell (64): Primordial Lightning
                    Base Value: 0 | Scaled Value: 0 | Delay: 600_ms | Trigger Spell: 1218118 | Target: Self (1)
-Description      : Devastate nearby enemies with a Primordial Storm, dealing $1218113s1 Flamestrike, $1218116s1 Froststrike, $1218118s1 Stormstrike damage, and unleashing a Lightning Bolt or a Chain Lightning at 100% effectiveness. Deals reduced damage beyond $1218047s3 targets.
-
+Description      : Devastate nearby enemies with a Primordial Storm, dealing $1218113s1 Flamestrike, $1218116s1 Froststrike, $1218118s1 Stormstrike damage, and unleashing a Lightning Bolt or a Chain Lightning at 100% effectiveness. Deals reduced damage beyond $1218047s3 targets.
+
 |cFFFFFFFFConsumes Maelstrom Weapon for increased damage.|r
 
 Name             : Primordial Fire (id=1218113) [Spell Family (11)] 
@@ -17215,11 +17261,11 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 #10 (id=1205240) : Apply Aura (6) | Dummy (4)
                    Base Value: 50 | Scaled Value: 50 | Target: Self (1)
-Description      : Transform into a Flame Ascendant for $d, instantly casting a Flame Shock and a $s10% effectiveness Lava Burst at up to $s7 nearby enemies.
-
+Description      : Transform into a Flame Ascendant for $d, instantly casting a Flame Shock and a $s10% effectiveness Lava Burst at up to $s7 nearby enemies.
+
 While ascended, Elemental Overload damage is increased by $s8% and spells affected by your Mastery: Elemental Overload cause $s9 additional Elemental $LOverload:Overloads;.
-Tooltip          : Transformed into a powerful Fire Ascendant, empowering your Mastery: Elemental Overload.$?$w3>0[
-
+Tooltip          : Transformed into a powerful Fire Ascendant, empowering your Mastery: Elemental Overload.$?$w3>0[
+
 Haste increased by $w3%.][]
 
 Name             : Storm Lunge (id=1221246) [Spell Family (11)] 
@@ -17321,8 +17367,8 @@ Attributes       : Is Ability (4), Spellbook Hidden Until Overridden (335), Allo
 Effects          :
 #1 (id=1220649)  : Dummy (3)
                    Base Value: 25 | Scaled Value: 25 | Target: Current Target (25)
-Description      : Casts damaging abilities for use in combat, rotating through them based on priority.
-
+Description      : Casts damaging abilities for use in combat, rotating through them based on priority.
+
 The global cooldown of abilities used through the Single-Button Assistant is $s1% longer.
 
 Name             : Recuperate (id=1231411) 
@@ -17473,7 +17519,8 @@ Attributes       : Do Not Display Range (126), Allow Class Ability Procs (416), 
 Aura Interrupt   : Change Specialization (38), Change Talent (46)
 Effects          :
 #1 (id=1235406)  : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 245543 | Misc Value 2: 5910 | Radius: 3 yards | Target: Left of Self (50)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 245543 | Summon Properties ID: 5910 | Control Type: Guardian (1) | Slot: None (0) | Radius: 3 yards | Target: Left of Self (50)
+                   Summon Flags: Help When Summoned (1), Join Summoners Spawn Group (9), Despawn When Expired (11), Guardian Acts Like Pet (19), Unit Clutter (22)
 #2 (id=1235407)  : Trigger Spell (64): Call of the Ancestors
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 447206 | Target: Self (1)
 Description      : $@spelldesc443450
@@ -17551,9 +17598,9 @@ Effects          :
                    Base Value: 300 | Scaled Value: 300 | Target: Self (1)
 #4 (id=1254434)  : Apply Aura (6) | Dummy (4)
                    Base Value: 300 | Scaled Value: 300 | Target: Self (1)
-Description      : Elemental damage increased by $s1%. 
-
-Each stack of Maelstrom Weapon consumed reduces the cooldown of Stormstrike by ${$s3/1000}.1 sec and Lava Lash by ${$s4/1000}.1 sec.
+Description      : Elemental damage increased by $s1%. 
+
+Each stack of Maelstrom Weapon consumed reduces the cooldown of Stormstrike by ${$s3/1000}.1 sec and Lava Lash by ${$s4/1000}.1 sec.
 
 
 Name             : Overcharge (id=1251026) [Spell Family (11), Passive, Hidden] 
@@ -17677,10 +17724,10 @@ Effects          :
 #4 (id=1339850)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc187874
-Tooltip          : Stormstrike and Lava Lash deal an additional $195592s1 damage split between up to $195592i targets in front of you.$?s1252373[
-
-Auto-attack speed increased by $w2%.][]$?s1264865[
-
+Tooltip          : Stormstrike and Lava Lash deal an additional $195592s1 damage split between up to $195592i targets in front of you.$?s1252373[
+
+Auto-attack speed increased by $w2%.][]$?s1264865[
+
 Mastery increased by ${$w3*$mastery}%][]
 
 Name             : Crash Lightning (Unleashed) (id=1252431) [Spell Family (11)] 
@@ -17721,8 +17768,8 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=1257587)  : Create Area Trigger (179)
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | Misc Value: 39415 | Target: at Self (18)
-Description      : Electrocutes all enemies in front of you, dealing ${$s1*$<CAP>/$AP} Nature damage. 
-
+Description      : Electrocutes all enemies in front of you, dealing ${$s1*$<CAP>/$AP} Nature damage. 
+
 Enhances your weapons for $187878d, causing Stormstrike and Lava Lash to discharge ${$195592s1*$<CAP>/$AP} Nature damage up to $195592i enemies in front of you. $?s1252373[Multiple applications may overlap.][]
 Variables        : $CAP=$?$OWB==0[${$AP*0.98}][${($AP+$OAP)*2/3}]--2H, DW
 
@@ -17759,7 +17806,7 @@ Effects          :
 #1 (id=1258310)  : Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Doses (31)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 31 | Misc Value 2: 3956 (Label) | Target: Self (1)
                    Affected Spells (Label): Downpour (462488)
-Description      : $?a455630[Surging Totem][Healing Rain] grants an additional use of Downpour.
+Description      : $?a455630[Surging Totem][Healing Rain] grants an additional use of Downpour.
 
 
 Name             : Water Expulsion (id=1253014) [Spell Family (11), Passive, Hidden] 
@@ -17984,10 +18031,10 @@ Effects          :
 #3 (id=1267742)  : Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Effect 1 (3)
                    Base Value: 2 | Scaled Value: 2 | Misc Value: 3 | Misc Value 2: 5696 (Label) | Target: Self (1)
                    Affected Spells (Label): Elemental Resonance (1258895)
-Description      : $@spellicon1258895 $@spellname1258895
-All elemental damage is increased by an additional $s3%.
-
-$@spellicon462757 $@spellname462757
+Description      : $@spellicon1258895 $@spellname1258895
+All elemental damage is increased by an additional $s3%.
+
+$@spellicon462757 $@spellname462757
 Increases the chance for Thunderstrikes to occur by $s2% and increases Thunderstrike damage by $s1%.
 
 Name             : Elemental Resonance (id=1258895) [Spell Family (11), Passive, Hidden] 
@@ -18082,8 +18129,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1259491 | Target: Self (1)
 #3 (id=1282107)  : Dummy (3)
                    Base Value: 5 | Scaled Value: 5
-Description      : Voltaic Blaze unleashes volcanic rage, causing your next Lava Burst to also fire at $s3 additional targets with your Flame Shock at $1259491s1% effectiveness with reduced Maelstrom generation.
-
+Description      : Voltaic Blaze unleashes volcanic rage, causing your next Lava Burst to also fire at $s3 additional targets with your Flame Shock at $1259491s1% effectiveness with reduced Maelstrom generation.
+
 Lava Burst damage increased by $s1%.
 
 Name             : Purging Flames (id=1259491) [Spell Family (11)] 
@@ -18124,8 +18171,8 @@ Effects          :
 #3 (id=1282760)  : Apply Aura (6) | Modify Recharge Time (Category) (453)
                    Base Value: -3000 | Scaled Value: -3000 | Misc Value: 1569 (Category) | Target: Self (1)
                    Affected Spells (Category): Healing Stream Totem (5394), Stormstream Totem (1267068)
-Description      : $?c2[Lava Lash damage increased by $s2%.
-
+Description      : $?c2[Lava Lash damage increased by $s2%.
+
 Each stack of Maelstrom Weapon consumed increases the duration of an active Hot Hand by ${$s1/1000}.2 sec.][Reduces the cooldown of Healing Stream Totem by ${$s3/-1000} sec.]
 
 Name             : Fire Nova (id=1260666) [Spell Family (11), Passive] 
@@ -18143,9 +18190,9 @@ Effects          :
                    Affected Spells (Label): Voltaic Blaze (470057), Voltaic Blaze (1259101)
 #2 (id=1273649)  : Apply Aura (6) | Dummy (4)
                    Base Value: 30 | Scaled Value: 30 | Target: Self (1)
-Description      : Voltaic Blaze generates $s1 additional Maelstrom Weapon and has a $s2% chance to cause a Fire Nova.
-
-$@spellicon333974$@spellname333974
+Description      : Voltaic Blaze generates $s1 additional Maelstrom Weapon and has a $s2% chance to cause a Fire Nova.
+
+$@spellicon333974$@spellname333974
 $@spelldesc333974
 
 Name             : Elementalist (id=1260667) [Spell Family (11)] 
@@ -18168,7 +18215,7 @@ Effects          :
 #2 (id=1270115)  : Apply Aura (6) | Override Action Spell (Misc w/ Base) (332): Fire Nova overrides Chain Lightning | Attributes: Suppress Points Stacking (6)
                    Base Value: 333974 | Scaled Value: 333974 | Misc Value: 188443 | Target: Self (1)
 Description      : $@spelldesc1260666
-Tooltip          : $?c2[Lightning Bolt replaced by Elemental Blast.
+Tooltip          : $?c2[Lightning Bolt replaced by Elemental Blast.
 Chain Lightning replaced by Fire Nova.]?c3[][]
 
 Name             : Primal Catalyst (id=1260874) [Spell Family (11), Passive, Hidden] 
@@ -18261,8 +18308,8 @@ Effects          :
                    Base Value: 10 | Scaled Value: 10 | Target: Self (1)
                    Affected Spells: Flametongue Attack (10444), Windfury Attack (25504), Windfury Attack (33750), Flametongue Weapon (318038), Flametongue Weapon (319778), Flametongue Attack (467386), Flametongue Attack (467390)
                    Family Flags: 21, 23
-Description      : Maelstrom Weapon spending abilities deal $s1% increased damage. 
-
+Description      : Maelstrom Weapon spending abilities deal $s1% increased damage. 
+
 Weapon Imbuements deal $s2% increased damage.
 
 Name             : Storm Unleashed (id=1262830) [Spell Family (11)] 
@@ -18366,8 +18413,8 @@ Effects          :
                    Base Value: 10 | Scaled Value: 10 | Target: Self (1)
                    Affected Spells: Windfury Attack (25504), Windfury Attack (33750)
                    Family Flags: 23
-Description      : $?c1[Storm Elemental lasts ${$s1/1000} sec longer, and Stormkeeper generates $s2 Maelstrom.][Windfury Weapon damage increased by $s3%.
-
+Description      : $?c1[Storm Elemental lasts ${$s1/1000} sec longer, and Stormkeeper generates $s2 Maelstrom.][Windfury Weapon damage increased by $s3%.
+
 When Crash Lightning hits a single enemy, it activates Windfury Weapon.]
 
 Name             : Shaman Elemental 12.0 Class Set 2pc (id=1264862) [Spell Family (11), Passive, Hidden] 
@@ -18528,7 +18575,8 @@ Family Flags     : 6, 15, 29
 Attributes       : Is Ability (4), Not Shapeshifted (16), No Aura Icon (60), Can Be Multi Cast (229), Allow While Banished Aura State (299), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=1279855)  : Summon Guardian (28)
-                   Base Value: 5 | Scaled Value: 5 | Misc Value: 256196 | Misc Value 2: 3402 | Target: Back Right of Self (42)
+                   Base Value: 5 | Scaled Value: 5 | Summon NPC ID: 256196 | Summon Properties ID: 3402 | Control Type: Guardian (1) | Slot: Unknown(-1) | Target: Back Right of Self (42)
+                   Summon Flags: Help When Summoned (1), Don't Snap Sessile To Ground (20)
 #2 (id=1297585)  : None (0)
                    Base Value: 2 | Scaled Value: 2
 Description      : Summons a totem at your feet that immediately heals $?a445035[${1+$s2}][$s2] injured allies for $1268684s1 and additional heals $?a445035[${1+$s2}][$s2] injured allies within $52042A1 yards for $1267745s1 every $1267765t1 sec for $d.
@@ -18821,8 +18869,8 @@ Effects          :
                    Base Value: 3 | Scaled Value: 3 | Misc Value: 23 | Target: Self (1)
                    Affected Spells: Water Shield (52127), Water Shield (52128)
                    Family Flags: 37
-Description      : $?c3[Water][Lightning] Shield increases your $?c2[Agility][Intellect] by $s1%.
-
+Description      : $?c3[Water][Lightning] Shield increases your $?c2[Agility][Intellect] by $s1%.
+
 Casting $?c3[Water][Lightning] Shield now applies your weapon imbuements. Earth Shield is also applied if you have the Elemental Orbit talent.
 
 Name             : Spiritual Awakening (id=1270375) [Spell Family (11), Passive, Hidden] 
@@ -18891,8 +18939,8 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1282483)  : Apply Aura (6) | Dummy (4)
                    Base Value: 20 | Scaled Value: 20 | Target: Self (1)
-Description      : $?c3[For $1270453d after casting Nature's Swiftness or Ancestral Swiftness, the recharge rate of Riptide is increased by $1270453s1%.
-
+Description      : $?c3[For $1270453d after casting Nature's Swiftness or Ancestral Swiftness, the recharge rate of Riptide is increased by $1270453s1%.
+
 ][]Increases the chance for Lava Surge to occur by $s1%.
 
 Name             : Mystic Knowledge (id=1270453) [Spell Family (11)] 
@@ -19011,8 +19059,8 @@ Effects          :
 #3 (id=1286782)  : Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Effect 4 (32)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 32 | Misc Value 2: 1748 (Label) | Target: Self (1)
                    Affected Spells (Label): Maelstrom (343725)
-Description      : Lava Burst damage increased by $s1%.
-
+Description      : Lava Burst damage increased by $s1%.
+
 Lava Burst and Lava Burst Overload generate $s2 additional Maelstrom.
 
 Name             : Primordial Bond (id=1279819) [Passive, Hidden] 
@@ -19107,7 +19155,7 @@ Effects          :
                    Base Value: 10 | Scaled Value: 10 | PvP Coefficient: 0.33 | Target: Self (1)
 #4 (id=1298172)  : Apply Aura (6) | Modify Guardian Damage Done% (531)
                    Base Value: 10 | Scaled Value: 10 | PvP Coefficient: 0.33 | Target: Self (1)
-Description      : Damage done increased by $s1%.
+Description      : Damage done increased by $s1%.
 
 
 Name             : Shaman - Midnight PrePatch - 11.2 Class Set 2pc - Healing (id=1283657) [Spell Family (11), Passive, Hidden] 
@@ -19152,7 +19200,7 @@ Effects          :
                    Base Value: 10 | Scaled Value: 10 | PvP Coefficient: 0.33 | Misc Value: 22 | Target: Self (1)
                    Affected Spells: Earth Shield (379), Chain Heal (1064), Healing Surge (8004), Healing Stream Totem (52042), Riptide (61295), Unleash Life (73685), Healing Rain (73921), Healing Wave (77472), Healing Tide (114942), Downpour (207778), Soothing Waters (273019), Serene Spirit (274416), Swelling Stream (275499), Overflowing Shores (278095), Spouting Spirits (279505), Pack Spirit (280205), Restorative Mists (294020), Surge of Earth (320747), Chain Harvest (320751), Vesper Totem (324522), Primordial Wave (327163), Fae Transfusion (328930), Vesper Totem (356791), Earthliving Weapon (382024), Overflowing Shores (383223), Tidal Reservoir (424464), Chain Heal (458357), Spouting Spirits (462384), Tidewaters (462425), Reactive Warding (462477), Insurance! (1215539), Insurance! (1215540), Stormstream Totem (1267745), Stormswell (1268684)
                    Family Flags: 41
-Description      : Healing is increased by $s1%.
+Description      : Healing is increased by $s1%.
 
 
 Name             : Shaman Elemental 12.1 Class Set 2pc (id=1296625) [Spell Family (11), Passive, Hidden] 

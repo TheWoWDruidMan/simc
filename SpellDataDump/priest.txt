@@ -1,4 +1,4 @@
-SimulationCraft 1210-01 for World of Warcraft 12.1.7.71263 Live
+SimulationCraft 1210-01 for World of Warcraft 12.1.7.71586 Live
 Name             : Power Word: Shield (id=17) [Spell Family (6)] 
 Class            : Priest
 School           : Holy
@@ -180,8 +180,8 @@ Effects          :
                    Base Value: -10 | Scaled Value: -10 | Misc Value: 0x7f | Target: Self (1)
                    Affected School(s): All
 Description      : Fade out, removing all your threat and reducing enemies' detection range against you for $d.
-Tooltip          : Reduced threat level. Enemies have a reduced detection range against you.$?e3
-[ 
+Tooltip          : Reduced threat level. Enemies have a reduced detection range against you.$?e3
+[ 
 Damage taken reduced by $s4%.][]
 
 Name             : Shadow Word: Pain (id=589) [Spell Family (6)] 
@@ -214,8 +214,8 @@ Effects          :
 #4 (id=1167233)  : Apply Aura (6) | Modify Damage Done% to Caster (269)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 0x7f | Target: Targeted Enemy (6)
                    Affected School(s): All
-Description      : A word of darkness that causes $?a390707[${$s1*(1+$390707s1/100)}][$s1] Shadow damage instantly, and an additional $?a390707[${$o2*(1+$390707s1/100)}][$o2] Shadow damage over $d.$?s137033[
-
+Description      : A word of darkness that causes $?a390707[${$s1*(1+$390707s1/100)}][$s1] Shadow damage instantly, and an additional $?a390707[${$o2*(1+$390707s1/100)}][$o2] Shadow damage over $d.$?s137033[
+
 |cFFFFFFFFGenerates ${$m3/100} Insanity.|r][]
 Tooltip          : Suffering $w2 Shadow damage every $t2 sec.
 
@@ -322,8 +322,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | Value Multiplier: 1 | SP Coefficient: 21.4493 | PvP Coefficient: 1.28 | Target: Targeted Ally (21)
 #2 (id=709474)   : Dummy (3)
                    Base Value: 6 | Scaled Value: 6
-Description      : Perform a miracle, healing an ally for $s1.
-
+Description      : Perform a miracle, healing an ally for $s1.
+
 |cFFFFFFFFCooldown reduced by $s2 sec when you cast Flash Heal$?a1246517[ or Prayer of Healing][].|r
 
 Name             : Heal (id=2060) [Spell Family (6)] 
@@ -468,8 +468,8 @@ Effects          :
                    Modified By: Shadow Priest (137033 effect#6), Shadowy Insight (375981 effect#3)
 #3 (id=1033758)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0
-Description      : Blast the target's mind for $s1 Shadow damage.$?c1[ Costs a high amount of mana.][]$?s137033[
-
+Description      : Blast the target's mind for $s1 Shadow damage.$?c1[ Costs a high amount of mana.][]$?s137033[
+
 |cFFFFFFFFGenerates ${$s2/100} Insanity.|r][]
 Variables        : $shield=${($SPS*$231682s1/100)*(1+$@versadmg)}
 
@@ -555,11 +555,11 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | PvP Coefficient: 0.5 | Target: Targeted Ally (21)
                    Affected Spells: Mind Blast (8092), Void Bolt (205448), Void Blast (450983)
                    Family Flags: 13, 106
-Description      : Infuses the target with power for $d, increasing haste by $s1%.
-
+Description      : Infuses the target with power for $d, increasing haste by $s1%.
+
 Can only be cast on players.
-Tooltip          : Haste increased by $w1%.$?$w2>0[
-
+Tooltip          : Haste increased by $w1%.$?$w2>0[
+
 Mind Blast and Void Bolt damage increased by $w2%.][]
 
 Name             : Holy Fire (id=14914) [Spell Family (6)] 
@@ -660,8 +660,8 @@ Effects          :
                    Modified By: Surge of Insanity (391399 effect#2)
 #4 (id=623774)   : Dummy (3)
                    Base Value: 6 | Scaled Value: 6
-Description      : Assaults the target's mind with Shadow energy, causing $o1 Shadow damage over $d and slowing their movement speed by $s2%.
-
+Description      : Assaults the target's mind with Shadow energy, causing $o1 Shadow damage over $d and slowing their movement speed by $s2%.
+
 |cFFFFFFFFGenerates ${$s4*$s3/100} Insanity over the duration.|r
 Tooltip          : Movement speed slowed by $s2% and taking Shadow damage every $t1 sec.
 
@@ -763,10 +763,10 @@ Effects          :
                    Affected School(s): Arcane, Fire, Frost, Holy, Nature, Shadow
 #3 (id=1286692)  : Remove Aura (203): Power Word: Fortitude Highlight
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1271911 | Radius: 100 yards | Target: Targeted Ally or Raid (118)
-Description      : Infuses the target with vitality, increasing their Stamina by $s1% for $d.
-
+Description      : Infuses the target with vitality, increasing their Stamina by $s1% for $d.
+
 If the target is in your party or raid, all party and raid members will be affected.
-Tooltip          : Stamina increased by $w1%.$?$w2>0[
+Tooltip          : Stamina increased by $w1%.$?$w2>0[
 Magic damage taken reduced by $w2%.][]
 
 Name             : Holy Nova (id=23455) [Spell Family (6)] 
@@ -809,7 +809,7 @@ Effects          :
                    Affected Spells: Renew (139), Prayer of Healing (596), Heal (2060), Flash Heal (2061), Shadow Mend (186263), Power Word: Radiance (194509), Benediction (1262763)
                    Family Flags: 6, 9, 11, 12, 22
 Description      : Grants $s1 haste and reduces the mana cost of your healing spells by $s2% for $d.
-Tooltip          : Haste increased by $s1.
+Tooltip          : Haste increased by $s1.
 Healing spell mana cost reduced by $s2%.
 
 Name             : Spirit of Redemption (id=27827) [Spell Family (6)] 
@@ -935,12 +935,12 @@ Effects          :
                    Modified By: Shadow Priest (137033 effect#7)
 #6 (id=1152610)  : Dummy (3)
                    Base Value: 5 | Scaled Value: 5
-Description      : A word of dark binding that inflicts $s2 Shadow damage to your target. If your target is not killed by Shadow Word: Death, you take backlash damage equal to $s6% of your maximum health.$?A364675[
-
-Damage increased by ${$s4+$364675s2}% to targets below ${$s3+$364675s1}% health.][
-
-Damage increased by $s4% to targets below $s3% health.]$?c3[][]$?s137033[
-
+Description      : A word of dark binding that inflicts $s2 Shadow damage to your target. If your target is not killed by Shadow Word: Death, you take backlash damage equal to $s6% of your maximum health.$?A364675[
+
+Damage increased by ${$s4+$364675s2}% to targets below ${$s3+$364675s1}% health.][
+
+Damage increased by $s4% to targets below $s3% health.]$?c3[][]$?s137033[
+
 |cFFFFFFFFGenerates ${$s5/100} Insanity.|r][]
 
 Name             : Shadow Word: Death (id=32409) [Spell Family (6)] 
@@ -1007,10 +1007,10 @@ Effects          :
                    Base Value: 4 | Scaled Value: 4 | Target: Targeted Ally (21)
                    Modified By: Prayers of the Virtuous (390977 effect#1)
 Description      : Places a ward on an ally that heals them for $33110s1 the next time they take damage, and then jumps to another ally within $155793a1 yds. Jumps up to $s1 times and lasts $41635d after each jump.
-Variables        : $mult1=$?s87336[${1.25}][${1.0}]
-$mult2=$?s122098[${1.25*$<mult1>}][${$<mult1>}]
-$mending=${(1+($SP*0.666))*$pctH*$<mult2>}
-
+Variables        : $mult1=$?s87336[${1.25}][${1.0}]
+$mult2=$?s122098[${1.25*$<mult1>}][${$<mult1>}]
+$mending=${(1+($SP*0.666))*$pctH*$<mult2>}
+
 
 
 Name             : Prayer of Mending (id=33110) [Spell Family (6)] 
@@ -1080,13 +1080,13 @@ Effects          :
 #3 (id=1293160)  : Apply Aura (6) | Dummy (4)
                    Base Value: 40 | Scaled Value: 40 | Target: Self (1)
                    Modified By: Discipline Priest (137032 effect#24)
-Description      : Shadow Word: Death has a $s3% chance to summon a Shadowfiend for $s1 sec when damaging targets below $s2% health.
-
-$@spellicon1280172 $@spellname1280172
-Summons a Shadowfiend to attack your target for $1280172d.$?c3[
-
-|cFFFFFFFFGenerates ${$200010s1/100} Insanity each time the Shadowfiend attacks.|r][
-
+Description      : Shadow Word: Death has a $s3% chance to summon a Shadowfiend for $s1 sec when damaging targets below $s2% health.
+
+$@spellicon1280172 $@spellname1280172
+Summons a Shadowfiend to attack your target for $1280172d.$?c3[
+
+|cFFFFFFFFGenerates ${$200010s1/100} Insanity each time the Shadowfiend attacks.|r][
+
 |cFFFFFFFFGenerates ${$343727m1/10}.1% mana each time the Shadowfiend attacks.|r]
 
 Name             : Holy Word: Sanctify (id=34861) [Spell Family (6)] 
@@ -1116,8 +1116,8 @@ Effects          :
                    Base Value: 6 | Scaled Value: 6
 #4 (id=709476)   : Dummy (3)
                    Base Value: 2 | Scaled Value: 2
-Description      : Releases miraculous light at a target location, healing up to $s2 allies within $a1 yds for $s1.
-
+Description      : Releases miraculous light at a target location, healing up to $s2 allies within $a1 yds for $s1.
+
 |cFFFFFFFFCooldown reduced by $s3 sec when you cast Prayer of Healing.|r
 
 Name             : Vampiric Touch (id=34914) [Spell Family (6)] 
@@ -1146,8 +1146,8 @@ Effects          :
                    Base Value: 400 | Scaled Value: 400 | Resource: insanity | Target: Self (1)
 #4 (id=841601)   : School Damage (2): shadow
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 3.04343 | PvP Coefficient: 0.75 | Target: Targeted Enemy (6)
-Description      : A touch of darkness that causes $34914o2 Shadow damage over $34914d, and heals you for ${$e2*100}% of damage dealt. If Vampiric Touch is dispelled, the dispeller flees in Horror for $87204d.
-
+Description      : A touch of darkness that causes $34914o2 Shadow damage over $34914d, and heals you for ${$e2*100}% of damage dealt. If Vampiric Touch is dispelled, the dispeller flees in Horror for $87204d.
+
 |cFFFFFFFFGenerates ${$m3/100} Insanity.|r
 Tooltip          : Suffering $w2 Shadow damage every $t2 sec.
 
@@ -1201,8 +1201,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Ally (21)
 Description      : $@spelldesc33076
 Tooltip          : Heals for $?s391233[${$33110s~1*(1+$391233s1/100)}][$33110s~1] the next time you take damage.
-Variables        : $divservice=$?a391233[${(1+$391233s1/100)][${1}]
-$baseheal=$33110s~1
+Variables        : $divservice=$?a391233[${(1+$391233s1/100)][${1}]
+$baseheal=$33110s~1
 $pomheal=${$<baseheal>}
 
 Name             : Improved Psychic Scream (id=44297) [Spell Family (6), Passive, Hidden] 
@@ -1291,14 +1291,14 @@ Attributes       : Not Shapeshifted (16), No Immunities (29), Is Channelled (34)
 Effects          :
 #1 (id=39751)    : Dummy (3)
                    Base Value: 120 | Scaled Value: 120 | Target: Current Target (25)
-Description      : Launches a volley of holy light at the target, causing $<penancedamage> Holy damage to an enemy or $<penancehealing> healing to an ally over $47758d. Castable while moving.
-
+Description      : Launches a volley of holy light at the target, causing $<penancedamage> Holy damage to an enemy or $<penancehealing> healing to an ally over $47758d. Castable while moving.
+
 When you heal with Penance, everyone with your Atonement is healed for $197419s2.
-Variables        : $castigation=$?a193134[${1}][${0}]
-$harsh=$?a373183[${$373180s2}][${0}]
-$darkside=$?a198069[${1+($198069s1/100)}][${1}]
-$balanceofthings=$?a390706[${1+($390706s1/100)}][${1}]
-$penancedamage=${$47666s1*$<darkside>*$<balanceofthings>*(3+$<castigation>+$<harsh>)}
+Variables        : $castigation=$?a193134[${1}][${0}]
+$harsh=$?a373183[${$373180s2}][${0}]
+$darkside=$?a198069[${1+($198069s1/100)}][${1}]
+$balanceofthings=$?a390706[${1+($390706s1/100)}][${1}]
+$penancedamage=${$47666s1*$<darkside>*$<balanceofthings>*(3+$<castigation>+$<harsh>)}
 $penancehealing=${$47750s1*$<darkside>*(3+$<castigation>+$<harsh>)}
 
 Name             : Dispersion (id=47585) [Spell Family (6)] 
@@ -1335,19 +1335,19 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 11 | Target: Self (1)
 #8 (id=1028312)  : Apply Aura (6) | Dummy (4)
                    Base Value: 7 | Scaled Value: 7 | Misc Value: 23 | Target: Self (1)
-Description      : Disperse into pure shadow energy, reducing all damage taken by $s1% for $d and healing you for $<heal>% of your maximum health over its duration, but you are unable to attack or cast spells.
-
-Increases movement speed by $s4% and makes you immune to all movement impairing effects.
-
+Description      : Disperse into pure shadow energy, reducing all damage taken by $s1% for $d and healing you for $<heal>% of your maximum health over its duration, but you are unable to attack or cast spells.
+
+Increases movement speed by $s4% and makes you immune to all movement impairing effects.
+
 Castable while stunned, feared, or silenced. 
-Tooltip          : Damage taken reduced by $s1%. Healing for $<heal>% of maximum health.
-
-Cannot attack or cast spells.
-
+Tooltip          : Damage taken reduced by $s1%. Healing for $<heal>% of maximum health.
+
+Cannot attack or cast spells.
+
 Movement speed increased by $s4% and immune to all movement impairing effects.
-Variables        : $intang=$?a288733[${$288733s2}][${0}]
-$alteration=$?a453729[${$453729s2/1000}][${0}]
-$heal=${($s5+$<intang>)*($<alteration>+$d)/$d}
+Variables        : $intang=$?a288733[${$288733s2}][${0}]
+$alteration=$?a453729[${$453729s2/1000}][${0}]
+$heal=${($s5+$<intang>)*($<alteration>+$d)/$d}
 $intangheal=${($s2*($<alteration>+$47585d)/$47585d)}
 
 Name             : Penance (id=47666) [Spell Family (6)] 
@@ -1466,8 +1466,8 @@ Effects          :
 #3 (id=188025)   : Apply Aura (6) | Absorb Overkill Damage From School (316)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 0x7f | Misc Value 2: 20 | Target: Targeted Ally (21)
                    Affected School(s): All
-Description      : Calls upon a guardian spirit to watch over the friendly target for $d, increasing healing received by $s1%. If the target would die, the Spirit sacrifices itself and restores the target to $s2% health.
-
+Description      : Calls upon a guardian spirit to watch over the friendly target for $d, increasing healing received by $s1%. If the target would die, the Spirit sacrifices itself and restores the target to $s2% health.
+
 Castable while stunned. Cannot save the target from massive damage.
 Tooltip          : Increased healing received by $w1%$?$w1<100[ and will prevent 1 killing blow][].
 
@@ -1586,10 +1586,10 @@ Attributes       : Passive (6), Can Proc From Procs (122)
 Effects          :
 #1 (id=57920)    : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 8152 | Target: Self (1)
-Description      : Flash Heal reduces the cooldown of Holy Word: Serenity by $2050s2 sec.
-
-Prayer of Healing reduces the cooldown on Holy Word: Sanctify by $34861s3 sec.
-
+Description      : Flash Heal reduces the cooldown of Holy Word: Serenity by $2050s2 sec.
+
+Prayer of Healing reduces the cooldown on Holy Word: Sanctify by $34861s3 sec.
+
 Smite and Holy Nova reduce the cooldown of Holy Word: Chastise by $88625s2 sec.
 
 Name             : Body and Soul (id=64129) [Spell Family (6), Passive, Hidden] 
@@ -1640,10 +1640,10 @@ Effects          :
                    Base Value: 12 | Scaled Value: 12
 #5 (id=1164215)  : Dummy (3)
                    Base Value: 5 | Scaled Value: 5
-Description      : Heals all party or raid members within $64844A1 yards for ${5*$64844s1} over $d. Each heal increases all targets' healing taken by $64844s2% for $64844d, stacking.
-
-You gain Guardian Spirit while channeling Divine Hymn.
-
+Description      : Heals all party or raid members within $64844A1 yards for ${5*$64844s1} over $d. Each heal increases all targets' healing taken by $64844s2% for $64844d, stacking.
+
+You gain Guardian Spirit while channeling Divine Hymn.
+
 Healing reduced beyond $s5 targets.
 Tooltip          : Healing all nearby party or raid members.
 
@@ -1752,8 +1752,8 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=66820)    : Apply Aura (6) | Dummy (4)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
-Description      : Shadowy Apparitions that float towards your primary target explode, dealing $1231479s1 Shadow damage to all enemies within $1231479A1 yds.
-
+Description      : Shadowy Apparitions that float towards your primary target explode, dealing $1231479s1 Shadow damage to all enemies within $1231479A1 yds.
+
 Damage reduced beyond $s1 targets.
 
 Name             : Mastery: Echo of Light (id=77485) [Spell Family (6), Passive] 
@@ -1776,8 +1776,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 0.908437 | Misc Value: 22 | Target: Self (1)
                    Affected Spells: Renew (139)
                    Family Flags: 6
-Description      : Your direct healing spells heal for an additional ${$77485s1}.1% over $77489d.
-
+Description      : Your direct healing spells heal for an additional ${$77485s1}.1% over $77489d.
+
 Increases the healing of Renew by ${$s3}.1%.
 
 Name             : Mastery: Madness (id=77486) [Spell Family (6), Passive] 
@@ -1860,10 +1860,10 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5
 #3 (id=1356875)  : Dummy (3)
                    Base Value: 40 | Scaled Value: 40
-Description      : Power Word: Shield, Flash Heal, Shadow Mend, Plea, and Power Word: Radiance apply Atonement to your target for $194384d.
-
-Your spell damage heals all targets affected by Atonement for $s1% of the damage done. Healing is reduced when healing more than $s2 targets.
-
+Description      : Power Word: Shield, Flash Heal, Shadow Mend, Plea, and Power Word: Radiance apply Atonement to your target for $194384d.
+
+Your spell damage heals all targets affected by Atonement for $s1% of the damage done. Healing is reduced when healing more than $s2 targets.
+
 Healing increased by $s3% when not in a raid.
 
 Name             : Atonement (id=81751) [Spell Family (6)] 
@@ -1944,8 +1944,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | SP Coefficient: 3.85749 | Target: Targeted Enemy (6)
 #2 (id=709477)   : Dummy (3)
                    Base Value: 4 | Scaled Value: 4
-Description      : Chastises the target for $s1 Holy damage and $?s200199[stuns][incapacitates] them for $?s200199[$200200d][$200196d].$?s63733[
-
+Description      : Chastises the target for $s1 Holy damage and $?s200199[stuns][incapacitates] them for $?s200199[$200200d][$200196d].$?s63733[
+
 |cFFFFFFFFCooldown reduced by $s2 sec when you cast Smite or Holy Nova.|r][]
 
 Name             : Mysticism (desc=Passive) (id=89745) [Passive, Hidden] 
@@ -2168,7 +2168,7 @@ Effects          :
 #6 (id=1179921)  : Create Area Trigger (179)
                    Base Value: 6 | Scaled Value: 6 | Misc Value: 34992 | Target: at Self (18)
 Description      : Throw a Divine Star forward $s2 yds, healing allies in its path for $110745s1 and dealing $<holydstardamage> Holy damage to enemies. After reaching its destination, the Divine Star returns to you, healing allies and damaging enemies in its path again. Healing reduced beyond $s1 targets.
-Variables        : $twilightshadowtoholy=$?a390706[${(1+$390706s1/100)}][${1}]
+Variables        : $twilightshadowtoholy=$?a390706[${(1+$390706s1/100)}][${1}]
 $holydstardamage=${$122128s1*$<twilightshadowtoholy>}
 
 Name             : Divine Star (id=110745) [Spell Family (6)] 
@@ -2208,7 +2208,7 @@ Effects          :
 #4 (id=889310)   : Apply Aura (6) | Unknown(506)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Raid Member (57)
 Description      : $@spelldesc1706
-Tooltip          : Levitating.$?a343988[
+Tooltip          : Levitating.$?a343988[
 Movement speed increased by $343988w%.][]
 
 Name             : Heavens (id=112660) 
@@ -2413,10 +2413,10 @@ Effects          :
                    Base Value: 6 | Scaled Value: 6 | Misc Value: 34682 | Target: at Self (18)
 #4 (id=1175935)  : Apply Aura (6) | Area Trigger (395)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 34682 | Target: Self (1)
-Description      : Creates a ring of Holy energy around you that quickly expands to a $s2 yd radius, healing allies for $120692s1 and dealing $<holyhalodamage> Holy damage to enemies.
-
+Description      : Creates a ring of Holy energy around you that quickly expands to a $s2 yd radius, healing allies for $120692s1 and dealing $<holyhalodamage> Holy damage to enemies.
+
 Healing reduced beyond $s1 targets.
-Variables        : $twilightshadowtoholy=$?a390706[${(1+$390706s1/100)}][${1}]
+Variables        : $twilightshadowtoholy=$?a390706[${(1+$390706s1/100)}][${1}]
 $holyhalodamage=${$120696s1*$<twilightshadowtoholy>}
 
 Name             : Glyph of the Heavens (id=120581) [Spell Family (6), Passive, Hidden] 
@@ -2466,12 +2466,12 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 34682 | Target: Self (1)
 #5 (id=1175943)  : Energize Power (30)
                    Base Value: 500 | Scaled Value: 500 | Resource: insanity | Target: Self (1)
-Description      : Creates a ring of Shadow energy around you that quickly expands to a $s2 yd radius, healing allies for $120692s1 and dealing $<shadowhalodamage> Shadow damage to enemies. Healing reduced beyond $s1 targets.$?s137033[
-
+Description      : Creates a ring of Shadow energy around you that quickly expands to a $s2 yd radius, healing allies for $120692s1 and dealing $<shadowhalodamage> Shadow damage to enemies. Healing reduced beyond $s1 targets.$?s137033[
+
 |cFFFFFFFFGenerates ${$m5/100} Insanity.|r][]
-Variables        : $twilightholytoshadow=$?a390707[${(1+$390707s1/100)}][${1}]
-$shadowcov=$?a322105[${(1+$322105s1/100)}][${1}]
-$darkascension=$?a391109[${(1+$391109s1/100)}][${1}]
+Variables        : $twilightholytoshadow=$?a390707[${(1+$390707s1/100)}][${1}]
+$shadowcov=$?a322105[${(1+$322105s1/100)}][${1}]
+$darkascension=$?a391109[${(1+$391109s1/100)}][${1}]
 $shadowhalodamage=${$390964s1*$<twilightholytoshadow>*$<shadowcov>*$<darkascension>}
 
 Name             : Halo (id=120692) [Spell Family (6)] 
@@ -2580,12 +2580,12 @@ Effects          :
                    Base Value: 6 | Scaled Value: 6 | Misc Value: 34678 | Target: at Self (18)
 #5 (id=1175923)  : Dummy (3)
                    Base Value: 31 | Scaled Value: 31 | Target: at Self (18)
-Description      : Throw a Divine Star forward $s2 yds, healing allies in its path for $110745s1 and dealing $<shadowdstardamage> Shadow damage to enemies. After reaching its destination, the Divine Star returns to you, healing allies and damaging enemies in its path again. Healing reduced beyond $s1 targets.$?s137033[
-
+Description      : Throw a Divine Star forward $s2 yds, healing allies in its path for $110745s1 and dealing $<shadowdstardamage> Shadow damage to enemies. After reaching its destination, the Divine Star returns to you, healing allies and damaging enemies in its path again. Healing reduced beyond $s1 targets.$?s137033[
+
 |cFFFFFFFFGenerates ${$m3/100} Insanity.|r][]
-Variables        : $twilightholytoshadow=$?a390707[${(1+$390707s1/100)}][${1}]
-$shadowcov=$?a322105[${(1+$322105s1/100)}][${1}]
-$darkascension=$?a391109[${(1+$391109s1/100)}][${1}]
+Variables        : $twilightholytoshadow=$?a390707[${(1+$390707s1/100)}][${1}]
+$shadowcov=$?a322105[${(1+$322105s1/100)}][${1}]
+$darkascension=$?a391109[${(1+$391109s1/100)}][${1}]
 $shadowdstardamage=${$390845s1*$<twilightholytoshadow>*$<shadowcov>*$<darkascension>}
 
 Name             : Divine Star (id=122128) [Spell Family (6)] 
@@ -2625,13 +2625,14 @@ Family Flags     : 19
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Aura Icon (60), Allow While Not Shapeshifted (caster form) (83), Active Threat (94), Allow Proc While Sitting (147), Taps immediately (215), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=155077)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 62982 | Misc Value 2: 4449 | Target: Current Target (25)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 62982 | Summon Properties ID: 4449 | Control Type: Guardian (1) | Slot: Unknown(-1) | Target: Current Target (25)
+                   Summon Flags: Help When Summoned (1), Join Summoners Spawn Group (9), Despawn When Expired (11), Unit Clutter (22)
 #2 (id=155078)   : Trigger Spell (64): (41967)
                    Base Value: 50 | Scaled Value: 50 | Trigger Spell: 41967 | Target: Self (1)
 #3 (id=1107468)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Current Target (25)
-Description      : Summons a Mindbender to attack the target for $d. 
-
+Description      : Summons a Mindbender to attack the target for $d. 
+
 |cFFFFFFFFGenerates ${$123051m1/100}.1% Mana each time the Mindbender attacks.|r
 
 Name             : Mana Leech (id=123051) 
@@ -2690,8 +2691,8 @@ Attributes       : Allow Item Spell In PvP (13), Only On Player (104), Not In Sp
 Effects          :
 #1 (id=160187)   : Server Side Script (77)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Ally (21)
-Description      : Compels a friendly target to confess a secret.
-
+Description      : Compels a friendly target to confess a secret.
+
 Or maybe it's just subtle mind control.
 
 Name             : The Val'kyr (id=126695) 
@@ -3321,8 +3322,8 @@ Effects          :
 #1 (id=271185)   : Direct Heal (10)
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | Value Multiplier: 1 | SP Coefficient: 8.74 | Target: Targeted Ally (21)
                    Modified By: Devout Spirit (319919 effect#1)
-Description      : Wraps an ally in shadows which heal for $s1, but at a price.
-
+Description      : Wraps an ally in shadows which heal for $s1, but at a price.
+
 The ally will take ${$s1/20} damage every $187464t1 sec, until they have taken ${$s1/2} total damage from all sources, or leave combat.
 
 Name             : Shadow Mend (id=186439) [Spell Family (6)] 
@@ -3489,9 +3490,9 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=283376)   : Apply Aura (6) | Dummy (4)
                    Base Value: 12 | Scaled Value: 12 | Misc Value: 8 | Target: Self (1)
-Description      : Your Prayer of Mending has a $s1% chance to leave a Renew on each target it heals.
-
-$@spellicon139 $@spellname139
+Description      : Your Prayer of Mending has a $s1% chance to leave a Renew on each target it heals.
+
+$@spellicon139 $@spellname139
 $@spelldesc139
 
 Name             : Mind Flay (id=193473) [Spell Family (6)] 
@@ -3517,8 +3518,8 @@ Effects          :
                    Modified By: Subservient Shadows (1228516 effect#4)
 #3 (id=1072056)  : Apply Aura (6) | Decrease Movement Speed% (33)
                    Base Value: -30 | Scaled Value: -30 | PvP Coefficient: 0.666667 | Mechanic: Snare | Target: Targeted Enemy (6)
-Description      : Assaults the target's mind with Shadow energy, causing $o1 Shadow damage over $d and slowing their movement speed by $s3%.
-
+Description      : Assaults the target's mind with Shadow energy, causing $o1 Shadow damage over $d and slowing their movement speed by $s3%.
+
 |cFFFFFFFFGenerates ${$s2*$377358s1/100} Insanity over the duration.|r
 Tooltip          : $?$w3=0[Taking][Movement speed slowed by $w3% and taking] $s1 Shadow damage every $t1 sec.
 
@@ -3584,8 +3585,8 @@ Effects          :
 #14 (id=1331164) : Apply Aura (6) | Dummy (4) | Attributes: Suppress Points Stacking (6)
                    Base Value: 1500 | Scaled Value: 1500 | Target: Self (1)
 Description      : $@spelldesc228264
-Tooltip          : Spell damage dealt increased by $w1%.$?$W3>0[
-
+Tooltip          : Spell damage dealt increased by $w1%.$?$W3>0[
+
 Haste increased by $W3%.][]
 
 Name             : Atonement (id=194384) [Spell Family (6)] 
@@ -3671,10 +3672,11 @@ Triggered By     : Light of T'uure (208065)
 Attributes       : Allow Class Ability Procs (416)
 Effects          :
 #1 (id=288760)   : Summon Guardian (28)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 99904 | Misc Value 2: 3687 | Radius: 3 yards | Target: Right of Self (49)
+                   Base Value: 1 | Scaled Value: 1 | Summon NPC ID: 99904 | Summon Properties ID: 3687 | Control Type: Guardian (1) | Slot: None (0) | Radius: 3 yards | Target: Right of Self (49)
+                   Summon Flags: Help When Summoned (1), Join Summoners Spawn Group (9), Despawn When Expired (11), Guardian Acts Like Pet (19)
 #2 (id=289218)   : Trigger Spell (64): Divine Image
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 196705 | Target: Self (1)
-Description      : $@spelldesc392988
+Description      : $@spelldesc392988
 
 
 Name             : Invoke the Naaru (id=196687) [Spell Family (6)] 
@@ -4035,8 +4037,8 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=293563)   : Apply Aura (6) | Dummy (4)
                    Base Value: 20 | Scaled Value: 20 | PvP Coefficient: 1.25 | Target: Self (1)
-Description      : Your direct damage spells inflict $s1% of their damage on all other targets afflicted by your Vampiric Touch within $199486A2 yards.
-
+Description      : Your direct damage spells inflict $s1% of their damage on all other targets afflicted by your Vampiric Touch within $199486A2 yards.
+
 Does not apply to damage from Shadowy Apparitions, Shadow Word: Pain, and Vampiric Touch.
 
 Name             : Psychic Link (id=199486) [Spell Family (6)] 
@@ -4126,13 +4128,14 @@ Family Flags     : 19
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Aura Icon (60), Allow While Not Shapeshifted (caster form) (83), Active Threat (94), Allow Proc While Sitting (147), Taps immediately (215), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=294666)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 62982 | Misc Value 2: 3254 | Target: At Enemy (53)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 62982 | Summon Properties ID: 3254 | Control Type: Guardian (1) | Slot: Unknown(-1) | Target: At Enemy (53)
+                   Summon Flags: Help When Summoned (1), Join Summoners Spawn Group (9), Despawn When Expired (11), Unit Clutter (22)
 #2 (id=294667)   : Trigger Spell (64): (41967)
                    Base Value: 75 | Scaled Value: 75 | Trigger Spell: 41967 | Target: Self (1)
 #3 (id=1034688)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
-Description      : Summons a Mindbender to attack the target for $d.
-
+Description      : Summons a Mindbender to attack the target for $d.
+
 |cFFFFFFFFGenerates ${$200010s1/100} Insanity each time the Mindbender attacks.|r
 
 Name             : Apotheosis (id=200183) [Spell Family (6)] 
@@ -4183,8 +4186,8 @@ Effects          :
 #9 (id=1198071)  : Apply Aura (6) | Periodic Dummy (226): every 1 seconds
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $?s235587[Gain a charge][Reset the cooldown] of your Holy Words, and enter a pure Holy form for $d, increasing the cooldown reductions to your Holy Words by $s1% and reducing their cost by $s6%.
-Tooltip          : Effects that reduce Holy Word cooldowns increased by $s1%. Cost of Holy Words reduced by $s6%.$?$w3>0[
-
+Tooltip          : Effects that reduce Holy Word cooldowns increased by $s1%. Cost of Holy Words reduced by $s6%.$?$w3>0[
+
 All healing done increased by $w3%. ][]$?$w5>0[ Heal and Prayer of Healing are instant and heal for $s5% more.][]
 
 Name             : Holy Word: Chastise (id=200196) [Spell Family (6)] 
@@ -4259,8 +4262,8 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=294728)   : Apply Aura (6) | Dummy (4)
                    Base Value: 60 | Scaled Value: 60 | Target: Self (1)
-Description      : When Guardian Spirit saves the target from death, it does not expire.
-
+Description      : When Guardian Spirit saves the target from death, it does not expire.
+
 When Guardian Spirit expires without saving the target from death, reduce its remaining cooldown to $s1 seconds.
 
 Name             : Plea (id=200829) [Spell Family (6)] 
@@ -4359,11 +4362,11 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | SP Coefficient: 0.55 | Target: Targeted Enemy (6)
 #2 (id=302734)   : Apply Aura (6) | Dummy (4)
                    Base Value: 2 | Scaled Value: 2 | Target: Self (1)
-Description      : Raise your dagger into the sky, channeling a torrent of void energy into the target for $o Shadow damage over $d. Insanity does not drain during this channel.
-
+Description      : Raise your dagger into the sky, channeling a torrent of void energy into the target for $o Shadow damage over $d. Insanity does not drain during this channel.
+
 Requires Voidform.
-Tooltip          : Dealing $s1 Shadow damage to the target every $t sec.
-
+Tooltip          : Dealing $s1 Shadow damage to the target every $t sec.
+
 Insanity drain temporarily stopped.
 
 Name             : Dominate Mind (id=205364) [Spell Family (6)] 
@@ -4425,10 +4428,10 @@ Effects          :
                    Base Value: 1000 | Scaled Value: 1000 | Resource: insanity | Target: Self (1)
 #4 (id=845538)   : Server Side Script (77)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
-Description      : Sends a bolt of pure void energy at the enemy, causing $s2 Shadow damage$?s193225[, refreshing the duration of Devouring Plague on the target][]$?a231688[ and extending the duration of Shadow Word: Pain and Vampiric Touch on all nearby targets by $<ext> sec][]. 
-
-Requires Voidform.
-
+Description      : Sends a bolt of pure void energy at the enemy, causing $s2 Shadow damage$?s193225[, refreshing the duration of Devouring Plague on the target][]$?a231688[ and extending the duration of Shadow Word: Pain and Vampiric Touch on all nearby targets by $<ext> sec][]. 
+
+Requires Voidform.
+
 |cFFFFFFFFGenerates $/100;s3 Insanity.|r
 Variables        : $ext=${$231688s1/1000} sec
 
@@ -4644,8 +4647,8 @@ Effects          :
 #1 (id=313039)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc211317
-Tooltip          : The power of Light recently revived you.
-
+Tooltip          : The power of Light recently revived you.
+
 You have recently benefited from Spirit of Redemption and cannot benefit from it again.
 
 Name             : Archbishop Benedictus' Restitution (id=211336) 
@@ -5031,10 +5034,10 @@ Effects          :
                    Base Value: 1000 | Scaled Value: 1000 | Misc Value: 13 | Target: Self (1)
 #3 (id=361545)   : Apply Aura (6) | Restore Power (85)
                    Base Value: 5000 | Scaled Value: 5000 | Misc Value: 13 | Target: Self (1)
-Description      : Drink from the dark potion to surrender your mind to the Void.
-
-For the next $d, you generate ${$s2/100} Insanity every second.
-
+Description      : Drink from the dark potion to surrender your mind to the Void.
+
+For the next $d, you generate ${$s2/100} Insanity every second.
+
 Only usable on the Broken Isles and Argus.
 Tooltip          : Generating ${$s2/100} Insanity every second.
 
@@ -5048,8 +5051,8 @@ Aura Interrupt   : Raid Encounter Start or M+ Start (40)
 Effects          :
 #1 (id=328538)   : Apply Aura Raid (65) | Periodic Heal% (20): every 2 seconds
                    Base Value: 5 | Scaled Value: 5 | Radius: 100 yards | Target: Self (1)
-Description      : Release the energy of the Light, causing all party members to heal for $s1% of their maximum health every $t sec.
-
+Description      : Release the energy of the Light, causing all party members to heal for $s1% of their maximum health every $t sec.
+
 Only usable on the Broken Isles and Argus.
 Tooltip          : Healing for $s1% of maximum health every $t sec.
 
@@ -5203,11 +5206,11 @@ Effects          :
 #3 (id=1331082)  : Dummy (3)
                    Base Value: 3 | Scaled Value: 3
                    Modified By: Improved Voidform (341240 effect#3)
-Description      : Bombards your target with a Void Volley and twists your Shadowform with void magic, increasing your spell damage by $194249s1% for $194249d. 
-
-During Voidform, Void Volley replaces this spell and can be used up to $s3 times.
-
-$@spellicon1242173 $@spellname1242173
+Description      : Bombards your target with a Void Volley and twists your Shadowform with void magic, increasing your spell damage by $194249s1% for $194249d. 
+
+During Voidform, Void Volley replaces this spell and can be used up to $s3 times.
+
+$@spellicon1242173 $@spellname1242173
 $@spelldesc1242173
 
 Name             : Voidform (id=228264) [Spell Family (6), Passive, Hidden] 
@@ -5225,9 +5228,9 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #2 (id=706425)   : Apply Aura (6) | Dummy (4)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
-Description      : Twists your Shadowform with the powers of the Void for $194249d, increasing your spell damage by $194249s1% and replaces Void Eruption with $@spellname1242173.
-
-$@spellicon1242173 $@spellname1242173
+Description      : Twists your Shadowform with the powers of the Void for $194249d, increasing your spell damage by $194249s1% and replaces Void Eruption with $@spellname1242173.
+
+$@spellicon1242173 $@spellname1242173
 $@spelldesc1242173
 
 Name             : Void Bolt (id=228266) [Spell Family (6), Passive, Hidden] 
@@ -5243,8 +5246,8 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=343567)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : For the duration of Voidform, your Void Eruption ability is replaced by Void Bolt:
-
+Description      : For the duration of Voidform, your Void Eruption ability is replaced by Void Bolt:
+
 $@spelltooltip205448
 
 Name             : Void Eruption (id=228360) [Spell Family (6)] 
@@ -5790,10 +5793,10 @@ Attributes       : Passive (6), Include In Advanced Combat Log (72), Not In Aren
 Effects          :
 #1 (id=463961)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Gain one of the following talents based on your specialization:
-
-|cFFFFFFFFDiscipline:|r Twist of Fate
-|cFFFFFFFFHoly:|r Surge of Light
+Description      : Gain one of the following talents based on your specialization:
+
+|cFFFFFFFFDiscipline:|r Twist of Fate
+|cFFFFFFFFHoly:|r Surge of Light
 |cFFFFFFFFShadow:|r Twist of Fate
 
 Name             : Soul of the High Priest (id=247593) [Spell Family (6), Passive] 
@@ -5927,9 +5930,9 @@ Effects          :
 #13 (id=469756)  : Apply Aura (6) | Resist Dispel (235)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc228264
-Tooltip          : Cooldown on Mind Blast reduced by ${$w6/1000} sec.
-Shadow damage dealt increased by $w1%.
-Haste increased by $w3%.
+Tooltip          : Cooldown on Mind Blast reduced by ${$w6/1000} sec.
+Shadow damage dealt increased by $w1%.
+Haste increased by $w3%.
 Losing ${$w2/500} Insanity every sec.
 
 Name             : Levitate (id=252620) [Spell Family (6)] 
@@ -6055,11 +6058,11 @@ Effects          :
 #4 (id=1158790)  : Apply Aura (6) | Modify Time Rate (Label) (470)
                    Base Value: -100 | Scaled Value: -100 | Misc Value: 3678 (Label) | Target: Self (1)
                    Affected Spells (Label): Entropic Rift (447445), Voidheart (449887)
-Description      : Channel a torrent of void energy into the target, dealing $o Shadow damage over $d and tearing open an $@spellname447444.
-
-$@spellicon447444 $@spellname447444
-$@spelldesc447444
-
+Description      : Channel a torrent of void energy into the target, dealing $o Shadow damage over $d and tearing open an $@spellname447444.
+
+$@spellicon447444 $@spellname447444
+$@spelldesc447444
+
 |cFFFFFFFFGenerates ${$289577s1*$289577s2/100} Insanity over the duration.|r
 Tooltip          : Dealing $s1 Shadow damage to the target every $t1 sec.
 
@@ -6878,9 +6881,9 @@ Effects          :
 #2 (id=752640)   : Apply Aura (6) | Dummy (4)
                    Base Value: 25 | Scaled Value: 25 | Target: Self (1)
 Description      : Dispersion heals you for an additional $<intangheal>% of your maximum health over its duration and its cooldown is reduced by ${$s1/-1000} sec.
-Variables        : $intang=$?a288733[${$288733s2}][${0}]
-$alteration=$?a453729[${$453729s2/1000}][${0}]
-$heal=${($s5+$<intang>)*($<alteration>+$d)/$d}
+Variables        : $intang=$?a288733[${$288733s2}][${0}]
+$alteration=$?a453729[${$453729s2/1000}][${0}]
+$heal=${($s5+$<intang>)*($<alteration>+$d)/$d}
 $intangheal=${($s2*($<alteration>+$47585d)/$47585d)}
 
 Name             : Void Torrent (id=289577) [Spell Family (6)] 
@@ -6965,7 +6968,7 @@ Effects          :
 #1 (id=798203)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Casting $?s123040[Mindbender][Shadowfiend] enters you into a shadowy pact, transforming Halo, Divine Star, and Penance into Shadow spells and increasing the damage and healing of your Shadow spells by $?s123040[$<mindbender>][$<shadowfiend>]% while active.
-Variables        : $mindbender=$?s373065[${20}][${10}]
+Variables        : $mindbender=$?s373065[${20}][${10}]
 $shadowfiend=$?s373065[${35}][${25}]
 
 Name             : Death and Madness (id=321291) [Spell Family (6), Passive, Hidden] 
@@ -6985,8 +6988,8 @@ Effects          :
                    Base Value: 20 | Scaled Value: 20 | Target: Self (1)
 #3 (id=810232)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 322098 | Target: Self (1)
-Description      : If a target dies within $322098d after being struck by Shadow Word: Death, generate ${$321973s1/100} Insanity.
-
+Description      : If a target dies within $322098d after being struck by Shadow Word: Death, generate ${$321973s1/100} Insanity.
+
 When Shadow Word: Death fails to kill a target below $s2% health, its cooldown is reset. Cannot occur more than once every $390628d.
 
 Name             : Death and Madness (id=321973) [Spell Family (6)] 
@@ -7059,8 +7062,8 @@ Effects          :
                    Base Value: 25 | Scaled Value: 25 | Misc Value 2: 2952 (Label) | Target: Self (1)
                    Affected Spells (Label): Smite (425529)
 Description      : $@spelldesc314867
-Tooltip          : Shadow spells damage and healing increased by $w2%. 
-
+Tooltip          : Shadow spells damage and healing increased by $w2%. 
+
 Halo, Divine Star, and Penance are converted to Shadow spells.
 
 Name             : Light's Promise (id=322115) [Spell Family (6), Passive, Hidden] 
@@ -7114,16 +7117,16 @@ Effects          :
                    Base Value: 450 | Scaled Value: 450 | Target: Current Target (25)
 #7 (id=872982)   : Trigger Spell (64): Mindgames
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 323705 | Target: Self (1)
-Description      : Assault an enemy's mind, dealing ${$s1*$m3/100} Shadow damage and briefly reversing their perception of reality.
-
-$?c3[For $d, the next $<damage> damage they deal will heal their target, and the next $<healing> healing they deal will damage their target.
-
-|cFFFFFFFFReversed damage and healing generate up to ${$323706s2*2} Insanity.|r]
-][For $d, the next $<damage> damage they deal will heal their target, and the next $<healing> healing they deal will damage their target.
-
+Description      : Assault an enemy's mind, dealing ${$s1*$m3/100} Shadow damage and briefly reversing their perception of reality.
+
+$?c3[For $d, the next $<damage> damage they deal will heal their target, and the next $<healing> healing they deal will damage their target.
+
+|cFFFFFFFFReversed damage and healing generate up to ${$323706s2*2} Insanity.|r]
+][For $d, the next $<damage> damage they deal will heal their target, and the next $<healing> healing they deal will damage their target.
+
 |cFFFFFFFFReversed damage and healing restore up to ${$323706s3*2}% mana.|r]
 Tooltip          : The next $w2 damage and $w5 healing dealt will be reversed.
-Variables        : $damage=${($SPS*$s2/100)*(1+$@versadmg)*$m3/100}
+Variables        : $damage=${($SPS*$s2/100)*(1+$@versadmg)*$m3/100}
 $healing=${($SPS*$s5/100)*(1+$@versadmg)*$m3/100}
 
 Name             : Mindgames (id=323701) [Spell Family (6), Hidden] 
@@ -7224,9 +7227,9 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | Trigger Spell: 347788 | Target: at Target (63)
 #2 (id=844015)   : Trigger Missiles (32): Unholy Transfusion
                    Base Value: 6 | Scaled Value: 6 | Trigger Spell: 325203 | Target: at Target (63)
-Description      : An explosion of dark energy infects enemies within $325203A1 yds with Unholy Transfusion, and heals allies for up to $347788s1 based on number of targets.
-
-|TInterface\ICONS\Spell_AnimaMaldraxxus_Debuff.blp:24|t |cFFFFFFFFUnholy Tranfusion|r
+Description      : An explosion of dark energy infects enemies within $325203A1 yds with Unholy Transfusion, and heals allies for up to $347788s1 based on number of targets.
+
+|TInterface\ICONS\Spell_AnimaMaldraxxus_Debuff.blp:24|t |cFFFFFFFFUnholy Tranfusion|r
 $@spelldesc325203
 Tooltip          : Attackers siphon $325118s1 health.
 
@@ -7272,10 +7275,10 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
                    Affected Spells: Ascended Nova (325020), Ascended Blast (325283), Ascended Eruption (325326), Ascended Eruption (347625)
                    Family Flags: 109
-Description      : Draw upon the power of the Ascended for $d, granting you access to $@spellname325020, replacing $?c3[$@spellname15407][$@spellname585] with $@spellname325283, and increasing movement speed by $s3%.
-
-Upon expiration, releases an $@spellname325326:
-
+Description      : Draw upon the power of the Ascended for $d, granting you access to $@spellname325020, replacing $?c3[$@spellname15407][$@spellname585] with $@spellname325283, and increasing movement speed by $s3%.
+
+Upon expiration, releases an $@spellname325326:
+
 $@spelldesc325326
 Tooltip          : Empowered to cast $@spellname325020 and $@spellname325283. Damage and healing of Ascended Eruption increased by $w5%.
 
@@ -7301,8 +7304,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 325041 | Target: Self (1)
 #3 (id=815723)   : Dummy (3)
                    Base Value: 1 | Scaled Value: 1
-Description      : Release a powerful burst of anima, dealing up to $s1 Arcane damage, based on the number of enemies, and $325041s1 healing to up to $325041s2 allies within $A1 yds.
-
+Description      : Release a powerful burst of anima, dealing up to $s1 Arcane damage, based on the number of enemies, and $325041s1 healing to up to $325041s2 allies within $A1 yds.
+
 Grants $s3 $lstack:stacks; of Boon of the Ascended for each target damaged.
 
 Name             : Ascended Nova (id=325041) [Spell Family (6)] 
@@ -7398,8 +7401,8 @@ Effects          :
                    Base Value: 120 | Scaled Value: 120
 #3 (id=815724)   : Dummy (3)
                    Base Value: 5 | Scaled Value: 5 | Target: Targeted Enemy (6)
-Description      : Blasts the enemy with pure Anima, causing $s1 Arcane damage and healing a nearby ally for $s2% of the damage done.
-
+Description      : Blasts the enemy with pure Anima, causing $s1 Arcane damage and healing a nearby ally for $s2% of the damage done.
+
 Grants $s3 $lstack:stacks; of Boon of the Ascended.
 
 Name             : Ascended Blast (desc=Kyrian) (id=325315) [Spell Family (6)] 
@@ -7464,12 +7467,12 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Current Target (25)
 #2 (id=892376)   : Apply Aura (6) | Dummy (4)
                    Base Value: 10 | Scaled Value: 10 | Target: Self (1)
-Description      : Call forth three faerie guardians to attend your targets for $d.
-
-$@spellname342132: Any direct attacks against the target restore ${$327703s1/100}.1% Mana or ${$327703s2/100} Insanity. Follows your Shadow Word: Pain.
-
-$@spellname327694: Reduces damage taken by $327694s1%. Follows your Power Word: Shield.
-
+Description      : Call forth three faerie guardians to attend your targets for $d.
+
+$@spellname342132: Any direct attacks against the target restore ${$327703s1/100}.1% Mana or ${$327703s2/100} Insanity. Follows your Shadow Word: Pain.
+
+$@spellname327694: Reduces damage taken by $327694s1%. Follows your Power Word: Shield.
+
 $@spellname327710: Increases the cooldown recovery rate of your target's major ability by $327710s1%. Follows your $?c2[Flash Heal][Shadow Mend].
 Tooltip          : Commanding faerie guardians.
 
@@ -7494,8 +7497,8 @@ Effects          :
                    Base Value: -20 | Scaled Value: -20 | Misc Value: 0x7f | Target: Current Target (25)
                    Affected School(s): All
 Description      : $@spelldesc327661
-Tooltip          : Reduces damage taken by $s1%.
-
+Tooltip          : Reduces damage taken by $s1%.
+
 Follows $@auracaster's Power Word: Shield.
 
 Name             : Wrathful Faerie (desc=Night Fae) (id=327703) [Spell Family (6)] 
@@ -7515,7 +7518,7 @@ Effects          :
                    Base Value: 50 | Scaled Value: 50 | PvP Coefficient: 0.5 | Resource: mana | Target: Self (1)
 #2 (id=819296)   : Energize Power (30)
                    Base Value: 300 | Scaled Value: 300 | Resource: insanity | Target: Self (1)
-Description      : $@spelldesc327661
+Description      : $@spelldesc327661
 
 
 Name             : Benevolent Faerie (desc=Night Fae) (id=327710) [Spell Family (6)] 
@@ -7554,8 +7557,8 @@ Effects          :
                    Base Value: 100 | Scaled Value: 100 | Misc Value: 1933 (Category) | Target: Current Target (25)
                    Affected Spells (Category): Revival (115310), Restoral (388615)
 Description      : $@spelldesc327661
-Tooltip          : The cooldown of a major ability recovers $s1% faster.
-
+Tooltip          : The cooldown of a major ability recovers $s1% faster.
+
 Follows $@auracaster's $?c2[Flash Heal][Shadow Mend].
 
 Name             : Shadow Word: Madness (id=335467) [Spell Family (6)] 
@@ -7583,8 +7586,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 1 | Target: Targeted Enemy (6)
 #3 (id=832088)   : Apply Aura (6) | Periodic Health Leech (53): every 2 seconds
                    Base Value: 0 | Scaled Value: 0 | Value Multiplier: 0.3 | SP Coefficient: 2.61625 | PvP Coefficient: 0.87 | Target: Targeted Enemy (6)
-Description      : A word of madness haunts the target's mind, dealing $s1 Shadow damage instantly plus an additional $o3 Shadow damage over $d. Heals you for ${$e1*100}% of damage dealt.
-
+Description      : A word of madness haunts the target's mind, dealing $s1 Shadow damage instantly plus an additional $o3 Shadow damage over $d. Heals you for ${$e1*100}% of damage dealt.
+
 When reapplied to a target, all remaining damage is added to the new effect.
 Tooltip          : Suffering $w3 Shadow damage every $t3 sec.
 
@@ -7749,7 +7752,8 @@ Labels           : 931
 Attributes       : Allow Cast While Casting (135), Allow Cast While Channeling (308), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=833323)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 98167 | Misc Value 2: 5099 | Radius: 3 yards | Target: at Radius (73)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 98167 | Summon Properties ID: 5099 | Control Type: Guardian (1) | Slot: None (0) | Radius: 3 yards | Target: at Radius (73)
+                   Summon Flags: Help When Summoned (1), Join Summoners Spawn Group (9), Despawn When Expired (11), Guardian Acts Like Pet (19)
 Description      : $@spelldesc336214
 
 Name             : Flash Concentration (id=336266) [Spell Family (6), Passive] 
@@ -7841,7 +7845,8 @@ Triggered By     : Divine Image (336400)
 Attributes       : Allow Class Ability Procs (416)
 Effects          :
 #1 (id=833843)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 172309 | Misc Value 2: 5165 | Radius: 3 yards | Target: at Radius in Area (91)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 172309 | Summon Properties ID: 5165 | Control Type: Guardian (1) | Slot: None (0) | Radius: 3 yards | Target: at Radius in Area (91)
+                   Summon Flags: Help When Summoned (1), Join Summoners Spawn Group (9), Despawn When Expired (11), Guardian Acts Like Pet (19)
 #2 (id=833844)   : Trigger Spell (64): Divine Image
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 196705 | Target: Self (1)
 Description      : $@spelldesc336400
@@ -8014,7 +8019,7 @@ Effects          :
                    Base Value: -50 | Scaled Value: -50 | PvP Coefficient: 0.5 | Misc Value: 39 | Target: Self (1)
                    Affected Spells: Mass Dispel (32375), Mass Dispel (32592)
                    Family Flags: 39
-Description      : Reduces the mana cost of $?a137033[Purify Disease][Purify] and Mass Dispel by $s1% and Dispel Magic by $s2%.
+Description      : Reduces the mana cost of $?a137033[Purify Disease][Purify] and Mass Dispel by $s1% and Dispel Magic by $s2%.
 
 
 Name             : Improved Voidform (id=341240) [Spell Family (6), Passive] 
@@ -8089,7 +8094,7 @@ Effects          :
                    Base Value: 15 | Scaled Value: 15 | Misc Value: 11 | Target: Self (1)
 #3 (id=842430)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : For every $s2 seconds that you do not cast Flash Heal, the healing of your next Flash Heal is increased by $341824s1%. This effect can stack up to $341824u times.
+Description      : For every $s2 seconds that you do not cast Flash Heal, the healing of your next Flash Heal is increased by $341824s1%. This effect can stack up to $341824u times.
 
 
 Name             : Measured Contemplation (id=341824) [Spell Family (6)] 
@@ -8107,7 +8112,7 @@ Effects          :
                    Family Flags: 11, 52
 #2 (id=844975)   : Apply Aura (6) | Periodic Dummy (226): every 1 seconds
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : $@spelldesc341804
+Description      : $@spelldesc341804
 
 Tooltip          : Increase the healing of your next Flash Heal by $w1%.
 
@@ -8148,10 +8153,10 @@ Attributes       : No Threat (42), DoT Stacking Rule (103), Limit N (165), Not I
 Effects          :
 #1 (id=842979)   : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Targeted Enemy (6)
-Description      : $@spelldesc327661
+Description      : $@spelldesc327661
 
-Tooltip          : Direct damage on this target restores ${$327703s1/100}.1% Mana or ${$327703s2/100} Insanity to $@auracaster.
-
+Tooltip          : Direct damage on this target restores ${$327703s1/100}.1% Mana or ${$327703s2/100} Insanity to $@auracaster.
+
 Follows $@auracaster's Shadow Word: Pain.
 
 Name             : Talbadar's Stratagem (id=342415) [Spell Family (6), Passive] 
@@ -8165,7 +8170,7 @@ Attributes       : Passive (6), Can Proc From Procs (122)
 Effects          :
 #1 (id=843508)   : Apply Aura (6) | Dummy (4)
                    Base Value: 55 | Scaled Value: 55 | Misc Value: 11 | Target: Self (1)
-Description      : While you have Shadow Word: Pain, Devouring Plague, and Vampiric Touch active on the same target, your Mind Blast deals $s1% more damage.
+Description      : While you have Shadow Word: Pain, Devouring Plague, and Vampiric Touch active on the same target, your Mind Blast deals $s1% more damage.
 
 
 Name             : Talbadar's Stratagem (id=342416) [Spell Family (6)] 
@@ -8325,8 +8330,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 344752 | Target: Targeted Enemy (6)
 #2 (id=869354)   : Dummy (3)
                    Base Value: 6 | Scaled Value: 6
-Description      : Corrosive shadow energy radiates from the target, dealing ${$49821s2*$s2} Shadow damage over $48045d to all enemies within $49821a2 yards of the target.$?s137033[
-
+Description      : Corrosive shadow energy radiates from the target, dealing ${$49821s2*$s2} Shadow damage over $48045d to all enemies within $49821a2 yards of the target.$?s137033[
+
 |cFFFFFFFFGenerates ${$s2*$208232s1/100} Insanity over the duration per target hit.|r][]
 Tooltip          : Causing Shadow damage to all targets within $49821a2 yards every $t1 sec.
 
@@ -8460,10 +8465,10 @@ Effects          :
                    Family Flags: 11
 #4 (id=1045831)  : Apply Aura (6) | Override Triggered Action Spell (Misc w/ Base) (333): Inner Shadow overrides Inner Light
                    Base Value: 355898 | Scaled Value: 355898 | Misc Value: 355897 | Misc Value 2: 2 | Target: Self (1)
-Description      : $?s355897[Embrace the light, reducing the mana cost of healing spells by $s1%.][$@spellicon355897 Inner Light: Healing spells cost $355897s1% less mana.
-
-$@spellicon355898$@spellname355898: Spell damage and Atonement healing increased by $355898s1%.
-
+Description      : $?s355897[Embrace the light, reducing the mana cost of healing spells by $s1%.][$@spellicon355897 Inner Light: Healing spells cost $355897s1% less mana.
+
+$@spellicon355898$@spellname355898: Spell damage and Atonement healing increased by $355898s1%.
+
 Activate to swap from one effect to the other, incurring a $<cooldown> sec cooldown.]
 Tooltip          : Reduces mana cost of healing spells by $s1%.
 Variables        : $cooldown=${6}
@@ -8551,8 +8556,8 @@ Attributes       : Do Not Display (Spellbook, Aura Icon, Combat Log) (7)
 Effects          :
 #1 (id=890234)   : Apply Aura (6) | Proc Trigger Spell (42): Bwonsamdi's Pact
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 356959 | Target: Self (1)
-Description      : Enter a pact with the Death Loa, calling forth a haunted mask that lingers on a target until Fae Guardians ends.
-
+Description      : Enter a pact with the Death Loa, calling forth a haunted mask that lingers on a target until Fae Guardians ends.
+
 |CFFffffffHaunted Mask:|r Copies the benefit of the current faerie on its target. Follows your Direct Mask.
 
 Name             : Shadow Word: Manipulation (id=356392) [Spell Family (6), Hidden] 
@@ -8611,8 +8616,8 @@ Attributes       : Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not
 Effects          :
 #1 (id=891136)   : Apply Aura (6) | Override Action Spell (Misc w/ Base) (332): Direct Mask overrides Fae Guardians
                    Base Value: 356532 | Scaled Value: 356532 | Misc Value: 327661 | Target: Self (1)
-Description      : Enter a pact with the Death Loa, calling forth a haunted mask that lingers on a target until Fae Guardians ends.
-
+Description      : Enter a pact with the Death Loa, calling forth a haunted mask that lingers on a target until Fae Guardians ends.
+
 $@spellname356908: Copies the benefit of the current faerie on the target. Follows your Direct Mask.
 
 Name             : Haunted Mask (desc=Night Fae) (id=356968) 
@@ -9091,8 +9096,8 @@ Effects          :
                    Family Flags: 20
 #3 (id=1045307)  : Apply Aura (6) | Dummy (4)
                    Base Value: 75 | Scaled Value: 75 | Target: Self (1)
-Description      : Increases the damage of Holy Fire by $s1%.
-
+Description      : Increases the damage of Holy Fire by $s1%.
+
 Holy Fire deals $s3% of its initial damage to all nearby enemies within $400370A1 yards of your target. Damage reduced beyond $400370s2 targets.
 
 Name             : Gales of Song (id=372370) [Spell Family (6), Passive, Hidden] 
@@ -9128,8 +9133,8 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=997345)   : Apply Aura (6) | Dummy (4)
                    Base Value: 2 | Scaled Value: 2 | Target: Self (1)
-Description      : Holy Word: Chastise causes your next $s1 casts of Holy Fire to be instant, cost no mana, and incur no cooldown.
-
+Description      : Holy Word: Chastise causes your next $s1 casts of Holy Fire to be instant, cost no mana, and incur no cooldown.
+
 Refreshing Holy Fire on a target now extends its duration by $14914d.
 
 Name             : Empyreal Blaze (id=372617) [Spell Family (6)] 
@@ -9263,8 +9268,8 @@ Effects          :
 #3 (id=1045218)  : Apply Aura (6) | Modify Cooldown Charge (Category) (411)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 2105 (Category) | Target: Self (1)
                    Affected Spells (Category): Pain Suppression (33206)
-Description      : Pain Suppression gains an additional charge.
-
+Description      : Pain Suppression gains an additional charge.
+
 Power Word: Shield reduces the cooldown of Pain Suppression by ${$abs($s2/1000)} sec.
 
 Name             : Protector of the Frail (id=373036) [Spell Family (6)] 
@@ -9344,12 +9349,12 @@ Effects          :
 #2 (id=998150)   : Apply Aura (6) | Periodic Trigger Spell (23): Dark Reprimand every 1 seconds
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 373130 | Target: Self (1)
 Description      : $@spelldesc400169
-Variables        : $castigation=$?a193134[${1}][${0}]
-$harsh=$?a373183[${$373180s2}][${0}]
-$darkside=$?a198069[${1+($198069s1/100)}][${1}]
-$balanceofthings=$?a390707[${1+($390707s1/100)}][${1}]
-$shadowcov=$?a322105[${1+($322105s1/100)}][${1}]
-$penancedamage=${$373130s1*$<shadowcov>*$<darkside>*$<balanceofthings>*(3+$<castigation>+$<harsh>)}
+Variables        : $castigation=$?a193134[${1}][${0}]
+$harsh=$?a373183[${$373180s2}][${0}]
+$darkside=$?a198069[${1+($198069s1/100)}][${1}]
+$balanceofthings=$?a390707[${1+($390707s1/100)}][${1}]
+$shadowcov=$?a322105[${1+($322105s1/100)}][${1}]
+$penancedamage=${$373130s1*$<shadowcov>*$<darkside>*$<balanceofthings>*(3+$<castigation>+$<harsh>)}
 $penancehealing=${$400187s1*$<shadowcov>*$<darkside>*(3+$<castigation>+$<harsh>)}
 
 Name             : Dark Reprimand (id=373130) [Spell Family (6)] 
@@ -9458,7 +9463,7 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=998271)   : Apply Aura (6) | Dummy (4)
                    Base Value: 20 | Scaled Value: 20 | Target: Self (1)
-Description      : While you have Shadow Word: Pain, Shadow Word: Madness, and Vampiric Touch active on the same target, your Mind Blast, Void Torrent, Mind Flay, and Void Volley deal $s1% more damage.
+Description      : While you have Shadow Word: Pain, Shadow Word: Madness, and Vampiric Touch active on the same target, your Mind Blast, Void Torrent, Mind Flay, and Void Volley deal $s1% more damage.
 
 
 Name             : Insidious Ire (id=373213) [Spell Family (6)] 
@@ -9523,9 +9528,9 @@ Effects          :
                    Base Value: 20 | Scaled Value: 20 | Target: Self (1)
 #2 (id=998388)   : Apply Aura (6) | Proc Trigger Spell (42): Idol of Yogg-Saron
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 373276 | Target: Self (1)
-Description      : After conjuring Shadowy Apparitions, gain a stack of Idol of Yogg-Saron. At $s1 stacks, you summon a Thing from Beyond that casts Void Spike at nearby enemies for $373277d.
-
-$@spellicon373279 $@spellname373279
+Description      : After conjuring Shadowy Apparitions, gain a stack of Idol of Yogg-Saron. At $s1 stacks, you summon a Thing from Beyond that casts Void Spike at nearby enemies for $373277d.
+
+$@spellicon373279 $@spellname373279
 $@spelldesc373279
 
 Name             : Idol of Yogg-Saron (id=373276) [Spell Family (6)] 
@@ -9562,7 +9567,8 @@ Attributes       : Allow Class Ability Procs (416)
 Aura Interrupt   : Leave World (19)
 Effects          :
 #1 (id=998384)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 189988 | Misc Value 2: 5349 | Target: at Random (72)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 189988 | Summon Properties ID: 5349 | Control Type: Guardian (1) | Slot: None (0) | Target: at Random (72)
+                   Summon Flags: Help When Summoned (1), Despawn On Summoner Death (3), Join Summoners Spawn Group (9), Despawn When Expired (11), Despawn On Summoner Logout (17), Unit Clutter (22), Summoned At Group Formation Position (27), Unknown(33)
 #2 (id=998385)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc373273
@@ -9608,10 +9614,10 @@ Effects          :
                    Base Value: 50 | Scaled Value: 50 | Target: Self (1)
 #2 (id=1242971)  : Apply Aura (6) | Dummy (4)
                    Base Value: 100 | Scaled Value: 100 | Target: Self (1)
-Description      : You create Horrific Visions when casting harmful spells on enemies.
-
-At $s1 stacks of Horrific Visions, your target sees a nightmare, dealing $1243105s1 Shadow damage and granting you ${$1243113o1/100} Insanity over $1243113s2 sec.
-
+Description      : You create Horrific Visions when casting harmful spells on enemies.
+
+At $s1 stacks of Horrific Visions, your target sees a nightmare, dealing $1243105s1 Shadow damage and granting you ${$1243113o1/100} Insanity over $1243113s2 sec.
+
 At $s2 stacks, your target witnesses a vision of N'Zoth, dealing $1243106s1 Shadow damage and granting you ${$1243114o1/100} Insanity over $1243114s2 sec.
 
 Name             : Idol of Y'Shaarj (id=373310) [Spell Family (6), Passive, Hidden] 
@@ -9671,7 +9677,7 @@ Effects          :
 #4 (id=1033126)  : School Damage (2): shadow
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 1.9
 Description      : $?a137032[Penance, ][]Mind Blast and Shadow Word: Death cause your Shadowfiend, Mindbender, and Voidwraith to teleport behind your target, slashing up to $s1 nearby enemies for $<value> Shadow damage and extending their durations by ${$s2/1000}.1 sec.
-Variables        : $mindbendermult=$?a137032[${0.478}][${0.442}]
+Variables        : $mindbendermult=$?a137032[${0.478}][${0.442}]
 $value=${$s4*$<mindbendermult>}
 
 Name             : Inescapable Torment (id=373441) [Spell Family (6)] 
@@ -9804,8 +9810,8 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=998693)   : Apply Aura (6) | Dummy (4)
                    Base Value: 100 | Scaled Value: 100 | Misc Value: 73325 | Target: Self (1)
-Description      : Power Infusion also grants you its effect at $s1% value when used on an ally. 
-
+Description      : Power Infusion also grants you its effect at $s1% value when used on an ally. 
+
 If no ally is targeted, it will grant its effect at $s1% value to a nearby ally, preferring damage dealers.
 
 Name             : Time Spiral (id=375254) [Spell Family (6)] 
@@ -9906,13 +9912,13 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 375903 | Target: Self (1)
 #8 (id=1045449)  : Energize Power (30)
                    Base Value: 1000 | Scaled Value: 1000 | Resource: insanity | Target: Self (1)
-Description      : Assault an enemy's mind, dealing ${$s1*$m3/100} Shadow damage and briefly reversing their perception of reality.
-
-For $d, the next $<damage> damage they deal will heal their target, and the next $<healing> healing they deal will damage their target.$?s137033[
-
+Description      : Assault an enemy's mind, dealing ${$s1*$m3/100} Shadow damage and briefly reversing their perception of reality.
+
+For $d, the next $<damage> damage they deal will heal their target, and the next $<healing> healing they deal will damage their target.$?s137033[
+
 |cFFFFFFFFGenerates ${$m8/100} Insanity.|r][]
 Tooltip          : The next $w2 damage and $w5 healing dealt will be reversed.
-Variables        : $damage=${($SPS*$s2/100)*(1+$@versadmg)*$m3/100}
+Variables        : $damage=${($SPS*$s2/100)*(1+$@versadmg)*$m3/100}
 $healing=${($SPS*$s5/100)*(1+$@versadmg)*$m3/100}
 
 Name             : Mindgames (id=375902) [Spell Family (6), Hidden] 
@@ -10066,12 +10072,12 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1005136)  : Apply Aura (6) | Dummy (4)
                    Base Value: 3 | Scaled Value: 3 | Misc Value: 11 | Target: Self (1)
-Description      : Mind Flay has a chance to spawn a Void Tendril that channels Mind Flay or Void Lasher that channels Mind Sear at your target.
-
-$@spellicon193473 $@spellname193473
-$@spelldesc193473
-
-$@spellicon394976 $@spellname394976
+Description      : Mind Flay has a chance to spawn a Void Tendril that channels Mind Flay or Void Lasher that channels Mind Sear at your target.
+
+$@spellicon193473 $@spellname193473
+$@spelldesc193473
+
+$@spellicon394976 $@spellname394976
 $@spelldesc394976
 
 Name             : Idol of C'Thun (id=377355) [Spell Family (6)] 
@@ -10088,7 +10094,8 @@ Labels           : 16: Class Spells
 Attributes       : Allow Cast While Casting (135), Allow Cast While Channeling (308), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=1005146)  : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 192337 | Misc Value 2: 5395 | Radius: 3 yards | Target: at Radius (73)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 192337 | Summon Properties ID: 5395 | Control Type: Guardian (1) | Slot: None (0) | Radius: 3 yards | Target: at Radius (73)
+                   Summon Flags: Help When Summoned (1), Join Summoners Spawn Group (9), Despawn When Expired (11), Guardian Acts Like Pet (19), Unit Clutter (22)
 Description      : $@spelldesc377349
 
 Name             : Idol of C'Thun (id=377357) [Spell Family (6)] 
@@ -10105,7 +10112,8 @@ Labels           : 16: Class Spells
 Attributes       : Allow Cast While Casting (135), Allow Cast While Channeling (308), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=1005148)  : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 198757 | Misc Value 2: 5510 | Radius: 3 yards | Target: at Radius (73)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 198757 | Summon Properties ID: 5510 | Control Type: Guardian (1) | Slot: None (0) | Radius: 3 yards | Target: at Radius (73)
+                   Summon Flags: Help When Summoned (1), Join Summoners Spawn Group (9), Despawn When Expired (11), Guardian Acts Like Pet (19), Unit Clutter (22), Unknown(33)
 Description      : $@spelldesc377349
 
 Name             : Idol of C'Thun (id=377358) [Spell Family (6)] 
@@ -10377,10 +10385,10 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1027716)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Casting a healing spell activates $@spellname355897: Healing spells cost 5% less mana.
-
-Casting a Shadow spell activates $@spellname355898: Spell damage and Atonement healing increased by 5%.
-
+Description      : Casting a healing spell activates $@spellname355897: Healing spells cost 5% less mana.
+
+Casting a Shadow spell activates $@spellname355898: Spell damage and Atonement healing increased by 5%.
+
 Only one effect may be active at a time.
 
 Name             : Twilight Equilibrium (id=390706) [Spell Family (6)] 
@@ -10437,8 +10445,8 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1027854)  : Apply Aura (6) | Proc Trigger Spell (42): Weal and Woe
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 390787 | Target: Self (1)
-Description      : Your Penance bolts increase the absorb of your next Power Word: Shield by $390787s2%.
-
+Description      : Your Penance bolts increase the absorb of your next Power Word: Shield by $390787s2%.
+
 Stacks up to $390787U times.
 
 Name             : Weal and Woe (id=390787) [Spell Family (6)] 
@@ -10702,8 +10710,8 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1028206)  : Apply Aura (6) | Proc Trigger Spell (42): Lightweaver
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 390993 | Target: Self (1)
-Description      : Flash Heal reduces the cast time of your next Prayer of Healing within $390993d by $390993s2% and increases its healing done by $390993s1%.
-
+Description      : Flash Heal reduces the cast time of your next Prayer of Healing within $390993d by $390993s2% and increases its healing done by $390993s1%.
+
 Can accumulate up to $390993U charges.
 
 Name             : Lightweaver (id=390993) [Spell Family (6)] 
@@ -10751,10 +10759,10 @@ Effects          :
                    Base Value: 4 | Scaled Value: 4 | Target: Self (1)
 #3 (id=1165298)  : Apply Aura (6) | Dummy (4)
                    Base Value: 4 | Scaled Value: 4 | PvP Coefficient: 0.5 | Target: Self (1)
-Description      : Prayer of Mending $?S120517&?a1246517[and creating a Halo ][]reduces the cooldown of Holy Word: Serenity by $s2 sec.
-
-$?S120517&!?a1246517[Creating a Halo reduces the cooldown of Holy Word: Sanctify by $s1 sec.
-
+Description      : Prayer of Mending $?S120517&?a1246517[and creating a Halo ][]reduces the cooldown of Holy Word: Serenity by $s2 sec.
+
+$?S120517&!?a1246517[Creating a Halo reduces the cooldown of Holy Word: Sanctify by $s1 sec.
+
 ][]Holy Fire reduces the cooldown of Holy Word: Chastise by $s3 sec.
 
 Name             : Shattered Psyche (id=391090) [Spell Family (6), Passive, Hidden] 
@@ -10774,8 +10782,8 @@ Effects          :
                    Affected Spells (Label): Shattered Psyche (391092)
 #2 (id=1070947)  : Apply Aura (6) | Proc Trigger Spell (42): Shattered Psyche
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 391092 | Target: Self (1)
-Description      : Mind Flay damage increases the critical strike chance of Mind Blast by $s1%, stacking up to $391092U times.
-
+Description      : Mind Flay damage increases the critical strike chance of Mind Blast by $s1%, stacking up to $391092U times.
+
 Lasts $391092d.
 
 Name             : Shattered Psyche (id=391092) [Spell Family (6)] 
@@ -10852,8 +10860,8 @@ Effects          :
                    Family Flags: 72
 #6 (id=1156177)  : Energize Power (30)
                    Base Value: 3000 | Scaled Value: 3000 | Resource: insanity | Target: Self (1)
-Description      : Increases your non-periodic Shadow damage by $s1% for $d.
-
+Description      : Increases your non-periodic Shadow damage by $s1% for $d.
+
 |cFFFFFFFFGenerates ${$m6/100} Insanity.|r
 Tooltip          : Your non-periodic Shadow damage is increased by $w1%$?$w2>0[ and all damage is increased by $w2%][]. $?s341240[Critical strike chance increased by ${$W4}.1%.][]
 
@@ -11015,8 +11023,8 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1028678)  : Apply Aura (6) | Dummy (4)
                    Base Value: 100 | Scaled Value: 100 | Target: Self (1)
-Description      : Your Shadow Word: Pain damage has a chance to create Shadowy Apparitions that float towards all targets afflicted by your Vampiric Touch. 
-
+Description      : Your Shadow Word: Pain damage has a chance to create Shadowy Apparitions that float towards all targets afflicted by your Vampiric Touch. 
+
 Critical strikes increase the chance by $s1%.
 
 Name             : Desperate Times (id=391381) [Spell Family (6), Passive, Hidden] 
@@ -11109,8 +11117,8 @@ Effects          :
                    Modified By: Surge of Insanity (391399 effect#2)
 #4 (id=1028900)  : Dummy (3)
                    Base Value: 4 | Scaled Value: 4
-Description      : Assaults the target's mind with Shadow energy, causing $o1 Shadow damage over $d and slowing their movement speed by $s2%.
-
+Description      : Assaults the target's mind with Shadow energy, causing $o1 Shadow damage over $d and slowing their movement speed by $s2%.
+
 |cFFFFFFFFGenerates ${$s4*$s3/100} Insanity over the duration.|r
 Tooltip          : Movement speed slowed by $s2% and taking Shadow damage every $t1 sec.
 
@@ -11139,8 +11147,8 @@ Effects          :
 #4 (id=1238709)  : Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Effect 2 (12)
                    Base Value: 15 | Scaled Value: 15 | Misc Value: 12 | Misc Value 2: 5419 (Label) | Target: Self (1)
                    Affected Spells (Label): Shadowfiend (34433)
-Description      : Shadow Word: Death damage increased by $s1%.
-
+Description      : Shadow Word: Death damage increased by $s1%.
+
 Shadow Word: Death gains its damage and talent bonuses against targets below ${$s2+$s3}% health instead of $s3%.
 
 Name             : Divine Image (id=392988) [Spell Family (6), Passive, Hidden] 
@@ -11157,8 +11165,8 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1031610)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Your Holy Words summon an image of a Naaru at your side. For $392990d, whenever you cast a healing or damaging spell, the Naaru will cast a similar spell.
-
+Description      : Your Holy Words summon an image of a Naaru at your side. For $392990d, whenever you cast a healing or damaging spell, the Naaru will cast a similar spell.
+
 If an image has already been summoned, that image is empowered instead.
 
 Name             : Divine Image (id=392990) [Spell Family (6)] 
@@ -11174,7 +11182,8 @@ Labels           : 16: Class Spells
 Attributes       : No Aura Icon (60), Include In Advanced Combat Log (72), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=1031612)  : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 198236 | Misc Value 2: 5504 | Radius: 3 yards | Target: at Radius in Area (91)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 198236 | Summon Properties ID: 5504 | Control Type: Guardian (1) | Slot: None (0) | Radius: 3 yards | Target: at Radius in Area (91)
+                   Summon Flags: Help When Summoned (1), Join Summoners Spawn Group (9), Guardian Acts Like Pet (19), Unit Clutter (22)
 #2 (id=1031613)  : Trigger Spell (64): Divine Image
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 405216 | Target: Self (1)
 Description      : $@spelldesc392988
@@ -11276,7 +11285,7 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1032772)  : Apply Aura (6) | Proc Trigger Spell (42): Dark Reveries
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 394963 | Target: Self (1)
-Description      : Devouring Plague increases your haste by $394963s1% for $394963d.
+Description      : Devouring Plague increases your haste by $394963s1% for $394963d.
 
 
 Name             : Improved Flash Heal (id=393870) [Spell Family (6), Passive, Hidden] 
@@ -11440,8 +11449,8 @@ Effects          :
 #2 (id=1035085)  : Dummy (3)
                    Base Value: 5 | Scaled Value: 5
                    Modified By: Subservient Shadows (1228516 effect#4)
-Description      : Corrosive shadow energy radiates from the target, dealing ${$394979s2*$s2} Shadow damage over $d to all enemies within $394979a2 yards of the target. Damage reduced beyond $394979s3 targets.
-
+Description      : Corrosive shadow energy radiates from the target, dealing ${$394979s2*$s2} Shadow damage over $d to all enemies within $394979a2 yards of the target. Damage reduced beyond $394979s3 targets.
+
 |cFFFFFFFFGenerates ${$s2*$377358s1/100} Insanity over the duration.|r
 Tooltip          : Causing $394979s2 Shadow damage to all targets within $394979a2 yards every $t1 sec.
 
@@ -11523,12 +11532,12 @@ Effects          :
 #1 (id=1044887)  : Dummy (3)
                    Base Value: 120 | Scaled Value: 120 | Target: Current Target (25)
 Description      : Launches a volley of darkness at the target, causing $<penancedamage> Shadow damage to an enemy or $<penancehealing> healing to an ally over $373129d. Castable while moving.
-Variables        : $castigation=$?a193134[${1}][${0}]
-$harsh=$?a373183[${$373180s2}][${0}]
-$darkside=$?a198069[${1+($198069s1/100)}][${1}]
-$balanceofthings=$?a390707[${1+($390707s1/100)}][${1}]
-$shadowcov=$?a322105[${1+($322105s1/100)}][${1}]
-$penancedamage=${$373130s1*$<shadowcov>*$<darkside>*$<balanceofthings>*(3+$<castigation>+$<harsh>)}
+Variables        : $castigation=$?a193134[${1}][${0}]
+$harsh=$?a373183[${$373180s2}][${0}]
+$darkside=$?a198069[${1+($198069s1/100)}][${1}]
+$balanceofthings=$?a390707[${1+($390707s1/100)}][${1}]
+$shadowcov=$?a322105[${1+($322105s1/100)}][${1}]
+$penancedamage=${$373130s1*$<shadowcov>*$<darkside>*$<balanceofthings>*(3+$<castigation>+$<harsh>)}
 $penancehealing=${$400187s1*$<shadowcov>*$<darkside>*(3+$<castigation>+$<harsh>)}
 
 Name             : Dark Reprimand (id=400171) [Spell Family (6)] 
@@ -11927,7 +11936,7 @@ Aura Interrupt   : Leave World (19), Change Specialization (38), Change Talent (
 Effects          :
 #1 (id=1074409)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : $@spelldesc405558
+Description      : $@spelldesc405558
 
 Tooltip          : Every $409502u casts of Devouring Plague increases the damage of Shadowy Apparitions conjured within the next $410871d by $410871s1%.
 
@@ -11973,7 +11982,7 @@ Aura Interrupt   : Leave World (19), Change Specialization (38), Change Talent (
 Effects          :
 #1 (id=1076950)  : Apply Aura (6) | Dummy (4) | Attributes: Suppress Points Stacking (6)
                    Base Value: 100 | Scaled Value: 100 | PvP Coefficient: 0.5 | Target: Self (1)
-Description      : $@spelldesc405558
+Description      : $@spelldesc405558
 
 Tooltip          : The damage of conjured Shadowy Apparitions is increased by $s1%.
 
@@ -12215,11 +12224,11 @@ Effects          :
                    Affected School(s): All
 #4 (id=1120477)  : Apply Aura (6) | Mechanic Immunity (77)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 7 | Target: Self (1)
-Description      : Ascend into the air and unleash a massive barrage of Penance bolts, causing $<penancedamage> Holy damage to enemies or $<penancehealing> healing to allies over $421434d.
-
+Description      : Ascend into the air and unleash a massive barrage of Penance bolts, causing $<penancedamage> Holy damage to enemies or $<penancehealing> healing to allies over $421434d.
+
 While ascended, gain a shield for $s1% of your health. In addition, you are unaffected by knockbacks or crowd control effects.
 Tooltip          : Absorbing $w3 damage.
-Variables        : $penancedamage=${$421543s1>*($421434d/$421434t2)}
+Variables        : $penancedamage=${$421543s1>*($421434d/$421434t2)}
 $penancehealing=${$421544s1>*($421434d/$421434t2)}
 
 Name             : Ultimate Penitence (id=421543) [Spell Family (6)] 
@@ -12479,8 +12488,8 @@ Effects          :
                    Base Value: -15 | Scaled Value: -15 | Misc Value: 0x1 | Target: Self (1)
                    Affected School(s): Physical
 Description      : $@spelldesc45243
-Tooltip          : All magical damage taken reduced by $w1%.
-
+Tooltip          : All magical damage taken reduced by $w1%.
+
 All physical damage taken reduced by $w2%.
 
 Name             : Clairvoyance (id=428940) [Spell Family (6), Passive, Hidden] 
@@ -12495,9 +12504,9 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1112690)  : Apply Aura (6) | Dummy (4)
                    Base Value: 100 | Scaled Value: 100 | Target: Self (1)
-Description      : Casting Premonition of Solace invokes Clairvoyance, expanding your mind and opening up all possibilities of the future.
-
-$@spellicon440725 |cFFFFFFFF$@spellname440725|r
+Description      : Casting Premonition of Solace invokes Clairvoyance, expanding your mind and opening up all possibilities of the future.
+
+$@spellicon440725 |cFFFFFFFF$@spellname440725|r
 $@spelldesc440725
 
 Name             : Morning Star (id=431568) [Spell Family (10), Hidden] 
@@ -12525,11 +12534,11 @@ Attributes       : Immunity Purges Effect (47), No Jump Pathing (208), Aura Poin
 Effects          :
 #1 (id=1120482)  : Jump Charge (254)
                    Base Value: 2 | Scaled Value: 2 | Misc Value: 852 | Target: Self (1) -> at Self (18)
-Description      : Ascend into the air and unleash a massive barrage of Penance bolts, causing $<penancedamage> Holy damage to enemies or $<penancehealing> healing to allies over $421434d.
-
+Description      : Ascend into the air and unleash a massive barrage of Penance bolts, causing $<penancedamage> Holy damage to enemies or $<penancehealing> healing to allies over $421434d.
+
 While ascended, gain a shield for $s1% of your health. In addition, you are unaffected by knockbacks or crowd control effects.
 Tooltip          : Absorbing $w3 damage.
-Variables        : $penancedamage=${$421543s1>*($421434d/$421434t2)}
+Variables        : $penancedamage=${$421543s1>*($421434d/$421434t2)}
 $penancehealing=${$421544s1>*($421434d/$421434t2)}
 
 Name             : Prophet's Will (id=433905) [Spell Family (6), Passive, Hidden] 
@@ -12681,11 +12690,11 @@ Effects          :
                    Base Value: 40 | Scaled Value: 40 | PvP Coefficient: 0.375 | Misc Value: 22 | Target: Self (1)
                    Affected Spells: Holy Fire (14914), Encroaching Shadows (204215)
                    Family Flags: 20
-Description      : $?a137032[Power Word: Shield absorbs $s2% additional damage.
-
-All damage dealt by Penance, Smite and Holy Nova increased by $s3%.][Increases the healing done by Prayer of Mending by $s1%.
-
-All damage dealt by Smite, Holy Fire and Holy Nova increased by $s4%.]
+Description      : $?a137032[Power Word: Shield absorbs $s2% additional damage.
+
+All damage dealt by Penance, Smite and Holy Nova increased by $s3%.][Increases the healing done by Prayer of Mending by $s1%.
+
+All damage dealt by Smite, Holy Fire and Holy Nova increased by $s4%.]
 
 
 Name             : Save the Day (id=440669) [Spell Family (6), Passive, Hidden] 
@@ -12719,9 +12728,9 @@ Effects          :
 #2 (id=1164733)  : Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Effect 1 (3)
                    Base Value: 10 | Scaled Value: 10 | Misc Value: 3 | Misc Value 2: 3799 (Label) | Target: Self (1)
                    Affected Spells (Label): Angelic Feather (121557)
-Description      : Your Angelic Feathers increase movement speed by an additional $s2%.
-
-When an ally walks through your Angelic Feather, you are also granted $s1% of its effect.
+Description      : Your Angelic Feathers increase movement speed by an additional $s2%.
+
+When an ally walks through your Angelic Feather, you are also granted $s1% of its effect.
 
 
 Name             : Preemptive Care (id=440671) [Spell Family (6), Passive, Hidden] 
@@ -12753,7 +12762,7 @@ Effects          :
 #5 (id=1197410)  : Apply Aura (6) | Apply Percent Modifier w/ Label (218): Spell Effect 2 (12)
                    Base Value: 40 | Scaled Value: 40 | Misc Value: 12 | Misc Value 2: 4263 (Label) | Target: Self (1)
                    Affected Spells (Label): Lasting Words (471504)
-Description      : $?a137032[Increases the duration of Atonement by ${$s1/1000} sec.][Increases the duration of your Renew by $s2%.]
+Description      : $?a137032[Increases the duration of Atonement by ${$s1/1000} sec.][Increases the duration of your Renew by $s2%.]
 
 
 Name             : Waste No Time (id=440681) [Spell Family (6), Passive, Hidden] 
@@ -12850,12 +12859,12 @@ Effects          :
                    Base Value: 4 | Scaled Value: 4 | Target: Self (1)
 #2 (id=1134871)  : Apply Aura (6) | Dummy (4)
                    Base Value: 100 | Scaled Value: 100 | Target: Self (1)
-Description      : $?a137032[Power Word: Shield casts apply $s1 $Lstack:stacks; of Prayer of Mending to your target.
-
-$@spellicon33076 $@spellname33076
-$@spelldesc33076][Casting Prayer of Mending applies Power Word: Shield to your target.
-
-$@spellicon1246768 $@spellname1246768
+Description      : $?a137032[Power Word: Shield casts apply $s1 $Lstack:stacks; of Prayer of Mending to your target.
+
+$@spellicon33076 $@spellname33076
+$@spelldesc33076][Casting Prayer of Mending applies Power Word: Shield to your target.
+
+$@spellicon1246768 $@spellname1246768
 $@spelldesc1246768]
 
 Name             : Premonition (id=443056) [Spell Family (6), Passive, Hidden] 
@@ -13013,8 +13022,8 @@ Effects          :
                    Base Value: 15 | Scaled Value: 15 | Target: Self (1)
                    Affected Spells: Atonement (81751), Atonement (94472)
                    Family Flags: 74
-Description      : Each time $?c3[you cast Shadow Word: Madness][Penance damages or heals], Entropic Rift is empowered, increasing its damage and size by $?c1[$s4][$s3]%.
-
+Description      : Each time $?c3[you cast Shadow Word: Madness][Penance damages or heals], Entropic Rift is empowered, increasing its damage and size by $?c1[$s4][$s3]%.
+
 After Entropic Rift ends it collapses, dealing $448405s1 Shadow damage split amongst enemy targets within $448405a1 yds.
 
 Name             : Collapsing Void (id=448405) [Spell Family (6)] 
@@ -13188,7 +13197,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
                    Modified By: Dark Energy (451018 effect#2)
 #2 (id=1150023)  : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 223273 | Misc Value 2: 6312 | Target: Self (1)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 223273 | Summon Properties ID: 6312 | Control Type: Guardian (1) | Slot: Totem 4 (4) | Target: Self (1)
+                   Summon Flags: Help When Summoned (1), Don't Snap Sessile To Ground (20), Unit Clutter (22)
 Description      : $@spelldesc447444
 Tooltip          : Your Entropic Rift is damaging nearby enemies.
 
@@ -13214,8 +13224,8 @@ Effects          :
 #2 (id=1150204)  : Dummy (3)
                    Base Value: 8 | Scaled Value: 8
                    Modified By: Void Infusion (450612 effect#1)
-Description      : Sends a blast of cosmic void energy at the enemy, causing $s1 Shadow damage.$?c3[
-
+Description      : Sends a blast of cosmic void energy at the enemy, causing $s1 Shadow damage.$?c3[
+
 |cFFFFFFFFGenerates ${$c/100*-1} Insanity.|r][]
 Variables        : $ext=${$231688s1/1000} sec
 
@@ -13256,10 +13266,10 @@ Effects          :
                    Base Value: 450215 | Scaled Value: 450215 | Target: Self (1)
 #2 (id=1150586)  : None (0)
                    Base Value: 2 | Scaled Value: 2
-Description      : Entropic Rift upgrades $?c3[Mind Blast][Smite] into Void Blast while it is active.
-
-$?c1[$@spellname450215:
-$@spelldesc450215][$@spellname450983:
+Description      : Entropic Rift upgrades $?c3[Mind Blast][Smite] into Void Blast while it is active.
+
+$?c1[$@spellname450215:
+$@spelldesc450215][$@spellname450983:
 $@spelldesc450983]
 Variables        : $ext=${$231688s1/1000} sec
 
@@ -13320,8 +13330,8 @@ Effects          :
 #2 (id=1151264)  : Energize Power (30)
                    Base Value: 0 | Scaled Value: 0 | Resource: insanity | Target: Self (1)
                    Modified By: Shadow Priest (137033 effect#6), Shadowy Insight (375981 effect#3), Void Infusion (450612 effect#1)
-Description      : Sends a blast of cosmic void energy at the enemy, causing $s1 Shadow damage.$?c3[
-
+Description      : Sends a blast of cosmic void energy at the enemy, causing $s1 Shadow damage.$?c3[
+
 |cFFFFFFFFGenerates ${$s2/100} Insanity.|r][]
 Variables        : $ext=${$231688s1/1000} sec
 
@@ -13391,9 +13401,9 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1151694)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : When Entropic Rift ends, a Voidwraith is summoned from the collapsed rift for $451235d.
-
-$@spellicon451235$@spellname451235
+Description      : When Entropic Rift ends, a Voidwraith is summoned from the collapsed rift for $451235d.
+
+$@spellicon451235$@spellname451235
 $@spelldesc451235
 
 Name             : Voidwraith (id=451235) [Spell Family (6)] 
@@ -13414,11 +13424,12 @@ Family Flags     : 113
 Attributes       : Reset cooldown upon ending an encounter (333)
 Effects          :
 #1 (id=1151696)  : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 224466 | Misc Value 2: 5123 | Target: at Area (87)
-Description      : Summon a Voidwraith that casts Void Flay from afar. Void Flay deals bonus damage to high health enemies, up to a maximum of $451435s2% if they are full health.$?s137033[
-
-|cFFFFFFFFGenerates ${$262485s1/100} Insanity each time the Voidwraith attacks.|r][
-
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 224466 | Summon Properties ID: 5123 | Control Type: Guardian (1) | Slot: Unknown(-1) | Target: at Area (87)
+                   Summon Flags: Help When Summoned (1), Join Summoners Spawn Group (9), Use Summoner Faction (12), Unit Clutter (22)
+Description      : Summon a Voidwraith that casts Void Flay from afar. Void Flay deals bonus damage to high health enemies, up to a maximum of $451435s2% if they are full health.$?s137033[
+
+|cFFFFFFFFGenerates ${$262485s1/100} Insanity each time the Voidwraith attacks.|r][
+
 |cFFFFFFFFGenerates ${$34433s4/10}.1% Mana each time the Voidwraith attacks.|r]
 
 Name             : Void Leech (id=451311) [Spell Family (6), Passive, Hidden] 
@@ -13870,12 +13881,12 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1155821)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Creating a Halo $?a137033[upgrades your next Mind Flay to Mind Flay: Insanity.
-
-$@spellicon391403 $@spellname391403
-$@spelldesc391403][grants Surge of Light.
-
-$@spellicon109186 $@spellname109186
+Description      : Creating a Halo $?a137033[upgrades your next Mind Flay to Mind Flay: Insanity.
+
+$@spellicon391403 $@spellname391403
+$@spelldesc391403][grants Surge of Light.
+
+$@spellicon109186 $@spellname109186
 $@spelldesc109186]
 
 Name             : Empowered Surges (id=453799) [Spell Family (6), Passive, Hidden] 
@@ -13895,8 +13906,8 @@ Effects          :
 #2 (id=1155843)  : Apply Aura (6) | Apply Percent Modifier w/ Label (218): Spell Periodic Amount (22)
                    Base Value: 30 | Scaled Value: 30 | Misc Value: 22 | Misc Value 2: 3626 (Label) | Target: Self (1)
                    Affected Spells (Label): Mind Flay: Insanity (391403)
-Description      : $?a137033[Increases the damage done by Mind Flay: Insanity by $s2%.
-
+Description      : $?a137033[Increases the damage done by Mind Flay: Insanity by $s2%.
+
 ][Your spells affected by Surge of Light heal for $s1% more while Surge of Light is active.]
 
 Name             : Energy Cycle (id=453828) [Spell Family (6), Passive, Hidden] 
@@ -14089,7 +14100,8 @@ Labels           : 16: Class Spells
 Attributes       : Allow Class Ability Procs (416)
 Effects          :
 #1 (id=1156104)  : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 225672 | Misc Value 2: 5971 | Target: at Self (18)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 225672 | Summon Properties ID: 5971 | Control Type: Guardian (1) | Slot: None (0) | Target: at Self (18)
+                   Summon Flags: Help When Summoned (1), Join Summoners Spawn Group (9), Despawn When Expired (11), Unit Clutter (22)
 Description      : $@spelldesc453918
 
 Name             : Incessant Screams (id=453943) [Spell Family (6), Hidden] 
@@ -14126,8 +14138,8 @@ Effects          :
                    Base Value: 1000 | Scaled Value: 1000 | Target: Self (1)
 #2 (id=1181323)  : Apply Aura (6) | Dummy (4)
                    Base Value: 20 | Scaled Value: 20 | Target: Self (1)
-Description      : Creating a Halo extends the duration of $?a137031[Apotheosis][Voidform] by ${$s1/1000} sec. If $?a137031[Apotheosis][Voidform] is not active, up to $454002U seconds is stored.
-
+Description      : Creating a Halo extends the duration of $?a137031[Apotheosis][Voidform] by ${$s1/1000} sec. If $?a137031[Apotheosis][Voidform] is not active, up to $454002U seconds is stored.
+
 While out of combat or affected by a loss of control effect, the duration of $?a137031[Apotheosis][Voidform] is paused for up to $s2 sec.
 
 Name             : Sustained Potency (id=454002) [Spell Family (6)] 
@@ -14250,8 +14262,8 @@ Effects          :
 #2 (id=1164932)  : Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Effect 2 (12)
                    Base Value: 15 | Scaled Value: 15 | Misc Value: 12 | Misc Value 2: 3801 (Label) | Target: Self (1)
                    Affected Spells (Label): Angelic Bulwark (108945)
-Description      : Desperate Prayer lasts an additional ${$s1/1000} sec.
-
+Description      : Desperate Prayer lasts an additional ${$s1/1000} sec.
+
 Angelic Bulwark's absorption effect is increased by $s2% of your maximum health.
 
 Name             : Entropic Rift (id=459314) [Spell Family (6)] 
@@ -14411,11 +14423,11 @@ Effects          :
                    Modified By: Preemptive Care (440671 effect#5)
 #3 (id=1189055)  : Apply Aura (6) | Dummy (4)
                    Base Value: 100 | Scaled Value: 100 | Target: Self (1)
-Description      : Holy Word: Serenity applies ${$s1/1000} sec of Renew to its target.
-
-$?a1246517[Ultimate Serenity][Holy Word: Sanctify] applies $?a440671[${$s2/1000}.1][${$s2/1000}] sec of Renew to allies it heals.
-
-$@spellicon139 $@spellname139
+Description      : Holy Word: Serenity applies ${$s1/1000} sec of Renew to its target.
+
+$?a1246517[Ultimate Serenity][Holy Word: Sanctify] applies $?a440671[${$s2/1000}.1][${$s2/1000}] sec of Renew to allies it heals.
+
+$@spellicon139 $@spellname139
 Fill the target with faith in the light, healing for $?a440671[${$139o1*$s1/15000/(1+$440671s2/100)}.1][${$139o1*$s1/15000}] over ${$s1/1000} sec.
 
 Name             : Light in the Darkness (id=471668) [Spell Family (6), Passive, Hidden] 
@@ -14443,8 +14455,8 @@ Effects          :
                    Family Flags: 28
 #3 (id=1189402)  : Apply Aura (6) | Apply Percent Modifier w/ Label (218): Spell Radius (6)
                    Base Value: 30 | Scaled Value: 30 | Misc Value: 6 | Misc Value 2: 4163 (Label) | Target: Self (1)
-Description      : Increases the healing done by Holy Word: Serenity$?a1246517[ by $s1%.][ and Holy Word: Sanctify by $s1%.
-
+Description      : Increases the healing done by Holy Word: Serenity$?a1246517[ by $s1%.][ and Holy Word: Sanctify by $s1%.
+
 Increases the radius of Holy Word: Sanctify by $s2%.]
 
 Name             : Divine Procession (id=472361) [Spell Family (6), Passive] 
@@ -14535,8 +14547,8 @@ Effects          :
                    Affected Spells (Label): Apotheosis (200183)
 #3 (id=1199683)  : Apply Aura (6) | Proc Trigger Spell (42): Divinity
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1216314 | Target: Self (1)
-Description      : Your healing is increased by $s1% while Apotheosis is active.
-
+Description      : Your healing is increased by $s1% while Apotheosis is active.
+
 Casting Apotheosis causes your next $1216314U Prayer of Healing casts to be instant and heal for $1216314s2% more.
 
 Name             : Eternal Sanctity (id=1215245) [Spell Family (6), Passive, Hidden] 
@@ -14656,8 +14668,8 @@ Effects          :
 #2 (id=1198257)  : Apply Aura (6) | Dummy (4)
                    Base Value: 40 | Scaled Value: 40 | Target: Targeted Ally (21)
 Description      : $@spelldesc1215319
-Tooltip          : Healing $s1 every $t sec.
-
+Tooltip          : Healing $s1 every $t sec.
+
 |cFFFFFFFFInsurance!|r is consumed to heal for $1215354s1 if brought below $s2% health.
 
 Name             : Insurance! (id=1215354) [Spell Family (6)] 
@@ -14694,7 +14706,7 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1198493)  : Apply Aura (6) | Proc Trigger Spell (42): Insurance!
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1215503 | Target: Self (1)
-Description      : Your healing spells have a chance to apply |cFFFFFFFFInsurance!|r to their targets that heals them for $1215503o1 over $1215503d. |cFFFFFFFFInsurance!|r is consumed if an ally drops below $1215503s2% health to heal them for $1217013s1.
+Description      : Your healing spells have a chance to apply |cFFFFFFFFInsurance!|r to their targets that heals them for $1215503o1 over $1215503d. |cFFFFFFFFInsurance!|r is consumed if an ally drops below $1215503s2% health to heal them for $1217013s1.
 
 
 Name             : Insurance! (id=1215503) [Spell Family (6)] 
@@ -14720,8 +14732,8 @@ Effects          :
 #2 (id=1198497)  : Apply Aura (6) | Dummy (4)
                    Base Value: 40 | Scaled Value: 40 | Target: Targeted Ally (21)
 Description      : $@spelldesc1215500
-Tooltip          : Healing $s1 every $t sec.
-
+Tooltip          : Healing $s1 every $t sec.
+
 |cFFFFFFFFInsurance!|r is consumed to heal for $1215505s1 if brought below $s2% health.
 
 Name             : Priest Discipline 11.1 Class Set 4pc (id=1215621) [Spell Family (6), Passive, Hidden] 
@@ -14890,10 +14902,10 @@ Effects          :
                    Base Value: 600 | Scaled Value: 600 | Resource: insanity | Target: Self (1)
 #3 (id=1226998)  : Dummy (3)
                    Base Value: 6 | Scaled Value: 6 | Misc Value: 700 | Target: Targeted Enemy (6)
-Description      : Summons a massive shadowy appendage to slam the ground, dealing $1227621s1 Shadow damage in front of you and $s1 yds around your target.
-
-Applies Vampiric Touch to up to $s3 enemies, prioritizing ones without Vampiric Touch.
-
+Description      : Summons a massive shadowy appendage to slam the ground, dealing $1227621s1 Shadow damage in front of you and $s1 yds around your target.
+
+Applies Vampiric Touch to up to $s3 enemies, prioritizing ones without Vampiric Touch.
+
 |cFFFFFFFFGenerates $/100;s2 Insanity.
 
 Name             : Tentacle Slam (id=1227621) [Spell Family (6)] 
@@ -14957,8 +14969,8 @@ Attributes       : Is Ability (4), Spellbook Hidden Until Overridden (335), Allo
 Effects          :
 #1 (id=1220649)  : Dummy (3)
                    Base Value: 25 | Scaled Value: 25 | Target: Current Target (25)
-Description      : Casts damaging abilities for use in combat, rotating through them based on priority.
-
+Description      : Casts damaging abilities for use in combat, rotating through them based on priority.
+
 The global cooldown of abilities used through the Single-Button Assistant is $s1% longer.
 
 Name             : Mindbender (id=1230339) [Spell Family (6), Passive, Hidden] 
@@ -14980,11 +14992,11 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1221868)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 200174 | Target: Self (1)
-Description      : Casting Voidform summons a Mindbender for $200174d.
-
-$@spellicon200174 $@spellname200174
-Summons a shadowy fiend to attack your target.
-
+Description      : Casting Voidform summons a Mindbender for $200174d.
+
+$@spellicon200174 $@spellname200174
+Summons a shadowy fiend to attack your target.
+
 |cFFFFFFFFGenerates ${$200010s1/100} Insanity each time the Mindbender attacks.|r
 
 Name             : Ancient Madness (id=1231346) [Spell Family (6), Passive, Hidden] 
@@ -15000,8 +15012,8 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1223331)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Shadow Word: Madness increases your haste during Voidform by $194249s12% and increases its duration by ${$194249s14/1000}.1 sec, stacking up to $194249s13 times. 
-
+Description      : Shadow Word: Madness increases your haste during Voidform by $194249s12% and increases its duration by ${$194249s14/1000}.1 sec, stacking up to $194249s13 times. 
+
 When Voidform ends, the haste lingers and decays over $1304485d.
 
 Name             : Recuperate (id=1231411) 
@@ -15145,7 +15157,7 @@ Effects          :
 #4 (id=1227882)  : Apply Aura (6) | Unknown(506)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc1706
-Tooltip          : Levitating.$?a343988[
+Tooltip          : Levitating.$?a343988[
 Movement speed increased by $343988w%.][]
 
 Name             : Holy Ray (id=1234897) [Spell Family (6)] 
@@ -15390,8 +15402,8 @@ Effects          :
                    Base Value: 1000 | Scaled Value: 1000 | Resource: insanity | Target: Self (1)
 #3 (id=1241737)  : Dummy (3)
                    Base Value: 1 | Scaled Value: 1
-Description      : Releases a volley of pure void energy, firing $s1 bolts at your target and $s3 $L:bolts;bolt at all enemies within $A1 yards of your target for $1242189s1 Shadow damage.
-
+Description      : Releases a volley of pure void energy, firing $s1 bolts at your target and $s3 $L:bolts;bolt at all enemies within $A1 yards of your target for $1242189s1 Shadow damage.
+
 |cFFFFFFFFGenerates ${$m2/100} Insanity.|r
 
 Name             : Void Volley (id=1242189) [Spell Family (6)] 
@@ -15559,8 +15571,8 @@ Effects          :
                    Family Flags: 10
 #3 (id=1254727)  : Apply Aura (6) | Dummy (4)
                    Base Value: 15 | Scaled Value: 15 | Target: Self (1)
-Description      : Increases the healing done by Holy Word: Serenity by $s2% and causes it to heal $1250581s2 nearby injured allies within $1250581A1 yards for $s3% of its healing done.
-
+Description      : Increases the healing done by Holy Word: Serenity by $s2% and causes it to heal $1250581s2 nearby injured allies within $1250581A1 yards for $s3% of its healing done.
+
 Talents that affect Holy Word: Sanctify instead affect Holy Word: Serenity.
 
 Name             : Lightburst (id=1246549) [Spell Family (6), Passive, Hidden] 
@@ -15716,9 +15728,9 @@ Effects          :
                    Base Value: 10 | Scaled Value: 10 | Target: Self (1)
                    Affected Spells: Shadowy Apparition (413231), Void Apparition (1264176)
                    Family Flags: 90
-Description      : $?c2[Surge of Light can now be consumed by Prayer of Healing in addition to Flash Heal.
-
-$@spellicon109186 $@spellname109186
+Description      : $?c2[Surge of Light can now be consumed by Prayer of Healing in addition to Flash Heal.
+
+$@spellicon109186 $@spellname109186
 $@spelldesc109186][Increases Shadowy Apparition damage by $s1%.]
 
 Name             : Cosmic Wave (id=1248418) [Spell Family (6), Passive, Hidden] 
@@ -15753,7 +15765,7 @@ Effects          :
 #2 (id=1251343)  : Apply Aura (6) | Modify Cooldown Charge (Category) (411)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 1181 (Category) | Target: Self (1)
                    Affected Spells (Category): Prayer of Mending (33076)
-Description      : $?a137032[Penance][Prayer of Mending] gains an additional charge.
+Description      : $?a137032[Penance][Prayer of Mending] gains an additional charge.
 
 
 Name             : Focused Power (id=1249230) [Spell Family (6), Passive, Hidden] 
@@ -15855,7 +15867,8 @@ Triggered By     : Spectral Illusion (1250378)
 Attributes       : Is Ability (4), Do Not Sheath (18), Cancels Auto Attack Combat (20), No Threat (42), No AutoCast (AI) (49), Always Cast Log (255), Allow during spell override (404), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=1254462)  : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | SP Coefficient: 0.25 | Misc Value: 250373 | Misc Value 2: 6484 | Target: at Self (18)
+                   Base Value: 0 | Scaled Value: 0 | SP Coefficient: 0.25 | Summon NPC ID: 250373 | Summon Properties ID: 6484 | Control Type: Guardian (1) | Slot: None (0) | Target: at Self (18)
+                   Summon Flags: Join Summoners Spawn Group (9), Despawn When Expired (11)
 #2 (id=1254463)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc1250378
@@ -16113,9 +16126,9 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1257298)  : Apply Aura (6) | Override Action Spell (Misc w/ Base) (332): Shadow Mend overrides Flash Heal
                    Base Value: 186263 | Scaled Value: 186263 | Misc Value: 2061 | Trigger Spell: 186263 | Target: Self (1)
-Description      : Flash Heal is upgraded to Shadow Mend, a stronger heal with a higher mana cost.
-
-$@spellicon186263 $@spellname186263:
+Description      : Flash Heal is upgraded to Shadow Mend, a stronger heal with a higher mana cost.
+
+$@spellicon186263 $@spellname186263:
 $@spelldesc186263
 
 Name             : Master the Darkness (id=1253590) [Spell Family (6), Passive, Hidden] 
@@ -16132,11 +16145,11 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1259448)  : Apply Aura (6) | Dummy (4)
                    Base Value: 25 | Scaled Value: 25 | Target: Self (1)
-Description      : Penance has a $s1% chance to upgrade Power Word: Shield into $@spellname1253593.
-
-$@spellicon1253593 $@spellname1253593:
-$@spelldesc1253593
-
+Description      : Penance has a $s1% chance to upgrade Power Word: Shield into $@spellname1253593.
+
+$@spellicon1253593 $@spellname1253593:
+$@spelldesc1253593
+
 
 
 Name             : Master the Darkness (id=1253591) [Spell Family (6)] 
@@ -16157,11 +16170,11 @@ Effects          :
                    Base Value: 1253593 | Scaled Value: 1253593 | Misc Value: 17 | Target: Self (1)
 Description      : $@spelldesc1253590
 Tooltip          : Next Power Word: Shield is upgraded to Void Shield.
-Variables        : $castigation=$?a193134[${1}][${0}]
-$harsh=$?a373183[${$373180s2}][${0}]
-$darkside=$?a198069[${1+($198069s1/100)}][${1}]
-$balanceofthings=$?a390706[${1+($390706s1/100)}][${1}]
-$penancedamage=${$47666s1*$<darkside>*$<balanceofthings>*(3+$<castigation>+$<harsh>)}
+Variables        : $castigation=$?a193134[${1}][${0}]
+$harsh=$?a373183[${$373180s2}][${0}]
+$darkside=$?a198069[${1+($198069s1/100)}][${1}]
+$balanceofthings=$?a390706[${1+($390706s1/100)}][${1}]
+$penancedamage=${$47666s1*$<darkside>*$<balanceofthings>*(3+$<castigation>+$<harsh>)}
 $penancehealing=${$47750s1*$<darkside>*(3+$<castigation>+$<harsh>)}
 
 Name             : Void Shield (id=1253593) [Spell Family (6)] 
@@ -16253,14 +16266,14 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1259890)  : Apply Aura (6) | Dummy (4)
                    Base Value: 10 | Scaled Value: 10 | Target: Self (1)
-Description      : Casting Mind Blast upgrades your next Power Word: Shield to Void Shield.
-
+Description      : Casting Mind Blast upgrades your next Power Word: Shield to Void Shield.
+
 Void Shield now reflects $s1% of damage taken to enemies, causing Atonement healing.
-Variables        : $castigation=$?a193134[${1}][${0}]
-$harsh=$?a373183[${$373180s2}][${0}]
-$darkside=$?a198069[${1+($198069s1/100)}][${1}]
-$balanceofthings=$?a390706[${1+($390706s1/100)}][${1}]
-$penancedamage=${$47666s1*$<darkside>*$<balanceofthings>*(3+$<castigation>+$<harsh>)}
+Variables        : $castigation=$?a193134[${1}][${0}]
+$harsh=$?a373183[${$373180s2}][${0}]
+$darkside=$?a198069[${1+($198069s1/100)}][${1}]
+$balanceofthings=$?a390706[${1+($390706s1/100)}][${1}]
+$penancedamage=${$47666s1*$<darkside>*$<balanceofthings>*(3+$<castigation>+$<harsh>)}
 $penancehealing=${$47750s1*$<darkside>*(3+$<castigation>+$<harsh>)}
 
 Name             : Void Shield (id=1253828) [Spell Family (6)] 
@@ -16297,11 +16310,11 @@ Effects          :
                    Base Value: 3 | Scaled Value: 3 | Misc Value: 0x20 | Target: Self (1)
                    Affected School(s): Shadow
 Description      : Shadow damage and Atonement healing increased by $s1%.
-Variables        : $castigation=$?a193134[${1}][${0}]
-$harsh=$?a373183[${$373180s2}][${0}]
-$darkside=$?a198069[${1+($198069s1/100)}][${1}]
-$balanceofthings=$?a390706[${1+($390706s1/100)}][${1}]
-$penancedamage=${$47666s1*$<darkside>*$<balanceofthings>*(3+$<castigation>+$<harsh>)}
+Variables        : $castigation=$?a193134[${1}][${0}]
+$harsh=$?a373183[${$373180s2}][${0}]
+$darkside=$?a198069[${1+($198069s1/100)}][${1}]
+$balanceofthings=$?a390706[${1+($390706s1/100)}][${1}]
+$penancedamage=${$47666s1*$<darkside>*$<balanceofthings>*(3+$<castigation>+$<harsh>)}
 $penancehealing=${$47750s1*$<darkside>*(3+$<castigation>+$<harsh>)}
 
 Name             : Discipline Priest (id=1256903) [Spell Family (6), Passive, Hidden] 
@@ -16454,8 +16467,8 @@ Effects          :
                    Base Value: 6 | Scaled Value: 6 | Misc Value: 24 | Target: Self (1)
                    Affected Spells: Power Word: Shield (17), Power Word: Shield (1246768), Void Shield (1253593), Power Word: Shield (Unfolding Vision) (1300008), Void Shield (Unfolding Vision) (1300009)
                    Family Flags: 0
-Description      : Cosmic Ripple healing increased by $s1%.
-
+Description      : Cosmic Ripple healing increased by $s1%.
+
 All healing done increased by $s2%.
 
 Name             : Benediction (id=1262760) [Spell Family (6), Passive] 
@@ -16473,8 +16486,8 @@ Effects          :
                    Base Value: 75 | Scaled Value: 75 | Target: Self (1)
 #2 (id=1342493)  : Apply Aura (6) | Dummy (4)
                    Base Value: 100 | Scaled Value: 100 | Target: Self (1)
-Description      : Each pulse of Divine Hymn emits a Cosmic Ripple at $s1% effectiveness.
-
+Description      : Each pulse of Divine Hymn emits a Cosmic Ripple at $s1% effectiveness.
+
 Holy Word: Serenity now has a $s2% chance to upgrade your next Flash Heal to Benediction.
 
 Name             : Benediction (id=1262763) [Spell Family (6)] 
@@ -16559,9 +16572,9 @@ Effects          :
                    Affected Spells (Label): Void Apparition (1264176)
 #2 (id=1275207)  : Apply Aura (6) | Dummy (4)
                    Base Value: 15 | Scaled Value: 15 | Target: Self (1)
-Description      : Shadowy Apparitions have a $s2% chance to spawn as Void Apparitions that release a $@spellname1264177 at their target and deal $s1% increased damage.
-
-$@spellicon1264177 $@spellname1264177
+Description      : Shadowy Apparitions have a $s2% chance to spawn as Void Apparitions that release a $@spellname1264177 at their target and deal $s1% increased damage.
+
+$@spellicon1264177 $@spellname1264177
 $@spelldesc1264177
 
 Name             : Void Apparitions (id=1264107) [Spell Family (6), Passive, Hidden] 
@@ -16579,18 +16592,18 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1275210)  : Apply Aura (6) | Dummy (4)
                    Base Value: 100 | Scaled Value: 100 | Target: Self (1)
-Description      : Tentacle Slam has a $s1% chance to activate an effect from one of your Idols.
-
-$@spellicon373310 $@spellname373310
-Summons a Shadowfiend.
-
-$@spellicon373280 $@spellname373280
-Your target witnesses a nightmare or vision of N'Zoth.
-
-$@spellicon373273 $@spellname373273
-Summons a Thing From Beyond.
-
-$@spellicon377349 $@spellname377349
+Description      : Tentacle Slam has a $s1% chance to activate an effect from one of your Idols.
+
+$@spellicon373310 $@spellname373310
+Summons a Shadowfiend.
+
+$@spellicon373280 $@spellname373280
+Your target witnesses a nightmare or vision of N'Zoth.
+
+$@spellicon373273 $@spellname373273
+Summons a Thing From Beyond.
+
+$@spellicon377349 $@spellname377349
 Summons a Void Tendril or Void Lasher.
 
 Name             : Void Apparition (id=1264175) [Spell Family (6)] 
@@ -16911,8 +16924,8 @@ Effects          :
 #4 (id=1285514)  : Apply Aura (6) | Modify Recharge Time (Category) (453)
                    Base Value: -3000 | Scaled Value: -3000 | Misc Value: 1169 (Category) | Target: Self (1)
                    Affected Spells (Category): Shadow Word: Death (32379)
-Description      : $?c2[Flash Heal healing increased by $s1%. 
-
+Description      : $?c2[Flash Heal healing increased by $s1%. 
+
 Healing spells and Smite have an additional $s2% chance to grant Surge of Light.][Shadow Word: Death damage increased by $s3% and its cooldown is reduced by ${$s4/-1000} sec.]
 
 Name             : Words of the Wise (id=1272352) [Spell Family (6), Passive, Hidden] 
@@ -16936,7 +16949,7 @@ Effects          :
                    Base Value: 15 | Scaled Value: 15 | Target: Self (1)
                    Affected Spells: Flash Heal (2061), Shadow Mend (186263), Power Word: Radiance (194509), Plea (200829), Benediction (1262763)
                    Family Flags: 8, 11, 22
-Description      : $?a137031&?a1246517[Holy Word: Serenity healing increased by $s1%.]?c2[Holy Word: Serenity and Holy Word: Sanctify healing increased by $s1%.][Flash Heal, Shadow Mend, Plea, and Power Word: Radiance healing increased by $s2%.]
+Description      : $?a137031&?a1246517[Holy Word: Serenity healing increased by $s1%.]?c2[Holy Word: Serenity and Holy Word: Sanctify healing increased by $s1%.][Flash Heal, Shadow Mend, Plea, and Power Word: Radiance healing increased by $s2%.]
 
 
 Name             : Prophet's Insight (id=1272359) [Spell Family (6), Passive, Hidden] 
@@ -16962,7 +16975,7 @@ Effects          :
                    Family Flags: 69
 #4 (id=1285565)  : Apply Aura (6) | Dummy (4)
                    Base Value: 15 | Scaled Value: 15 | Target: Self (1)
-Description      : $?c2[Reduces the cooldown of your Holy Words by ${$s1/-1000} sec.][Atonement healing from Holy spells is increased by $s4%.]
+Description      : $?c2[Reduces the cooldown of your Holy Words by ${$s1/-1000} sec.][Atonement healing from Holy spells is increased by $s4%.]
 
 
 Name             : Unfolding Vision (id=1272363) [Spell Family (6), Passive, Hidden] 
@@ -16978,7 +16991,7 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1285568)  : Apply Aura (6) | Dummy (4)
                    Base Value: 2 | Scaled Value: 2 | Target: Self (1)
-Description      : $?c2[When Prayer of Mending expires without healing, it jumps to a nearby injured ally and loses $s1 $Lstack:stacks; instead.][When Power Word: Shield or Void Shield expires with absorption remaining, it jumps to a nearby injured ally instead. Can only happen once per shield.]
+Description      : $?c2[When Prayer of Mending expires without healing, it jumps to a nearby injured ally and loses $s1 $Lstack:stacks; instead.][When Power Word: Shield or Void Shield expires with absorption remaining, it jumps to a nearby injured ally instead. Can only happen once per shield.]
 
 
 Name             : Invoked Nightmare (id=1279350) [Spell Family (6), Passive, Hidden] 
@@ -17037,8 +17050,8 @@ Effects          :
                    Family Flags: 31
 #3 (id=1291807)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
-Description      : Tentacle Slam deals $s2% increased damage and Void Volley deals $s1% increased damage.
-
+Description      : Tentacle Slam deals $s2% increased damage and Void Volley deals $s1% increased damage.
+
 When Voidform ends, you can cast Void Volley $s3 additional $Ltime:times; within $1279437d.
 
 Name             : Haunting Shadows (id=1279355) [Spell Family (6), Passive, Hidden] 
@@ -17059,8 +17072,8 @@ Effects          :
                    Family Flags: 90
 #2 (id=1291815)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1000 | Scaled Value: 1000 | Target: Self (1)
-Description      : Shadowy Apparition damage increased by $s1%.
-
+Description      : Shadowy Apparition damage increased by $s1%.
+
 When Shadowy Apparitions deal damage, they extend the duration of your Shadow Word: Pain and Vampiric Touch on the target by ${$s2/1000}.1 sec.
 
 Name             : Crushing Void (id=1279437) [Spell Family (6)] 
@@ -17130,8 +17143,8 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1292925)  : Apply Aura (6) | Dummy (4)
                    Base Value: 30 | Scaled Value: 30 | Target: Self (1)
-Description      : Evangelism summons a Mindbender to attack a nearby target for $123040d.
-
+Description      : Evangelism summons a Mindbender to attack a nearby target for $123040d.
+
 |cFFFFFFFFGenerates ${$123051m1/100}.1% Mana each time the Mindbender attacks.|r
 
 Name             : Shadowfiend (id=1280172) [Spell Family (6)] 
@@ -17152,7 +17165,8 @@ Family Flags     : 40
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Aura Icon (60), Allow While Not Shapeshifted (caster form) (83), Active Threat (94), Allow Proc While Sitting (147), Taps immediately (215), Reset cooldown upon ending an encounter (333), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=1292999)  : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 19668 | Misc Value 2: 3255 | Target: At Enemy (53)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 19668 | Summon Properties ID: 3255 | Control Type: Guardian (1) | Slot: Unknown(-1) | Target: At Enemy (53)
+                   Summon Flags: Help When Summoned (1), Join Summoners Spawn Group (9), Despawn When Expired (11), Unit Clutter (22)
 #2 (id=1293000)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
 #3 (id=1293001)  : Trigger Spell (64): (41967)
@@ -17211,7 +17225,7 @@ Effects          :
                    Base Value: 10 | Scaled Value: 10 | PvP Coefficient: 0.33 | Target: Self (1)
 #4 (id=1298209)  : Apply Aura (6) | Modify Guardian Damage Done% (531)
                    Base Value: 10 | Scaled Value: 10 | PvP Coefficient: 0.33 | Target: Self (1)
-Description      : Damage done increased by $s1%.
+Description      : Damage done increased by $s1%.
 
 
 Name             : Priest - Midnight PrePatch - 11.2 Class Set 2pc - Healing (id=1283670) [Spell Family (6), Passive, Hidden] 

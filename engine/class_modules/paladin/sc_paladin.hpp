@@ -176,6 +176,8 @@ public:
     // BracketSim legacy azerite (Holy, 30 Sep 2026): Glimmer of Light and Radiant Incandescence damage.
     action_t* legacy_glimmer_of_light = nullptr;
     action_t* legacy_radiant_incandescence = nullptr;
+
+    action_t* void_infused_echo;
   } active;
   // Targets carrying a Glimmer of Light and when it runs out (Holy Shock refreshes it, 30 s). Cleared on reset.
   std::vector<std::pair<player_t*, timespan_t>> legacy_glimmers;
@@ -457,6 +459,7 @@ public:
     proc_t* as_grand_crusader_cs;
     proc_t* as_grand_crusader_ror_sw;
     proc_t* as_grand_crusader_ror_hb;
+    proc_t* as_mid3_4pc;
 
     proc_t* divine_inspiration;
 
@@ -529,6 +532,7 @@ public:
 
     // Tier stuff
     const spell_data_t* unrelenting_edict;
+    const spell_data_t* void_infused_echo;
   } spells;
 
   struct rppms_t {
@@ -2003,9 +2007,16 @@ struct delayed_execute_event_t : public event_t
 {
   action_t* action;
   player_t* target;
+  double mul = 1.0;
 
   delayed_execute_event_t( paladin_t* p, action_t* a, player_t* t, timespan_t delay )
     : event_t( *p->sim, delay ), action( a ), target( t )
+  {
+    assert( action->background );
+  }
+
+  delayed_execute_event_t( paladin_t* p, action_t* a, player_t* t, timespan_t delay, double m )
+    : event_t( *p->sim, delay ), action( a ), target( t ), mul( m )
   {
     assert( action->background );
   }
@@ -2020,6 +2031,7 @@ struct delayed_execute_event_t : public event_t
     if ( !target->is_sleeping() )
     {
       action->set_target( target );
+      action->base_dd_multiplier *= mul;
       action->execute();
     }
   }

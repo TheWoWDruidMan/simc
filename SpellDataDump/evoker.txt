@@ -1,4 +1,4 @@
-SimulationCraft 1210-01 for World of Warcraft 12.1.7.71263 Live
+SimulationCraft 1210-01 for World of Warcraft 12.1.7.71586 Live
 Name             : Chi Torpedo (id=115008) [Spell Family (53)] 
 Talent Entry     : Generic [tree=class, row=5, col=6, max_rank=1, req_points=8, select_idx=200, replace="Roll" (id=109132)]
 Class            : Monk, Evoker
@@ -101,7 +101,7 @@ Effects          :
 #11 (id=1312900) : Apply Aura (6) | Modify Healing Taken% from Caster (504)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc134732
-Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
+Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
 Damage taken increased by $w2.][]
 
 Name             : PvP Rules Enabled for Dummy (id=178806) 
@@ -123,7 +123,7 @@ Effects          :
 #5 (id=256845)   : Apply Aura (6) | Modify Expertise% (240)
                    Base Value: 12 | Scaled Value: 12 | Target: Self (1)
 Description      : $@spelldesc134732
-Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
+Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
 Damage taken increased by $w2.][]
 
 Name             : Shimmer (id=212653) [Spell Family (3)] 
@@ -150,8 +150,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Radius: 0 - 20 yards | Target: Self (1) -> at Front of Leap Target (55)
 #2 (id=315358)   : Apply Aura (6) | Cast while Moving (377)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Teleports you $A1 yds forward, unless something is in the way. Unaffected by the global cooldown and castable while casting.$?a382289[
-
+Description      : Teleports you $A1 yds forward, unless something is in the way. Unaffected by the global cooldown and castable while casting.$?a382289[
+
 Gain a shield that absorbs $382289s1% of your maximum health for $382290d after you Shimmer.][]
 Tooltip          : Shimmering.
 
@@ -167,7 +167,7 @@ Effects          :
 #1 (id=344495)   : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 Description      : $@spelldesc134732
-Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
+Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
 Damage taken increased by $w2.][]
 
 Name             : Tiger Dash (id=252216) [Spell Family (7)] 
@@ -353,27 +353,27 @@ Effects          :
                    Base Value: 40 | Scaled Value: 40 | Target: Self (1)
 #4 (id=1237470)  : Apply Aura (6) | Creature Immunities (147)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 1808 | Target: Self (1)
-Description      : Inhale, gathering the power of the Dream. Release to exhale, healing yourself and $s1 injured allies in a $s3 yd cone in front of you for ${$355941s3+$355941s1*$<sOneTick>}.
-
-|cFFFFFFFFI:|r   Heals $355941s3 instantly and ${$355941s1*$<sOneTick>} over $<sOneDur> sec.
-
-|cFFFFFFFFII:|r  Heals ${$355941s3+$355941s1*2} instantly and ${$355941s1*$<sTwoTick>} over $<sTwoDur> sec.
-
+Description      : Inhale, gathering the power of the Dream. Release to exhale, healing yourself and $s1 injured allies in a $s3 yd cone in front of you for ${$355941s3+$355941s1*$<sOneTick>}.
+
+|cFFFFFFFFI:|r   Heals $355941s3 instantly and ${$355941s1*$<sOneTick>} over $<sOneDur> sec.
+
+|cFFFFFFFFII:|r  Heals ${$355941s3+$355941s1*2} instantly and ${$355941s1*$<sTwoTick>} over $<sTwoDur> sec.
+
 |cFFFFFFFFIII:|r Heals ${$355941s3+$355941s1*4} instantly and ${$355941s1*$<sThreeTick>} over $<sThreeDur> sec.
-Variables        : $deepExDur=$?s1264321[${$1264321s2/1000}][${0}]
-$deepExTicks=$?s1264321[${$1264321s2/2000}][${0}]
-$sOneHeal=${2*$355941s1}
-$sTwoHeal=${2.25*$355941s1}
-$sThreeHeal=${2.5*$355941s1}
-$sFourHeal=${2.75*$355941s1}
-$sOneTick=${8+$<deepExTicks>}
-$sTwoTick=${6+$<deepExTicks>}
-$sThreeTick=${4+$<deepExTicks>}
-$sFourTick=${2+$<deepExTicks>}
-$sOneDur=${16+$<deepExDur>}
-$sTwoDur=${12+$<deepExDur>}
-$sThreeDur=${8+$<deepExDur>}
-$sFourDur=${4+$<deepExDur>}
+Variables        : $deepExDur=$?s1264321[${$1264321s2/1000}][${0}]
+$deepExTicks=$?s1264321[${$1264321s2/2000}][${0}]
+$sOneHeal=${2*$355941s1}
+$sTwoHeal=${2.25*$355941s1}
+$sThreeHeal=${2.5*$355941s1}
+$sFourHeal=${2.75*$355941s1}
+$sOneTick=${8+$<deepExTicks>}
+$sTwoTick=${6+$<deepExTicks>}
+$sThreeTick=${4+$<deepExTicks>}
+$sFourTick=${2+$<deepExTicks>}
+$sOneDur=${16+$<deepExDur>}
+$sTwoDur=${12+$<deepExDur>}
+$sThreeDur=${8+$<deepExDur>}
+$sFourDur=${4+$<deepExDur>}
 
 
 Name             : Dream Breath (id=355941) [Spell Family (224)] 
@@ -673,8 +673,8 @@ Effects          :
 #2 (id=891505)   : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 0x7f | Misc Value 2: -10 | Target: Targeted Ally (21)
                    Affected School(s): All
-Description      : Stretch time around an ally for the next $d, causing $s1% of damage they would take to instead be dealt over $d.$?s363899[
-
+Description      : Stretch time around an ally for the next $d, causing $s1% of damage they would take to instead be dealt over $d.$?s363899[
+
 Healing a target under the effects of Time Dilation clears a portion of the delayed damage.][]
 Tooltip          : $w1% of damage is being delayed and dealt to you over time.
 
@@ -701,32 +701,32 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #2 (id=996449)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Inhale, stoking your inner flame. Release to exhale, burning enemies in a cone in front of you for ${$<dmI>+$<doI>} Fire damage, reduced beyond 5 targets.$?s395153[
-
-Increases the duration of your active Ebon Might effects by ${$395153s2/1000} sec.][]
-
-Empowering causes more of the damage to be dealt immediately instead of over time.
-
-|cFFFFFFFFI:|r   Deals $<dmI> damage instantly and $<doI> over $<duI> sec.
-
-|cFFFFFFFFII:|r  Deals $<dmII> damage instantly and $<doII> over $<duII> sec.
-
+Description      : Inhale, stoking your inner flame. Release to exhale, burning enemies in a cone in front of you for ${$<dmI>+$<doI>} Fire damage, reduced beyond 5 targets.$?s395153[
+
+Increases the duration of your active Ebon Might effects by ${$395153s2/1000} sec.][]
+
+Empowering causes more of the damage to be dealt immediately instead of over time.
+
+|cFFFFFFFFI:|r   Deals $<dmI> damage instantly and $<doI> over $<duI> sec.
+
+|cFFFFFFFFII:|r  Deals $<dmII> damage instantly and $<doII> over $<duII> sec.
+
 |cFFFFFFFFIII:|r Deals $<dmIII> damage instantly and $<doIII> over $<duIII> sec.
-Variables        : $bD=$?s375510[${$375510s1}][${0}]
-$bF=$?s375510[${$375510s1/2}][${0}]
-$bE=$?s1264321[${$1264321s1}][${0}]
-$dE=$?s1264321[${$1264321s1/2}][${0}]
-$dmI=${$357209s1}
-$doI=${$357209o2*(10+$<bF>+$<dE>)}
-$duI=${20+$<bD>+$<bE>}
-$dmII=${$357209s1+($357209o2*3)}
-$doII=${$357209o2*(7+$<bF>+$<dE>)}
-$duII=${14+$<bD>+$<bE>}
-$dmIII=${$357209s1+($357209o2*6)}
-$doIII=${$357209o2*(4+$<bF>+$<dE>)}
-$duIII=${8+$<bD>+$<bE>}
-$dmIV=${$357209s1+($357209o2*9)}
-$doIV=${$357209o2*(1+$<bF>+$<dE>)}
+Variables        : $bD=$?s375510[${$375510s1}][${0}]
+$bF=$?s375510[${$375510s1/2}][${0}]
+$bE=$?s1264321[${$1264321s1}][${0}]
+$dE=$?s1264321[${$1264321s1/2}][${0}]
+$dmI=${$357209s1}
+$doI=${$357209o2*(10+$<bF>+$<dE>)}
+$duI=${20+$<bD>+$<bE>}
+$dmII=${$357209s1+($357209o2*3)}
+$doII=${$357209o2*(7+$<bF>+$<dE>)}
+$duII=${14+$<bD>+$<bE>}
+$dmIII=${$357209s1+($357209o2*6)}
+$doIII=${$357209o2*(4+$<bF>+$<dE>)}
+$duIII=${8+$<bD>+$<bE>}
+$dmIV=${$357209s1+($357209o2*9)}
+$doIV=${$357209o2*(1+$<bF>+$<dE>)}
 $duIV=${2+$<bD>+$<bE>}
 
 Name             : Fire Breath (desc=Red) (id=357209) [Spell Family (224)] 
@@ -801,10 +801,10 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #6 (id=1153732)  : Apply Aura (6) | Resist Forced Movement% (485)
                    Base Value: -100 | Scaled Value: -100 | Target: Self (1)
-Description      : Take in a deep breath and fly to the targeted location, spewing molten cinders dealing $353759o1 Volcanic damage to enemies in your path.
-
-Removes all root effects. You are immune to movement impairing and loss of control effects while flying.$?s395153[
-
+Description      : Take in a deep breath and fly to the targeted location, spewing molten cinders dealing $353759o1 Volcanic damage to enemies in your path.
+
+Removes all root effects. You are immune to movement impairing and loss of control effects while flying.$?s395153[
+
 Increases the duration of your active Ebon Might effects by ${$395153s3/1000} sec.][]
 Tooltip          : Spewing molten cinders. Immune to crowd control.
 
@@ -1016,15 +1016,15 @@ Effects          :
                    Base Value: 56 | Scaled Value: 56 | Target: Self (1)
 #12 (id=1135599) : Apply Aura (6) | Resist Dispel (235)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Launch yourself and gain $s2% increased movement speed for $<dura> sec.
-
+Description      : Launch yourself and gain $s2% increased movement speed for $<dura> sec.
+
 Allows Evoker spells to be cast while moving and is castable while casting. Does not affect empowered spells.
-Tooltip          : Movement speed increased by $w2%.$?e0[ Area damage taken reduced by $s1%.][]
-
-Evoker spells may be cast while moving. Does not affect empowered spells.$?e9[
-
+Tooltip          : Movement speed increased by $w2%.$?e0[ Area damage taken reduced by $s1%.][]
+
+Evoker spells may be cast while moving. Does not affect empowered spells.$?e9[
+
 Less hindered by effects that reduce movement speed.][]
-Variables        : $flight=$?a375517[${$375517s1/1000}][${0}]
+Variables        : $flight=$?a375517[${$375517s1/1000}][${0}]
 $dura=$?a406380[${6*(1+$406380s2/100)+$<flight>}.1][${6+$<flight>}]
 
 Name             : Hover (id=358268) [Spell Family (224), Hidden] 
@@ -1085,12 +1085,12 @@ Effects          :
                    Base Value: 25 | Scaled Value: 25 | Target: Targeted Enemy (6)
 #2 (id=894878)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
-Description      : Focus your energies to release a salvo of pure magic, dealing $<dmg> Spellfrost damage to an enemy. Damages additional enemies within $s1 yds when empowered.
-
-|cFFFFFFFFI:|r   Damages $?s375757[2 enemies][1 enemy].
-
-|cFFFFFFFFII:|r  Damages $?s375757[4 enemies][2 enemies].
-
+Description      : Focus your energies to release a salvo of pure magic, dealing $<dmg> Spellfrost damage to an enemy. Damages additional enemies within $s1 yds when empowered.
+
+|cFFFFFFFFI:|r   Damages $?s375757[2 enemies][1 enemy].
+
+|cFFFFFFFFII:|r  Damages $?s375757[4 enemies][2 enemies].
+
 |cFFFFFFFFIII:|r Damages $?s375757[6 enemies][3 enemies].
 Variables        : $dmg=${$359077s2}
 
@@ -1188,8 +1188,8 @@ Effects          :
                    Base Value: 40 | Scaled Value: 40
 #3 (id=1311273)  : Apply Aura (6) | Dummy (4)
                    Base Value: 2 | Scaled Value: 2 | Target: Self (1)
-Description      : Emerald Blossom sends out $s1 flying $Lseedling:seedlings; when it bursts, plus up to $s3 additional seedlings if Emerald Blossom heals fewer than $355916s2 allies.
-
+Description      : Emerald Blossom sends out $s1 flying $Lseedling:seedlings; when it bursts, plus up to $s3 additional seedlings if Emerald Blossom heals fewer than $355916s2 allies.
+
 Seedlings each heal an ally up to $s2 yds away for $361361s1.
 
 Name             : Dream Flight (desc=Green) (id=359816) [Spell Family (224)] 
@@ -1232,10 +1232,10 @@ Effects          :
 #9 (id=1242481)  : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 0x7f | Target: Self (1)
                    Affected School(s): All
-Description      : Take in a deep breath and fly to the targeted location, healing all allies in your path for $363502s2 immediately, and $363502o1 over $363502d, reduced beyond $s8 targets.
-
-Removes all root effects. You are immune to movement impairing and loss of control effects.
-
+Description      : Take in a deep breath and fly to the targeted location, healing all allies in your path for $363502s2 immediately, and $363502o1 over $363502d, reduced beyond $s8 targets.
+
+Removes all root effects. You are immune to movement impairing and loss of control effects.
+
 Damage taken while you are flying is absorbed, up to $s1% of your maximum health.
 Tooltip          : Releasing healing breath. Immune to crowd control. Absorbing $w9 damage.
 
@@ -1324,13 +1324,13 @@ Effects          :
 #2 (id=1049581)  : Apply Aura (6) | Modify Base Resistance (142) | Attributes: Suppress Points Stacking (6)
                    Base Value: 20 | Scaled Value: 20 | Misc Value: 1 | Target: Targeted Ally (21)
                    Modified By: Evoker Augmentation 10.0 Class Set 2pc (415222 effect#2)
-Description      : Protect an ally with $?s406907[][$n ]explosive dragonscales, increasing their Armor by $<perc>% of your own.
-
-Melee attacks against the target cause 1 scale to explode, dealing $<dmg> Volcanic damage to enemies near them. This damage can only occur every few sec.
-
+Description      : Protect an ally with $?s406907[][$n ]explosive dragonscales, increasing their Armor by $<perc>% of your own.
+
+Melee attacks against the target cause 1 scale to explode, dealing $<dmg> Volcanic damage to enemies near them. This damage can only occur every few sec.
+
 Blistering Scales can only be placed on one target at a time. Casts on your enemy's target if they have one.
 Tooltip          : $?$w1>0[Armor increased by $w1.][Armor increased by $w2%.] Melee attacks against you have a chance to cause an explosion of Volcanic damage.
-Variables        : $perc=${$s2}
+Variables        : $perc=${$s2}
 $dmg=${$INT*0.6*(1+$@versadmg)*$pctD}
 
 Name             : Blistering Scales (desc=Black) (id=360828) [Spell Family (224)] 
@@ -1451,7 +1451,7 @@ Attributes       : Not Shapeshifted (16), Not In Combat (Only Peaceful) (28), No
 Effects          :
 #1 (id=898874)   : Resurrect with Health% (172)
                    Base Value: 35 | Scaled Value: 35 | Radius: 100 yards | Target: Raid Corpse in Area (119)
-Description      : Brings all dead party members back to life with $s1% health and mana. Cannot be cast when in combat.
+Description      : Brings all dead party members back to life with $s1% health and mana. Cannot be cast when in combat.
 
 
 Name             : Verdant Embrace (id=361195) [Spell Family (224)] 
@@ -1771,8 +1771,8 @@ Effects          :
 #3 (id=902329)   : Apply Aura (6) | Modify All Haste% (193)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc357170
-Tooltip          : $w1 damage is being dilated every $361029t1 sec.
-
+Tooltip          : $w1 damage is being dilated every $361029t1 sec.
+
 Damage Remaining: $w2
 
 Name             : Medium Dilation (id=363144) [Spell Family (224)] 
@@ -1793,8 +1793,8 @@ Effects          :
 #3 (id=902333)   : Apply Aura (6) | Modify All Haste% (193)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc357170
-Tooltip          : $w1 damage is being dilated every $361029t1 sec.
-
+Tooltip          : $w1 damage is being dilated every $361029t1 sec.
+
 Damage Remaining: $w2
 
 Name             : Heavy Dilation (id=363145) [Spell Family (224)] 
@@ -1815,8 +1815,8 @@ Effects          :
 #3 (id=902336)   : Apply Aura (6) | Modify All Haste% (193)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc357170
-Tooltip          : $w1 damage is being dilated every $361029t1 sec.
-
+Tooltip          : $w1 damage is being dilated every $361029t1 sec.
+
 Damage Remaining: $w2
 
 Name             : Dream Flight (desc=Green) (id=363502) [Spell Family (224)] 
@@ -1882,8 +1882,8 @@ Effects          :
                    Base Value: 30 | Scaled Value: 30
 #4 (id=1013052)  : Dummy (3)
                    Base Value: 200 | Scaled Value: 200
-Description      : Rewind $?s376210[${$s3/2}%][$s3%] of damage taken in the last $s2 seconds by all allies within $a1 yds. Always heals for at least $<min>.
-
+Description      : Rewind $?s376210[${$s3/2}%][$s3%] of damage taken in the last $s2 seconds by all allies within $a1 yds. Always heals for at least $<min>.
+
 Healing increased by $s4% when not in a raid.
 Tooltip          : Rewinding the last $s2 sec of damage.
 Variables        : $min=${$SP*0.4*(($d/$t1)+1)}
@@ -1944,7 +1944,7 @@ Effects          :
 #6 (id=1313362)  : Dummy (3) | Attributes: Don't Fail Spell On Targeting Failure (20)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Ally (21)
 Description      : Reinforce your scales, reducing damage taken by $s1% $?s374348[and causing you to be healed over $374349d equal to the damage it prevented][]. Lasts $d.
-Tooltip          : Damage taken reduced by $w1%$?$e4[ and healing equal to damage prevented.][.]$?$w2=1[
+Tooltip          : Damage taken reduced by $w1%$?$e4[ and healing equal to damage prevented.][.]$?$w2=1[
 Immune to interrupt and silence effects.][]
 
 Name             : Blessing of the Bronze (desc=Bronze) (id=364342) [Spell Family (224)] 
@@ -2153,8 +2153,8 @@ Effects          :
 #3 (id=1264301)  : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 0x7f | Target: Targeted Ally (21)
                    Affected School(s): All
-Description      : Reverse an ally's injuries, $?s378196[instantly healing them for $378196s1% of damage taken in the last $378196s2 sec and an additional][healing them for] $o1 over $d.
-
+Description      : Reverse an ally's injuries, $?s378196[instantly healing them for $378196s1% of damage taken in the last $378196s2 sec and an additional][healing them for] $o1 over $d.
+
 When Reversion critically heals, its duration is extended by 2 sec, up to a maximum of ${2*$<cap>} sec.
 Tooltip          : Healing for $w1 every $t1 sec.
 Variables        : $cap=${6}
@@ -2255,12 +2255,12 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Ally (21)
 #2 (id=910749)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Ally (21)
-Description      : Divert spiritual energy, healing an ally for $367230s1. Jumps to injured allies within $<range> yds when empowered.
-
-|cFFFFFFFFI:|r   Heals one ally.
-
-|cFFFFFFFFII:|r  Heals a second ally.
-
+Description      : Divert spiritual energy, healing an ally for $367230s1. Jumps to injured allies within $<range> yds when empowered.
+
+|cFFFFFFFFI:|r   Heals one ally.
+
+|cFFFFFFFFII:|r  Heals a second ally.
+
 |cFFFFFFFFIII:|r Heals a third ally.
 Variables        : $range=${30}
 
@@ -2367,8 +2367,8 @@ Effects          :
                    Base Value: 30 | Scaled Value: 30 | Misc Value: 1 | Trigger Spell: 368435 | Radius: 25 yards | Target: Self (1)
 #2 (id=997898)   : Dummy (3)
                    Base Value: 60 | Scaled Value: 60
-Description      : When you or an ally fall below $s1% health, a version of yourself enters your timeline and heals them for $<amount>. Your alternate self continues healing for $368415d before returning to their timeline.
-
+Description      : When you or an ally fall below $s1% health, a version of yourself enters your timeline and heals them for $<amount>. Your alternate self continues healing for $368415d before returning to their timeline.
+
 May only occur once every $s2 sec.
 Variables        : $amount=${$361195s1*3}
 
@@ -2386,7 +2386,8 @@ Labels           : 16: Class Spells
 Attributes       : Allow Class Ability Procs (416)
 Effects          :
 #1 (id=912789)   : Summon Guardian (28)
-                   Base Value: 20 | Scaled Value: 20 | Misc Value: 185800 | Misc Value 2: 5308 | Target: at Area (87)
+                   Base Value: 20 | Scaled Value: 20 | Summon NPC ID: 185800 | Summon Properties ID: 5308 | Control Type: Guardian (1) | Slot: None (0) | Target: at Area (87)
+                   Summon Flags: Join Summoners Spawn Group (9), Despawn On Summoner Logout (17)
 Description      : $@spelldesc368412
 
 Name             : Time of Need (id=368435) [Spell Family (224)] 
@@ -2655,8 +2656,8 @@ Effects          :
                    Affected School(s): All
                    Modified By: Potent Mana (418101 effect#2)
 Description      : Redirect your excess magic to a friendly healer for $d. When you cast an empowered spell, you restore ${$372571s1/100}.2% of their maximum mana per empower level. Limit 1.
-Tooltip          : $@auracaster is restoring mana to you when they cast an empowered spell.$?$w2>0[
-
+Tooltip          : $@auracaster is restoring mana to you when they cast an empowered spell.$?$w2>0[
+
 Healing and damage done increased by $w2%.][]
 
 Name             : Disintegrate (desc=Blue) (id=369819) [Spell Family (224), Hidden] 
@@ -2685,9 +2686,9 @@ Attributes       : Passive (6), Not In Spellbook (143), Do Not Log on Learn (355
 Effects          :
 #1 (id=915548)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : After casting $411288s2 Pyres, your next Pyre will explode into a Firestorm.
-
-$@spellicon368847 $@spellname368847
+Description      : After casting $411288s2 Pyres, your next Pyre will explode into a Firestorm.
+
+$@spellicon368847 $@spellname368847
 $@spelldesc368847
 
 Name             : Power Nexus (id=369908) [Spell Family (224), Passive] 
@@ -3338,7 +3339,8 @@ Triggered By     : Recall (371838)
 Attributes       : Aura Points On Client (268), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=984810)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 189085 | Misc Value 2: 5338 | Target: at Self (18)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 189085 | Summon Properties ID: 5338 | Control Type: Guardian (1) | Slot: None (0) | Target: at Self (18)
+                   Summon Flags: Join Summoners Spawn Group (9), Don't Snap Sessile To Ground (20), Despawn When Teleporting Out Of Range (26)
 #2 (id=984811)   : Apply Aura (6) | Override Action Spell (Misc w/ Base) (332)
                    Base Value: 371838 | Scaled Value: 371838 | Misc Value 2: 1 | Target: Self (1)
                    Affected Spells: Deep Breath (357210), Deep Breath (433874), Deep Breath (1236943)
@@ -3438,8 +3440,8 @@ Effects          :
                    Base Value: 50 | Scaled Value: 50 | PvP Coefficient: 0.6 | Misc Value: 3 | Radius: 30 yards | Target: Enemies in Cone to Targeted Enemy (104)
 #18 (id=996481)  : Apply Aura (6) | Modify Mechanic Duration% (Stacking) (232)
                    Base Value: 50 | Scaled Value: 50 | PvP Coefficient: 0.6 | Misc Value: 26 | Radius: 30 yards | Target: Enemies in Cone to Targeted Enemy (104)
-Description      : Let out a bone-shaking roar at enemies in a cone in front of you, increasing the duration of crowd controls that affect them by $s2% in the next $d.$?s374346[
-
+Description      : Let out a bone-shaking roar at enemies in a cone in front of you, increasing the duration of crowd controls that affect them by $s2% in the next $d.$?s374346[
+
 Removes $s1 Enrage effect from each enemy.][]
 Tooltip          : The duration of incoming crowd control effects are increased by $s2%.
 
@@ -3516,7 +3518,7 @@ Effects          :
 #1 (id=997120)   : Apply Aura (6) | Dummy (4)
                    Base Value: 20 | Scaled Value: 20 | Target: Self (1)
 Description      : Store $s1% of your effective healing, up to $<cap>. Your next damaging Living Flame consumes all stored healing to increase its damage dealt.
-Variables        : $pvp=$?a134735[${0.7}][${1}]
+Variables        : $pvp=$?a134735[${0.7}][${1}]
 $cap=${$SP*2.254*$<pvp>}
 
 Name             : Scarlet Adaptation (id=372470) [Spell Family (224)] 
@@ -3770,8 +3772,8 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 34997 | Target: Front of Self (47)
 #4 (id=1314376)  : Dummy (3)
                    Base Value: 30 | Scaled Value: 30 | Target: Self (1)
-Description      : Send forward a vortex of temporal energy, absorbing $<shield> damage on you and any allies in its path. Absorption is reduced beyond $s2 targets.
-
+Description      : Send forward a vortex of temporal energy, absorbing $<shield> damage on you and any allies in its path. Absorption is reduced beyond $s2 targets.
+
 Applies Echo at $s4% effectiveness on the first $s2 allies it passes through.
 Variables        : $shield=${$SP*6*(1+$@versadmg)}
 
@@ -3819,7 +3821,7 @@ Effects          :
 #3 (id=999974)   : Apply Aura (6) | Levitate (106) | Attributes: Players Only (14)
                    Base Value: 4 | Scaled Value: 4 | Radius: 0 - 20 yards | Target: at Self (18) -> At Ally in Area (31)
 Description      : Conjure an updraft to lift you and your $s3 nearest allies within $A1 yds into the air, reducing damage taken from area-of-effect attacks by $s1% and increasing movement speed by $s2% for $d.
-Tooltip          : Damage taken from area-of-effect attacks reduced by $w1%.
+Tooltip          : Damage taken from area-of-effect attacks reduced by $w1%.
 Movement speed increased by $w2%.
 
 Name             : Cauterizing Flame (desc=Red) (id=374251) [Spell Family (224)] 
@@ -3952,11 +3954,11 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #2 (id=1001314)  : Trigger Spell (64): Dragonrage
                    Base Value: 100 | Scaled Value: 100 | Trigger Spell: 375088 | Target: Self (1)
-Description      : Erupt with draconic fury and exhale Pyres at $375088s1 enemies within $375088A1 yds.
-
+Description      : Erupt with draconic fury and exhale Pyres at $375088s1 enemies within $375088A1 yds.
+
 For $d, Essence Burst's chance to occur is increased to $s2%$?s376888[, and you gain the maximum benefit of Mastery: Giantkiller regardless of targets' health][].
-Tooltip          : Essence Burst has a $s2% chance to occur.$?s376888[
-
+Tooltip          : Essence Burst has a $s2% chance to occur.$?s376888[
+
 Your spells gain the maximum benefit of Mastery: Giantkiller regardless of targets' health.][]
 
 Name             : Dragonrage (id=375088) [Spell Family (224), Hidden] 
@@ -4632,8 +4634,8 @@ Effects          :
 #2 (id=1077539)  : Apply Aura (6) | Dummy (4)
                    Base Value: -400 | Scaled Value: -400 | Target: Self (1)
                    Modified By: Evoker Devastation 12.1 Class Set 4pc (1296640 effect#2)
-Description      : Disintegrate reduces the remaining cooldown of your empower spells by ${$s1/-1000}.2 sec each time it deals damage.
-
+Description      : Disintegrate reduces the remaining cooldown of your empower spells by ${$s1/-1000}.2 sec each time it deals damage.
+
 Pyre reduces the remaining cooldown of your empower spells by ${$s2/-1000}.2 sec per enemy struck, up to $<pyreCap> sec.
 Variables        : $pyreCap=${($s2/-1000)*5}.1
 
@@ -4687,8 +4689,8 @@ Effects          :
                    Base Value: 5000 | Scaled Value: 5000 | Target: Self (1)
 #2 (id=1160688)  : Apply Aura (6) | Dummy (4)
                    Base Value: 25 | Scaled Value: 25 | Target: Self (1)
-Description      : Casting an empower spell extends the duration of Dragonrage by ${$s1/1000} sec.
-
+Description      : Casting an empower spell extends the duration of Dragonrage by ${$s1/1000} sec.
+
 Each time this occurs during Dragonrage, its effectiveness is reduced by $s2%.
 
 Name             : Burnout (id=375801) [Spell Family (224), Passive] 
@@ -4975,8 +4977,8 @@ Attributes       : Passive (6), Not In Spellbook (143), Do Not Log on Learn (355
 Effects          :
 #1 (id=1004315)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : During Deep Breath and Dragonrage you gain the maximum benefit of Mastery: Giantkiller regardless of targets' health.
-
+Description      : During Deep Breath and Dragonrage you gain the maximum benefit of Mastery: Giantkiller regardless of targets' health.
+
 Unbound Flame always gains the maximum benefit.
 
 Name             : Attuned to the Dream (id=376930) [Spell Family (224), Passive] 
@@ -5488,24 +5490,24 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #2 (id=1013561)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : $@spelldesc357208
-
+Description      : $@spelldesc357208
+
 |cFFFFFFFFIV:|r Deals $<dmIV> damage instantly and $<doIV> over $<duIV> sec.
-Variables        : $bD=$?s375510[${$375510s1}][${0}]
-$bF=$?s375510[${$375510s1/2}][${0}]
-$bE=$?s1264321[${$1264321s1}][${0}]
-$dE=$?s1264321[${$1264321s1/2}][${0}]
-$dmI=${$357209s1}
-$doI=${$357209o2*(10+$<bF>+$<dE>)}
-$duI=${20+$<bD>+$<bE>}
-$dmII=${$357209s1+($357209o2*3)}
-$doII=${$357209o2*(7+$<bF>+$<dE>)}
-$duII=${14+$<bD>+$<bE>}
-$dmIII=${$357209s1+($357209o2*6)}
-$doIII=${$357209o2*(4+$<bF>+$<dE>)}
-$duIII=${8+$<bD>+$<bE>}
-$dmIV=${$357209s1+($357209o2*9)}
-$doIV=${$357209o2*(1+$<bF>+$<dE>)}
+Variables        : $bD=$?s375510[${$375510s1}][${0}]
+$bF=$?s375510[${$375510s1/2}][${0}]
+$bE=$?s1264321[${$1264321s1}][${0}]
+$dE=$?s1264321[${$1264321s1/2}][${0}]
+$dmI=${$357209s1}
+$doI=${$357209o2*(10+$<bF>+$<dE>)}
+$duI=${20+$<bD>+$<bE>}
+$dmII=${$357209s1+($357209o2*3)}
+$doII=${$357209o2*(7+$<bF>+$<dE>)}
+$duII=${14+$<bD>+$<bE>}
+$dmIII=${$357209s1+($357209o2*6)}
+$doIII=${$357209o2*(4+$<bF>+$<dE>)}
+$duIII=${8+$<bD>+$<bE>}
+$dmIV=${$357209s1+($357209o2*9)}
+$doIV=${$357209o2*(1+$<bF>+$<dE>)}
 $duIV=${2+$<bD>+$<bE>}
 
 Name             : Tempest Barrier (id=382289) [Spell Family (3), Passive, Hidden] 
@@ -5561,14 +5563,14 @@ Effects          :
                    Base Value: 25 | Scaled Value: 25 | Target: Targeted Enemy (6)
 #2 (id=1013724)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
-Description      : Focus your energies to release a salvo of pure magic, dealing $<dmg> Spellfrost damage to an enemy. Damages additional enemies within $s1 yds when empowered.
-
-|cFFFFFFFFI:|r   Damages $?s375757[2 enemies][1 enemy].
-
-|cFFFFFFFFII:|r  Damages $?s375757[4 enemies][2 enemies].
-
-|cFFFFFFFFIII:|r Damages $?s375757[6 enemies][3 enemies].
-
+Description      : Focus your energies to release a salvo of pure magic, dealing $<dmg> Spellfrost damage to an enemy. Damages additional enemies within $s1 yds when empowered.
+
+|cFFFFFFFFI:|r   Damages $?s375757[2 enemies][1 enemy].
+
+|cFFFFFFFFII:|r  Damages $?s375757[4 enemies][2 enemies].
+
+|cFFFFFFFFIII:|r Damages $?s375757[6 enemies][3 enemies].
+
 |cFFFFFFFFIV:|r Damages $?s375757[8 enemies][4 enemies].
 Variables        : $dmg=${$359077s2}
 
@@ -5600,23 +5602,23 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #4 (id=1237472)  : Apply Aura (6) | Creature Immunities (147)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 1808 | Target: Self (1)
-Description      : $@spelldesc355936
-
+Description      : $@spelldesc355936
+
 |cFFFFFFFFIV:|r Heals ${$355941s3+$355941s1*6} instantly and ${$355941s1*$<sFourTick>} over $<sFourDur> sec.
-Variables        : $deepExDur=$?s1264321[${$1264321s2/1000}][${0}]
-$deepExTicks=$?s1264321[${$1264321s2/2000}][${0}]
-$sOneHeal=${2*$355941s1}
-$sTwoHeal=${2.25*$355941s1}
-$sThreeHeal=${2.5*$355941s1}
-$sFourHeal=${2.75*$355941s1}
-$sOneTick=${8+$<deepExTicks>}
-$sTwoTick=${6+$<deepExTicks>}
-$sThreeTick=${4+$<deepExTicks>}
-$sFourTick=${2+$<deepExTicks>}
-$sOneDur=${16+$<deepExDur>}
-$sTwoDur=${12+$<deepExDur>}
-$sThreeDur=${8+$<deepExDur>}
-$sFourDur=${4+$<deepExDur>}
+Variables        : $deepExDur=$?s1264321[${$1264321s2/1000}][${0}]
+$deepExTicks=$?s1264321[${$1264321s2/2000}][${0}]
+$sOneHeal=${2*$355941s1}
+$sTwoHeal=${2.25*$355941s1}
+$sThreeHeal=${2.5*$355941s1}
+$sFourHeal=${2.75*$355941s1}
+$sOneTick=${8+$<deepExTicks>}
+$sTwoTick=${6+$<deepExTicks>}
+$sThreeTick=${4+$<deepExTicks>}
+$sFourTick=${2+$<deepExTicks>}
+$sOneDur=${16+$<deepExDur>}
+$sTwoDur=${12+$<deepExDur>}
+$sThreeDur=${8+$<deepExDur>}
+$sFourDur=${4+$<deepExDur>}
 
 
 Name             : Spiritbloom (desc=Green) (id=382731) [Spell Family (224)] 
@@ -5641,14 +5643,14 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Ally (21)
 #2 (id=1014218)  : Dummy (3) | Attributes: Don't Fail Spell On Targeting Failure (20)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Ally (21)
-Description      : Divert spiritual energy, healing an ally for $367230s1. Jumps to injured allies within $<range> yards when empowered.
-
-|cFFFFFFFFI:|r   Heals one ally.
-
-|cFFFFFFFFII:|r  Heals a second ally.
-
-|cFFFFFFFFIII:|r Heals a third ally.
-
+Description      : Divert spiritual energy, healing an ally for $367230s1. Jumps to injured allies within $<range> yards when empowered.
+
+|cFFFFFFFFI:|r   Heals one ally.
+
+|cFFFFFFFFII:|r  Heals a second ally.
+
+|cFFFFFFFFIII:|r Heals a third ally.
+
 |cFFFFFFFFIV:|r Heals a fourth ally.
 Variables        : $range=${30}
 
@@ -5830,8 +5832,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 6 | Target: Self (1)
 #2 (id=1021785)  : Apply Aura (6) | Modify Versatility% (471)
                    Base Value: 10 | Scaled Value: 10 | Target: Self (1)
-Description      : Call upon the Covenants of the Shadowlands to aid you, restoring $s1 health and increasing your Versatility by $s2% for $d.
-
+Description      : Call upon the Covenants of the Shadowlands to aid you, restoring $s1 health and increasing your Versatility by $s2% for $d.
+
 |cFFFFFFFFPassive:|r The Covenants have granted you a portion of their power, increasing your damage and healing by ${$387169s1}.1%.
 Tooltip          : Versatility increased by $w2%.
 
@@ -5950,7 +5952,8 @@ Triggered By     : Recall (371838)
 Attributes       : Aura Points On Client (268), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=1022559)  : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 189085 | Misc Value 2: 5338 | Target: at Self (18)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 189085 | Summon Properties ID: 5338 | Control Type: Guardian (1) | Slot: None (0) | Target: at Self (18)
+                   Summon Flags: Join Summoners Spawn Group (9), Don't Snap Sessile To Ground (20), Despawn When Teleporting Out Of Range (26)
 #2 (id=1022560)  : Apply Aura (6) | Override Action Spell (Misc w/ Base) (332)
                    Base Value: 371838 | Scaled Value: 371838 | Misc Value 2: 1 | Target: Self (1)
                    Affected Spells: Dream Flight (359816)
@@ -6082,8 +6085,8 @@ Effects          :
                    Base Value: 30 | Scaled Value: 30 | Radius: 50000 yards | Target: Raid in Area (56)
 #2 (id=1027170)  : Apply Aura (6) | Scale% (Stacking) (61)
                    Base Value: 30 | Scaled Value: 30 | Radius: 50000 yards | Target: Raid in Area (56)
-Description      : Increases haste by $s1% for all party and raid members for $d.
-
+Description      : Increases haste by $s1% for all party and raid members for $d.
+
 Allies receiving this effect will become Exhausted and unable to benefit from Fury of the Aspects or similar effects again for $57723d.
 Tooltip          : Haste increased by $w1%.
 
@@ -6189,7 +6192,7 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | PvP Coefficient: 0.5 | Misc Value: 7 | Target: Self (1)
                    Affected Spells: Fire Breath (357209), Eternity Surge (359077), Full Belly (377087), Fire Breath (444249)
                    Family Flags: 18, 35
-Description      : Empower spells have a $s1% increased chance to critically strike and also increase your critical strike chance by $394402s1% for $394402d.
+Description      : Empower spells have a $s1% increased chance to critically strike and also increase your critical strike chance by $394402s1% for $394402d.
 
 
 Name             : Evoker Devastation Class Set 4pc (id=393643) [Spell Family (224), Passive, Hidden] 
@@ -6346,14 +6349,14 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 1 | Radius: 0 - 500 yards | Target: at Self (18) -> At Ally in Area (31)
 #3 (id=1248097)  : Dummy (3)
                    Base Value: 2 | Scaled Value: 2
-Description      : Increase all damage dealing allies' primary stat by $<amount>% of your own and increase your own damage by $395296s1% for $d.
-
-Ebon Might will split its effect when applied to more than $s3 other allies.
-
+Description      : Increase all damage dealing allies' primary stat by $<amount>% of your own and increase your own damage by $395296s1% for $d.
+
+Ebon Might will split its effect when applied to more than $s3 other allies.
+
 Eruption, $?s403631[Breath of Eons][Deep Breath], and your empower spells extend the duration of these effects.
 Tooltip          : $pri increased by $w2.
-Variables        : $stat=${$INT*($s1/100)}
-$classset=$?s414878[${$414878s1)}][${0}]
+Variables        : $stat=${$INT*($s1/100)}
+$classset=$?s414878[${$414878s1)}][${0}]
 $amount=${$s1+$<classset>}.1
 
 Name             : Sands of Time (id=395153) [Spell Family (224), Passive] 
@@ -6376,12 +6379,12 @@ Effects          :
                    Base Value: 5000 | Scaled Value: 5000 | Target: Self (1)
 #4 (id=1084165)  : Apply Aura (6) | Dummy (4)
                    Base Value: 50 | Scaled Value: 50 | Target: Self (1)
-Description      : $@spellname395160 $?s414969[or $@spellname355913 ][]increases the duration of your active Ebon Might effects by ${$s1/1000} sec.
-
-Your empower spells increase the duration of your active Ebon Might effects by ${$s2/1000} sec.
-
-$?s403631[$@spellname403631][$@spellname357210] increases the duration of your active Ebon Might effects by ${$s3/1000} sec.
-
+Description      : $@spellname395160 $?s414969[or $@spellname355913 ][]increases the duration of your active Ebon Might effects by ${$s1/1000} sec.
+
+Your empower spells increase the duration of your active Ebon Might effects by ${$s2/1000} sec.
+
+$?s403631[$@spellname403631][$@spellname357210] increases the duration of your active Ebon Might effects by ${$s3/1000} sec.
+
 This effect can critically strike, increasing the duration of Ebon Might by an additional $s4%.
 
 Name             : Eruption (desc=Black) (id=395160) [Spell Family (224)] 
@@ -6403,8 +6406,8 @@ Attributes       : Spellcast Override In Spellbook (310), Allow Class Ability Pr
 Effects          :
 #1 (id=1035409)  : School Damage (2): firestorm | Attributes: Always AOE Line of Sight (5)
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 3.22 | PvP Coefficient: 1.4375 | Radius: 0 - 8 yards | Target: At Enemy (53) -> at Enemy in Area (16)
-Description      : Cause a violent eruption beneath an enemy's feet, dealing $s1 Volcanic damage split between them and nearby enemies.$?s395153[
-
+Description      : Cause a violent eruption beneath an enemy's feet, dealing $s1 Volcanic damage split between them and nearby enemies.$?s395153[
+
 Increases the duration of your active Ebon Might effects by ${$395153s1/1000}.1 sec.][]
 
 Name             : Ebon Might (desc=Black) (id=395296) [Spell Family (224)] 
@@ -6451,7 +6454,7 @@ Effects          :
 #7 (id=1282558)  : Apply Aura (6) | Periodic Dummy (226): every 1 seconds
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc395152
-Tooltip          : Your Ebon Might is active on allies.
+Tooltip          : Your Ebon Might is active on allies.
 Your damage done is increased by $w1%.
 
 Name             : Close as Clutchmates (id=396043) [Spell Family (224), Passive, Hidden] 
@@ -6586,20 +6589,20 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
 #2 (id=1037391)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
-Description      : Gather earthen power beneath your enemy's feet and send them hurtling upwards, dealing $396288s2 Volcanic damage to the target and nearby enemies.$?s395153[
-
-Increases the duration of your active Ebon Might effects by ${$395153s2/1000} sec.][]
-
-Empowering expands the area of effect.
-
-|cFFFFFFFFI:|r   $<radiusI> yd radius.
-
-|cFFFFFFFFII:|r  $<radiusII> yd radius.
-
+Description      : Gather earthen power beneath your enemy's feet and send them hurtling upwards, dealing $396288s2 Volcanic damage to the target and nearby enemies.$?s395153[
+
+Increases the duration of your active Ebon Might effects by ${$395153s2/1000} sec.][]
+
+Empowering expands the area of effect.
+
+|cFFFFFFFFI:|r   $<radiusI> yd radius.
+
+|cFFFFFFFFII:|r  $<radiusII> yd radius.
+
 |cFFFFFFFFIII:|r $<radiusIII> yd radius.
-Variables        : $radiusI=${3}
-$radiusII=${6}
-$radiusIII=${9}
+Variables        : $radiusI=${3}
+$radiusII=${6}
+$radiusIII=${9}
 $radiusIV=${12}
 
 Name             : Upheaval (desc=Black) (id=396288) [Spell Family (224)] 
@@ -6730,10 +6733,10 @@ Effects          :
                    Base Value: 3 | Scaled Value: 3 | Target: Self (1)
 #2 (id=1050164)  : Apply Aura (6) | Dummy (4)
                    Base Value: 4 | Scaled Value: 4 | Target: Self (1)
-Description      : Learn to attune yourself to the essence of the Black or Bronze Dragonflights:
-
-$@spellicon403264$@spellname403264: You and your $s2 nearest allies have $403264s1% increased maximum health.
-
+Description      : Learn to attune yourself to the essence of the Black or Bronze Dragonflights:
+
+$@spellicon403264$@spellname403264: You and your $s2 nearest allies have $403264s1% increased maximum health.
+
 $@spellicon403265$@spellname403265:You and your $s2 nearest allies have $403265s1% increased movement speed.
 
 Name             : Black Attunement (desc=Black) (id=403264) [Spell Family (224)] 
@@ -6860,13 +6863,13 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #6 (id=1153733)  : Apply Aura (6) | Resist Forced Movement% (485)
                    Base Value: -100 | Scaled Value: -100 | Target: Self (1)
-Description      : Fly to the targeted location, exposing a $@spellname409560 on enemies in your path for $409560d$?s395153[ and granting Ebon Might for ${$395153s3/1000} sec.][.]
-
-Removes roots and grants immunity to movement impairing and loss of control effects while flying.
-
-$@spellicon409560 $@spellname409560
-$409560s1% of damage dealt by allies affected by Ebon Might is copied as additional Arcane damage to enemies after $409560d.
-
+Description      : Fly to the targeted location, exposing a $@spellname409560 on enemies in your path for $409560d$?s395153[ and granting Ebon Might for ${$395153s3/1000} sec.][.]
+
+Removes roots and grants immunity to movement impairing and loss of control effects while flying.
+
+$@spellicon409560 $@spellname409560
+$409560s1% of damage dealt by allies affected by Ebon Might is copied as additional Arcane damage to enemies after $409560d.
+
 Damage is reduced if Ebon Might affects more than $395152s3 other allies.
 Tooltip          : Exposing Temporal Wounds on enemies in your path. Immune to crowd control.
 Variables        : $emDur=${5}
@@ -6947,7 +6950,8 @@ Triggered By     : Recall (371838)
 Attributes       : Aura Points On Client (268), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=1050909)  : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 189085 | Misc Value 2: 5338 | Target: at Self (18)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 189085 | Summon Properties ID: 5338 | Control Type: Guardian (1) | Slot: None (0) | Target: at Self (18)
+                   Summon Flags: Join Summoners Spawn Group (9), Don't Snap Sessile To Ground (20), Despawn When Teleporting Out Of Range (26)
 #2 (id=1050910)  : Apply Aura (6) | Override Action Spell (Misc w/ Base) (332)
                    Base Value: 371838 | Scaled Value: 371838 | Misc Value 2: 1 | Target: Self (1)
                    Affected Spells: Deep Breath (357210), Breath of Eons (403631), Deep Breath (433874), Breath of Eons (442204), Deep Breath (1236943)
@@ -6968,10 +6972,10 @@ Effects          :
 #1 (id=1051607)  : Apply Aura (6) | Absorb Overkill Damage From School (316)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 0x7f | Misc Value 2: 30 | Target: Self (1)
                    Affected School(s): All
-Description      : Fatal attacks are diverted into a nearby timeline, preventing the damage, and your death, in this one.
-
-The release of temporal energy restores ${$404381o1*(1+$404381s2/100)} health to you, and $404381o1 to ${$404381i-1} nearby allies, over $404381d. Healing starts high and declines over the duration.
-
+Description      : Fatal attacks are diverted into a nearby timeline, preventing the damage, and your death, in this one.
+
+The release of temporal energy restores ${$404381o1*(1+$404381s2/100)} health to you, and $404381o1 to ${$404381i-1} nearby allies, over $404381d. Healing starts high and declines over the duration.
+
 May only occur once every $404369d.
 
 Name             : Defy Fate (id=404196) [Spell Family (224), Hidden] 
@@ -6986,7 +6990,8 @@ Labels           : 16: Class Spells
 Attributes       : Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Allow While Mounted (24), Allow While Sitting (27), Allow While Stealthed (37), No Threat (42), Allow While Invisible (78), Not an Action (92), Allow Cast While Casting (135), Allow While Stunned (163), Allow While Fleeing (177), Allow While Confused (178), Not an Attack (194), Allow While Charmed (261), Allow While Banished Aura State (299), Allow Cast While Channeling (308), Allow While Stunned By Horror Mechanic (342), Allow While Stunned by Stun Mechanic (378), Allow Class Ability Procs (416), Allow While Feared By Fear Mechanic (417)
 Effects          :
 #1 (id=1051610)  : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 202849 | Misc Value 2: 5338 | Target: at Self (18)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 202849 | Summon Properties ID: 5338 | Control Type: Guardian (1) | Slot: None (0) | Target: at Self (18)
+                   Summon Flags: Join Summoners Spawn Group (9), Don't Snap Sessile To Ground (20), Despawn When Teleporting Out Of Range (26)
 Description      : $@spelldesc404195
 
 Name             : Empty Hourglass (id=404369) [Spell Family (224)] 
@@ -7104,7 +7109,7 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1053853)  : Apply Aura (6) | Dummy (4)
                    Base Value: 18 | Scaled Value: 18 | PvP Coefficient: 0.5 | Target: Self (1)
-Description      : Disintegrate and Pyre pierce enemies with Obsidian Shards, dealing $s1% of damage done as Volcanic damage over $409776d. 
+Description      : Disintegrate and Pyre pierce enemies with Obsidian Shards, dealing $s1% of damage done as Volcanic damage over $409776d. 
 
 
 Name             : Evoker Devastation 10.1 Class Set 4pc (id=405519) [Spell Family (224), Passive, Hidden] 
@@ -7153,7 +7158,7 @@ Effects          :
                    Base Value: 15 | Scaled Value: 15 | PvP Coefficient: 0.5 | Target: Self (1)
                    Affected Spells: Dream Breath (355941), Dream Breath (376788)
                    Family Flags: 21
-Description      : Spiritbloom applies a heal over time effect for $s1% of healing done over $409895d. Dream Breath's healing is increased by $s2%.
+Description      : Spiritbloom applies a heal over time effect for $s1% of healing done over $409895d. Dream Breath's healing is increased by $s2%.
 
 
 Name             : Evoker Preservation 10.1 Class Set 4pc (id=405522) [Spell Family (224), Passive, Hidden] 
@@ -7262,8 +7267,8 @@ Effects          :
 #4 (id=1357546)  : Apply Aura (6) | Apply Percent Modifier w/ Label (218): Spell Tick Time (19)
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 0.5 | Misc Value: 19 | Misc Value 2: 7276 (Label) | Target: Self (1)
                    Affected Spells (Label): Temporal Burst (431698), Temporality (431872)
-Description      : Casting an empower spell grants Shifting Sands to $s3 $Lally:allies;, preferring damage dealers, increasing their Versatility by ${$413984s1}.1% for $413984d.
-
+Description      : Casting an empower spell grants Shifting Sands to $s3 $Lally:allies;, preferring damage dealers, increasing their Versatility by ${$413984s1}.1% for $413984d.
+
 The durations of Shifting Sands, Breath of Eons, and your other helpful auras are increased by ${$s2}.1%.
 
 Name             : Ricocheting Pyroclast (id=406659) [Spell Family (224), Passive] 
@@ -7332,8 +7337,8 @@ Effects          :
 #11 (id=1174498) : Apply Aura (6) | Apply Percent Modifier w/ Label (218): Spell Radius (6)
                    Base Value: 100 | Scaled Value: 100 | Misc Value: 6 | Misc Value 2: 2706 (Label) | Target: Self (1)
                    Affected Spells (Label): Divine Hymn (64844), Stampeding Roar (77764), Light of Dawn (85222), Stampeding Roar (106898), Revival (115310), Tranquility (157982), Flourish (197721), Tyr's Deliverance (200653), Cosmic Ripple (243241), Dream Breath (355941), Fire Breath (357209), Rewind (363534), Oppressing Roar (372048), Time Spiral (374968), Ancient Teachings (388024), Ancient Teachings (388025), Restoral (388615), Fire Breath (444249), Tranquility (1236573)
-Description      : Evoke a paradox for you and a friendly healer, allowing casting while moving and increasing the range of most spells by $s4% for $d.
-
+Description      : Evoke a paradox for you and a friendly healer, allowing casting while moving and increasing the range of most spells by $s4% for $d.
+
 Affects the nearest healer within $407497A1 yds, if you do not have a healer targeted.
 Tooltip          : Able to cast spells while moving and spell range increased by $s4%.
 
@@ -7482,8 +7487,8 @@ Effects          :
                    Base Value: 50 | Scaled Value: 50 | PvP Coefficient: 0.6 | Misc Value: 3 | Radius: 30 yards | Target: Enemies in Cone to Targeted Enemy (104)
 #19 (id=1070143) : Apply Aura (6) | Modify Mechanic Duration% (Stacking) (232)
                    Base Value: 50 | Scaled Value: 50 | PvP Coefficient: 0.6 | Misc Value: 26 | Radius: 30 yards | Target: Enemies in Cone to Targeted Enemy (104)
-Description      : Let out a bone-shaking roar at enemies in a cone in front of you, increasing the duration of crowd controls that affect them by $s2% in the next $d.
-
+Description      : Let out a bone-shaking roar at enemies in a cone in front of you, increasing the duration of crowd controls that affect them by $s2% in the next $d.
+
 Removes $s1 Enrage effect from each enemy.
 Tooltip          : The duration of incoming crowd control effects are increased by $s2%.
 
@@ -7503,10 +7508,10 @@ Effects          :
                    Base Value: 2 | Scaled Value: 2 | Target: Self (1)
 #2 (id=1073926)  : Apply Aura (6) | Dummy (4)
                    Base Value: 15 | Scaled Value: 15 | Target: Self (1)
-Description      : Obsidian Scales activates Black Attunement, and amplifies it to increase maximum health by $<blacktotal>% for $407254d.
-
+Description      : Obsidian Scales activates Black Attunement, and amplifies it to increase maximum health by $<blacktotal>% for $407254d.
+
 Hover activates Bronze Attunement, and amplifies it to increase movement speed by $<bronzetotal>% for $407244d.
-Variables        : $blacktotal=${$s1+2}.1
+Variables        : $blacktotal=${$s1+2}.1
 $bronzetotal=${$s2+10}
 
 Name             : Bronze Aspect's Favor (id=407244) [Spell Family (224)] 
@@ -7715,12 +7720,12 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
 #2 (id=1072016)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
-Description      : $@spelldesc396286
-
+Description      : $@spelldesc396286
+
 |cFFFFFFFFIV:|r $<radiusIV> yd radius.
-Variables        : $radiusI=${3}
-$radiusII=${6}
-$radiusIII=${9}
+Variables        : $radiusI=${3}
+$radiusII=${6}
+$radiusIII=${9}
 $radiusIV=${12}
 
 Name             : Chaotic Dragonrage (id=408127) [Spell Family (224)] 
@@ -7759,8 +7764,8 @@ Attributes       : Is Ability (4), Exclude Caster (51), No Aura Icon (60), Allow
 Effects          :
 #1 (id=1072219)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Raid Member (57)
-Description      : Conjure a pair of Weyrnstones, one for your target ally and one for yourself. Only one ally may bear your Weyrnstone at a time.
-
+Description      : Conjure a pair of Weyrnstones, one for your target ally and one for yourself. Only one ally may bear your Weyrnstone at a time.
+
 A Weyrnstone can be activated by the bearer to transport them to the other Weyrnstone's location, if they are within 100 yds.
 
 Name             : Ignition Rush (id=408775) [Spell Family (224), Passive] 
@@ -7844,8 +7849,8 @@ Effects          :
                    Modified By: Nozdormu Adept (431715 effect#4)
 #2 (id=1080811)  : Dummy (3) | Attributes: Don't Fail Spell On Targeting Failure (20)
                    Base Value: 25 | Scaled Value: 25 | Target: Targeted Ally (21)
-Description      : Grant an ally the gift of foresight, increasing their critical strike chance by $s1% $?s412774[and occasionally copying their damage and healing spells at $412774s1% power ][]for $410089d.
-
+Description      : Grant an ally the gift of foresight, increasing their critical strike chance by $s1% $?s412774[and occasionally copying their damage and healing spells at $412774s1% power ][]for $410089d.
+
 Affects the nearest ally within $s2 yds, preferring damage dealers with their cooldowns active, if you do not have an ally targeted.
 
 Name             : Reactive Hide (id=409329) [Spell Family (224), Passive] 
@@ -8160,8 +8165,8 @@ Effects          :
 #3 (id=1098112)  : Dummy (3)
                    Base Value: 10 | Scaled Value: 10
 Description      : $@spelldesc409311
-Tooltip          : $?$W1>0[$@auracaster is increasing your critical strike chance by $w1%.][]$?e0&e1[
-
+Tooltip          : $?$W1>0[$@auracaster is increasing your critical strike chance by $w1%.][]$?e0&e1[
+
 ][]$?e1[Your abilities have a chance to echo $412774s1% of their damage and healing.][]
 
 Name             : Perilous Fate (id=410253) [Spell Family (224), Passive] 
@@ -8228,8 +8233,8 @@ Effects          :
 #1 (id=1075747)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Fire Breath grants the inferno's blessing for $410263d to you and a nearby ally, giving their damaging attacks and spells a high chance to deal an additional $<dmg> Fire damage.
-Variables        : $coeff=${2.69}
-$meTalent=$?s1291457[${1+($1291457s1/100)}][${1}]
+Variables        : $coeff=${2.69}
+$meTalent=$?s1291457[${1+($1291457s1/100)}][${1}]
 $dmg=${$INT*$<coeff>*$<meTalent>*(1+$@versadmg)*$pctD}
 
 Name             : Inferno's Blessing (id=410263) [Spell Family (224)] 
@@ -8640,7 +8645,7 @@ Attributes       : Do Not Display (Spellbook, Aura Icon, Combat Log) (7), No Imm
 Effects          :
 #1 (id=1077761)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
-Description      : $@spelldesc369846
+Description      : $@spelldesc369846
 
 
 Name             : Accretion (id=411932) [Spell Family (224)] 
@@ -8691,8 +8696,8 @@ Aura Interrupt   : Change Specialization (38)
 Effects          :
 #1 (id=1080324)  : Apply Aura (6) | Threat (10)
                    Base Value: -30 | Scaled Value: -30 | Misc Value: 127 | Target: Targeted Raid Member (57)
-Description      : Enchant an ally to appear out of sync with the normal flow of time, reducing threat they generate by $s1% for $d. Less effective on tank-specialized allies. 
-
+Description      : Enchant an ally to appear out of sync with the normal flow of time, reducing threat they generate by $s1% for $d. Less effective on tank-specialized allies. 
+
 May only be placed on one target at a time.
 Tooltip          : Threat generation reduced by $w1%. Cast by $@auracaster.
 
@@ -8829,11 +8834,11 @@ Effects          :
 #2 (id=1082077)  : Apply Aura (6) | Damage Done (13)
                    Base Value: 200 | Scaled Value: 200 | Misc Value: 0xc | Radius: 0 - 100 yards | Target: at Self (18) -> At Ally in Area (31)
                    Affected School(s): Fire, Nature
-Description      : $@spelldesc395152
+Description      : $@spelldesc395152
 
 Tooltip          : $pri increased by $s2.
-Variables        : $stat=${$INT*($s1/100)}
-$classset=$?s414878[${$414878s1)}][${0}]
+Variables        : $stat=${$INT*($s1/100)}
+$classset=$?s414878[${$414878s1)}][${0}]
 $amount=${$s1+$<classset>}.1
 
 Name             : Fate Mirror (desc=Bronze) (id=413786) [Spell Family (224)] 
@@ -8951,8 +8956,8 @@ Effects          :
 #2 (id=1083322)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc410352
-Tooltip          : $w1 stretched damage is being dealt every $413924t1 sec.
-
+Tooltip          : $w1 stretched damage is being dealt every $413924t1 sec.
+
 Damage Remaining: $w2
 
 Name             : Evoker Augmentation 10.1 Class Set 2pc (id=414877) [Spell Family (224), Passive, Hidden] 
@@ -9249,11 +9254,11 @@ Effects          :
 #2 (id=1100058)  : Apply Aura (6) | Damage Done (13)
                    Base Value: 200 | Scaled Value: 200 | Misc Value: 0xc | Radius: 0 - 100 yards | Target: at Self (18) -> At Ally in Area (31)
                    Affected School(s): Fire, Nature
-Description      : $@spelldesc395152
+Description      : $@spelldesc395152
 
 Tooltip          : $pri increased by $s2.
-Variables        : $stat=${$INT*($s1/100)}
-$classset=$?s414878[${$414878s1)}][${0}]
+Variables        : $stat=${$INT*($s1/100)}
+$classset=$?s414878[${$414878s1)}][${0}]
 $amount=${$s1+$<classset>}.1
 
 Name             : Emerald Trance (id=424155) [Spell Family (224)] 
@@ -9344,7 +9349,7 @@ Effects          :
 #3 (id=1101167)  : Apply Aura (6) | Periodic Trigger Spell (23): Essence Burst every 5 seconds
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 359618 | Target: Self (1)
 Description      : $@spelldesc422871
-Tooltip          : Damage done increased by ${$w1}.1%.
+Tooltip          : Damage done increased by ${$w1}.1%.
 Gaining Essence Burst every $t3 sec.
 
 Name             : Eruption (desc=Black) (id=424428) [Spell Family (224)] 
@@ -9420,7 +9425,7 @@ Effects          :
 #1 (id=1113664)  : Leap (29)
                    Base Value: 0 | Scaled Value: 0 | Radius: 0 - 20 yards | Target: Self (1) -> in Area of Movement Direction (137)
 Description      : $@spelldesc429460
-Variables        : $flight=$?a375517[${$375517s1/1000}][${0}]
+Variables        : $flight=$?a375517[${$375517s1/1000}][${0}]
 $dura=$?a406380[${6*(1+$406380s2/100)+$<flight>}.1][${6+$<flight>}]
 
 Name             : Warp (desc=Bronze) (id=429460) 
@@ -9439,7 +9444,7 @@ Effects          :
 #2 (id=1284555)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc358267
-Variables        : $flight=$?a375517[${$375517s1/1000}][${0}]
+Variables        : $flight=$?a375517[${$375517s1/1000}][${0}]
 $dura=$?a406380[${6*(1+$406380s2/100)+$<flight>}.1][${6+$<flight>}]
 
 Name             : Warp (desc=Bronze) (id=429483) [Spell Family (224), Passive] 
@@ -9455,10 +9460,10 @@ Effects          :
 #1 (id=1113740)  : Apply Aura (6) | Modify Recharge Time (Category) (453)
                    Base Value: -5000 | Scaled Value: -5000 | Misc Value: 1948 (Category) | Target: Self (1)
                    Affected Spells (Category): Hover (358267), Spatial Paradox (406732)
-Description      : Hover now causes you to briefly warp out of existence and appear at your destination. Hover's cooldown is also reduced by ${$s1/-1000} sec.
-
+Description      : Hover now causes you to briefly warp out of existence and appear at your destination. Hover's cooldown is also reduced by ${$s1/-1000} sec.
+
 Hover continues to allow Evoker spells to be cast while moving.
-Variables        : $flight=$?a375517[${$375517s1/1000}][${0}]
+Variables        : $flight=$?a375517[${$375517s1/1000}][${0}]
 $dura=$?a406380[${6*(1+$406380s2/100)+$<flight>}.1][${6+$<flight>}]
 
 Name             : Living Flame (desc=Red) (id=430806) 
@@ -9562,21 +9567,21 @@ Effects          :
 #1 (id=1118752)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc357208
-Variables        : $bD=$?s375510[${$375510s1}][${0}]
-$bF=$?s375510[${$375510s1/2}][${0}]
-$bE=$?s1264321[${$1264321s1}][${0}]
-$dE=$?s1264321[${$1264321s1/2}][${0}]
-$dmI=${$357209s1}
-$doI=${$357209o2*(10+$<bF>+$<dE>)}
-$duI=${20+$<bD>+$<bE>}
-$dmII=${$357209s1+($357209o2*3)}
-$doII=${$357209o2*(7+$<bF>+$<dE>)}
-$duII=${14+$<bD>+$<bE>}
-$dmIII=${$357209s1+($357209o2*6)}
-$doIII=${$357209o2*(4+$<bF>+$<dE>)}
-$duIII=${8+$<bD>+$<bE>}
-$dmIV=${$357209s1+($357209o2*9)}
-$doIV=${$357209o2*(1+$<bF>+$<dE>)}
+Variables        : $bD=$?s375510[${$375510s1}][${0}]
+$bF=$?s375510[${$375510s1/2}][${0}]
+$bE=$?s1264321[${$1264321s1}][${0}]
+$dE=$?s1264321[${$1264321s1/2}][${0}]
+$dmI=${$357209s1}
+$doI=${$357209o2*(10+$<bF>+$<dE>)}
+$duI=${20+$<bD>+$<bE>}
+$dmII=${$357209s1+($357209o2*3)}
+$doII=${$357209o2*(7+$<bF>+$<dE>)}
+$duII=${14+$<bD>+$<bE>}
+$dmIII=${$357209s1+($357209o2*6)}
+$doIII=${$357209o2*(4+$<bF>+$<dE>)}
+$duIII=${8+$<bD>+$<bE>}
+$dmIV=${$357209s1+($357209o2*9)}
+$doIV=${$357209o2*(1+$<bF>+$<dE>)}
 $duIV=${2+$<bD>+$<bE>}
 
 Name             : Eternity Surge (desc=Blue) (id=431192) 
@@ -9618,7 +9623,7 @@ Effects          :
                    Affected Spells: Living Flame (361469), Chrono Flames (431443)
                    Family Flags: 52
 Description      : Living Flame is enhanced with Bronze magic, repeating $?c2[$s1%][$s3%] of the damage or healing you dealt to the target in the last $s2 sec as Arcane, up to $?s1260647[$<cap2>][$<cap>].
-Variables        : $cap=${($SP*2.5)*(1+$@versadmg)}
+Variables        : $cap=${($SP*2.5)*(1+$@versadmg)}
 $cap2=${($SP*3.5)*(1+$@versadmg)}
 
 Name             : Chrono Flames (desc=Bronze) (id=431443) [Spell Family (224)] 
@@ -9643,11 +9648,11 @@ Attributes       : Not Shapeshifted (16), No Threat (42), Heal Prediction (280),
 Effects          :
 #1 (id=1119239)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Current Target (25)
-Description      : Twist Chrono Flames toward your target, $?c2[healing an ally for $361509s1 or dealing $361500s1 Fire damage to an enemy.][dealing $361500s1 Fire damage to an enemy or healing an ally for $361509s1.]
-
-Bronze magic repeats $?c2[$431442s1%][$431442s3%] of the damage or healing you dealt to the target in the last $431442s2 sec as Arcane, up to $<cap>.
+Description      : Twist Chrono Flames toward your target, $?c2[healing an ally for $361509s1 or dealing $361500s1 Fire damage to an enemy.][dealing $361500s1 Fire damage to an enemy or healing an ally for $361509s1.]
 
-Variables        : $cap=${($SP*2.5)*(1+$@versadmg)}
+Bronze magic repeats $?c2[$431442s1%][$431442s3%] of the damage or healing you dealt to the target in the last $431442s2 sec as Arcane, up to $<cap>.
+
+Variables        : $cap=${($SP*2.5)*(1+$@versadmg)}
 $cap2=${($SP*3.5)*(1+$@versadmg)}
 
 Name             : Chrono Flame (desc=Red) (id=431483) [Spell Family (224)] 
@@ -10039,8 +10044,8 @@ Effects          :
                    Base Value: 45 | Scaled Value: 45 | Target: Self (1)
 #2 (id=1120235)  : None (0)
                    Base Value: 1 | Scaled Value: 1
-Description      : Non-defensive abilities with a $s1 second or longer cooldown grant $431991s1% Intellect for $431991d.
-
+Description      : Non-defensive abilities with a $s1 second or longer cooldown grant $431991s1% Intellect for $431991d.
+
 Essence spells extend the duration by $s2 sec.
 
 Name             : Time Convergence (desc=Bronze) (id=431991) [Spell Family (224)] 
@@ -10249,10 +10254,10 @@ Effects          :
                    Base Value: 433874 | Scaled Value: 433874 | Target: Self (1)
 #2 (id=1123471)  : None (0)
                    Base Value: 20 | Scaled Value: 20
-Description      : $?s403631[Breath of Eons][Deep Breath] can now be steered in your desired direction.
-
-In addition, $?s403631[Breath of Eons][Deep Breath] burns targets for $441172o1 Volcanic damage over $441172d.$?c1[
-
+Description      : $?s403631[Breath of Eons][Deep Breath] can now be steered in your desired direction.
+
+In addition, $?s403631[Breath of Eons][Deep Breath] burns targets for $441172o1 Volcanic damage over $441172d.$?c1[
+
 The duration of this effect is extended when Deep Breath is cast multiple times.][]
 
 Name             : Deep Breath (desc=Black) (id=433874) [Spell Family (224)] 
@@ -10302,10 +10307,10 @@ Effects          :
                    Base Value: -100 | Scaled Value: -100 | Target: Self (1)
 #12 (id=1184753) : Apply Aura (6) | Modify Min Speed% (305)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Take in a deep breath and fly forward, spewing molten cinders dealing $353759o1 Volcanic damage to enemies in your path.
-
-Removes all root effects. You are immune to movement impairing and loss of control effects while flying.$?s395153[
-
+Description      : Take in a deep breath and fly forward, spewing molten cinders dealing $353759o1 Volcanic damage to enemies in your path.
+
+Removes all root effects. You are immune to movement impairing and loss of control effects while flying.$?s395153[
+
 Increases the duration of your active Ebon Might effects by ${$395153s3/1000} sec.][]
 Tooltip          : Spewing molten cinders. Immune to crowd control.
 
@@ -10324,10 +10329,10 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Trigger Spell: 434473 | Target: Self (1)
 #2 (id=1124235)  : None (0)
                    Base Value: 20 | Scaled Value: 20
-Description      : $?c1[Mass Disintegrate][Mass Eruption] marks your primary target for destruction for the next $434473d.
-
+Description      : $?c1[Mass Disintegrate][Mass Eruption] marks your primary target for destruction for the next $434473d.
+
 You and your allies have a chance to trigger a Bombardment when attacking marked targets, dealing $<dmg> Volcanic damage split amongst all nearby enemies.
-Variables        : $MotBD=$?s441705[${1+($441705s1/100)}][${1}]
+Variables        : $MotBD=$?s441705[${1+($441705s1/100)}][${1}]
 $dmg=${$INT*4.75*(1+$@versadmg)*$pctD*$<MotBD>}
 
 Name             : Bombardments (id=434473) [Spell Family (224)] 
@@ -10380,9 +10385,9 @@ Attributes       : No Aura Icon (60), Do Not Display Range (126)
 Effects          :
 #1 (id=1127115)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : $@spelldesc358267
+Description      : $@spelldesc358267
 
-Variables        : $flight=$?a375517[${$375517s1/1000}][${0}]
+Variables        : $flight=$?a375517[${$375517s1/1000}][${0}]
 $dura=$?a406380[${6*(1+$406380s2/100)+$<flight>}.1][${6+$<flight>}]
 
 Name             : Warp (desc=Bronze) (id=436065) 
@@ -10400,9 +10405,9 @@ Effects          :
                    Base Value: 429459 | Scaled Value: 429459 | Delay: 400_ms | Trigger Spell: 429459 | Target: Self (1)
 #2 (id=1127165)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : $@spelldesc358267
+Description      : $@spelldesc358267
 
-Variables        : $flight=$?a375517[${$375517s1/1000}][${0}]
+Variables        : $flight=$?a375517[${$375517s1/1000}][${0}]
 $dura=$?a406380[${6*(1+$406380s2/100)+$<flight>}.1][${6+$<flight>}]
 
 Name             : Mass Disintegrate (desc=Blue) (id=436335) [Spell Family (224), Passive] 
@@ -10537,7 +10542,7 @@ Effects          :
 #2 (id=1132985)  : Apply Aura (6) | Modify Ranged and Melee Auto Attack Speed% (342)
                    Base Value: -50 | Scaled Value: -50 | Radius: 6 yards | Target: at Enemy in Area (16)
 Description      : $@spelldesc410253
-Tooltip          : Movement speed reduced by $w1%.
+Tooltip          : Movement speed reduced by $w1%.
 Attack speed reduced by $w2%.
 
 Name             : Aerial Bombardment (desc=Black) (id=440263) [Spell Family (224), Hidden] 
@@ -10618,8 +10623,8 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 #2 (id=1135466)  : None (0)
                    Base Value: 20 | Scaled Value: 20
-Description      : $?s403631[Breath of Eons][Deep Breath] causes enemies to take $s2% increased damage from Bombardments and Essence abilities for $441172d.$?c1[
-
+Description      : $?s403631[Breath of Eons][Deep Breath] causes enemies to take $s2% increased damage from Bombardments and Essence abilities for $441172d.$?c1[
+
 The duration of this effect is extended when Deep Breath is cast multiple times.][]
 
 Name             : Hardened Scales (desc=Black) (id=441180) [Spell Family (224), Passive] 
@@ -10914,11 +10919,11 @@ Effects          :
                    Base Value: -100 | Scaled Value: -100 | Target: Self (1)
 #12 (id=1184754) : Apply Aura (6) | Modify Min Speed% (305)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Fly forward, exposing a $@spellname409560 on enemies in your path for $409560d$?s395153[ and granting Ebon Might for ${$395153s3/1000} sec.][.]
-
-Removes roots and grants immunity to movement impairing and loss of control effects while flying.
-
-$@spellicon409560 $@spellname409560
+Description      : Fly forward, exposing a $@spellname409560 on enemies in your path for $409560d$?s395153[ and granting Ebon Might for ${$395153s3/1000} sec.][.]
+
+Removes roots and grants immunity to movement impairing and loss of control effects while flying.
+
+$@spellicon409560 $@spellname409560
 $409560s1% of damage dealt by allies affected by Ebon Might is copied as additional Arcane damage to enemies.
 Tooltip          : Exposing Temporal Wounds on enemies in your path. Immune to crowd control.
 
@@ -11102,10 +11107,10 @@ Effects          :
                    Base Value: 290 | Scaled Value: 290 | PvP Coefficient: 0.7 | Target: Self (1)
 #7 (id=1317269)  : Apply Aura (6) | Dummy (4)
                    Base Value: 115 | Scaled Value: 115 | Target: Self (1)
-Description      : $?c1[Disintegrate consumes ${$s2/1000}.1 sec of Fire Breath from enemies it damages, detonating it for $s4% of the amount consumed.
-
-Pyre consumes ${$s3/1000} sec of Fire Breath from enemies it damages, detonating it for $s7% of the amount consumed.][Verdant Embrace consumes ${$s5/1000} sec of Dream Breath from allies it heals, detonating it and healing them for $s6% of the amount consumed.
-
+Description      : $?c1[Disintegrate consumes ${$s2/1000}.1 sec of Fire Breath from enemies it damages, detonating it for $s4% of the amount consumed.
+
+Pyre consumes ${$s3/1000} sec of Fire Breath from enemies it damages, detonating it for $s7% of the amount consumed.][Verdant Embrace consumes ${$s5/1000} sec of Dream Breath from allies it heals, detonating it and healing them for $s6% of the amount consumed.
+
 Emerald Blossom and Fluttering Seedlings consume ${$s1/1000} sec of Dream Breath from allies they heal, detonating it and healing them for $s6% of the amount consumed.]
 
 Name             : Consume Flame (desc=Red) (id=444089) [Spell Family (224)] 
@@ -11808,7 +11813,8 @@ Labels           : 16: Class Spells
 Attributes       : Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Aura Points On Client (268), Allow Class Ability Procs (416), Unknown (467)
 Effects          :
 #1 (id=1187084)  : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 233557 | Misc Value 2: 5338 | Target: at Self (18)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 233557 | Summon Properties ID: 5338 | Control Type: Guardian (1) | Slot: None (0) | Target: at Self (18)
+                   Summon Flags: Join Summoners Spawn Group (9), Don't Snap Sessile To Ground (20), Despawn When Teleporting Out Of Range (26)
 #2 (id=1187089)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc371806
@@ -11856,8 +11862,8 @@ Effects          :
 #2 (id=1198575)  : Apply Aura (6) | Dummy (4)
                    Base Value: 40 | Scaled Value: 40 | Target: Targeted Ally (21)
 Description      : $@spelldesc1215549
-Tooltip          : Healing $s1 every $t sec.
-
+Tooltip          : Healing $s1 every $t sec.
+
 |cFFFFFFFFInsurance!|r is consumed to heal for $1215553s1 if brought below $s2% health.
 
 Name             : Insurance! (id=1215553) [Spell Family (224)] 
@@ -12126,8 +12132,8 @@ Attributes       : Is Ability (4), Spellbook Hidden Until Overridden (335), Allo
 Effects          :
 #1 (id=1220649)  : Dummy (3)
                    Base Value: 25 | Scaled Value: 25 | Target: Current Target (25)
-Description      : Casts damaging abilities for use in combat, rotating through them based on priority.
-
+Description      : Casts damaging abilities for use in combat, rotating through them based on priority.
+
 The global cooldown of abilities used through the Single-Button Assistant is $s1% longer.
 
 Name             : Recuperate (id=1231411) 
@@ -12195,10 +12201,10 @@ Effects          :
                    Base Value: -100 | Scaled Value: -100 | Target: Self (1)
 #7 (id=1233367)  : Apply Aura (6) | Modify Min Speed% (305)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Take in a deep breath and fly forward, spewing molten cinders dealing $353759o1 Volcanic damage to enemies in your path.
-
-Removes all root effects. You are immune to movement impairing and loss of control effects while flying.$?s395153[
-
+Description      : Take in a deep breath and fly forward, spewing molten cinders dealing $353759o1 Volcanic damage to enemies in your path.
+
+Removes all root effects. You are immune to movement impairing and loss of control effects while flying.$?s395153[
+
 Increases the duration of your active Ebon Might effects by ${$395153s3/1000} sec.][]
 Tooltip          : Spewing molten cinders. Immune to crowd control.
 
@@ -12448,7 +12454,7 @@ Effects          :
                    Base Value: 20 | Scaled Value: 20
 #3 (id=1242439)  : Dummy (3)
                    Base Value: 15 | Scaled Value: 15
-Description      : Casting Dream Flight or Stasis increases your healing over time by $1242747s1% and causes Living Flame and Reversion to have a $1242747s2% increased chance to grant Essence Burst. Lasts $?s359816[$s2][$s3] sec.
+Description      : Casting Dream Flight or Stasis increases your healing over time by $1242747s1% and causes Living Flame and Reversion to have a $1242747s2% increased chance to grant Essence Burst. Lasts $?s359816[$s2][$s3] sec.
 
 
 Name             : Inner Flame (id=1242747) [Spell Family (224)] 
@@ -12545,9 +12551,9 @@ Attributes       : Passive (6), Not In Spellbook (143), Do Not Log on Learn (355
 Effects          :
 #1 (id=1264146)  : Apply Aura (6) | Proc Trigger Spell (42): Merithra's Blessing
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1256579 | Target: Self (1)
-Description      : Essence abilities have a chance to infuse your next Reversion with the power of the Green Dragonflight, upgrading it to Merithra's Blessing:
-
-$@spellicon1256581 $@spellname1256581
+Description      : Essence abilities have a chance to infuse your next Reversion with the power of the Green Dragonflight, upgrading it to Merithra's Blessing:
+
+$@spellicon1256581 $@spellname1256581
 $@spelldesc1256581
 
 Name             : Merithra's Blessing (id=1256579) [Spell Family (224)] 
@@ -12748,7 +12754,8 @@ Labels           : 16: Class Spells
 Attributes       : Allow Class Ability Procs (416)
 Effects          :
 #1 (id=1268124)  : Summon Guardian (28)
-                   Base Value: 20 | Scaled Value: 20 | Misc Value: 253466 | Misc Value 2: 6515 | Radius: 3 yards | Target: Right in Area (80)
+                   Base Value: 20 | Scaled Value: 20 | Summon NPC ID: 253466 | Summon Properties ID: 6515 | Control Type: Guardian (1) | Slot: Unknown(-1) | Radius: 3 yards | Target: Right in Area (80)
+                   Summon Flags: Help When Summoned (1), Join Summoners Spawn Group (9), Despawn On Summoner Logout (17), Guardian Acts Like Pet (19)
 #2 (id=1268128)  : Apply Aura (6) | Dummy (4)
                    Base Value: 75 | Scaled Value: 75 | Target: Self (1)
 #3 (id=1268131)  : Apply Aura (6) | Add Percent Modifier (108): Spell Direct Amount (0)
@@ -12775,8 +12782,8 @@ Attributes       : Spellcast Override In Spellbook (310), Allow Class Ability Pr
 Effects          :
 #1 (id=1268125)  : School Damage (2): firestorm | Attributes: Always AOE Line of Sight (5)
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 2 | Radius: 0 - 8 yards | Target: At Enemy (53) -> at Enemy in Area (16)
-Description      : Cause a violent eruption beneath an enemy's feet, dealing $s1 Volcanic damage split between them and nearby enemies.$?s395153[
-
+Description      : Cause a violent eruption beneath an enemy's feet, dealing $s1 Volcanic damage split between them and nearby enemies.$?s395153[
+
 Increases the duration of your active Ebon Might effects by ${$395153s1/1000} sec.][]
 
 Name             : Duplicate (id=1259173) [Spell Family (224), Passive] 
@@ -12962,8 +12969,8 @@ Effects          :
                    Base Value: 6000 | Scaled Value: 6000 | Misc Value: 1 | Target: Self (1)
                    Affected Spells: Dream Breath (355941), Dream Breath (376788)
                    Family Flags: 21
-Description      : Fire Breath's damage over time lasts $s1 sec longer.$?c2[
-
+Description      : Fire Breath's damage over time lasts $s1 sec longer.$?c2[
+
 Dream Breath's heal over time lasts ${$s2/1000} sec longer.][]
 
 Name             : Ashes in Motion (id=1264365) [Spell Family (224), Passive] 
@@ -13135,9 +13142,9 @@ Attributes       : Passive (6), Not In Spellbook (143), Do Not Log on Learn (355
 Effects          :
 #1 (id=1277780)  : Apply Aura (6) | Dummy (4)
                    Base Value: 50 | Scaled Value: 50 | Target: Self (1)
-Description      : Eternity Surge additionally releases a Shattering Star at your target that deals $s1% more damage per empower level reached.
-
-$@spellicon1265804 $@spellname1265804
+Description      : Eternity Surge additionally releases a Shattering Star at your target that deals $s1% more damage per empower level reached.
+
+$@spellicon1265804 $@spellname1265804
 $@spelldesc1265804
 
 Name             : Shattering Star (desc=Blue) (id=1265804) [Spell Family (224)] 
@@ -13173,8 +13180,8 @@ Effects          :
                    Base Value: 35 | Scaled Value: 35 | Target: Self (1)
                    Affected Spells: Shattering Star (1265804)
                    Family Flags: 20
-Description      : Increases Shattering Star damage by $s1%.
-
+Description      : Increases Shattering Star damage by $s1%.
+
 Shattering Stars are exhaled at all of your Eternity Surge targets.
 
 Name             : Azure Sweep (id=1265867) [Spell Family (224), Passive] 
@@ -13189,9 +13196,9 @@ Attributes       : Passive (6), Not In Spellbook (143), Do Not Log on Learn (355
 Effects          :
 #1 (id=1277887)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Eternity Surge upgrades your next Azure Strike to Azure Sweep, damaging all nearby enemies and dealing $1265871s2% additional damage.
-
-$@spellicon1265872 $@spellname1265872
+Description      : Eternity Surge upgrades your next Azure Strike to Azure Sweep, damaging all nearby enemies and dealing $1265871s2% additional damage.
+
+$@spellicon1265872 $@spellname1265872
 $@spelldesc1265872
 
 Name             : Azure Sweep (id=1265871) [Spell Family (224)] 
@@ -13346,8 +13353,8 @@ Effects          :
                    Base Value: 20 | Scaled Value: 20 | PvP Coefficient: -1 | Misc Value: 22 | Target: Self (1)
                    Affected Spells: Deep Breath (353759), Melt Armor (441172)
                    Family Flags: 34
-Description      : Deep Breath deals $?a134735[$s1% reduced][$s1% increased] damage and can be cast again within $1266165d of being used.
-
+Description      : Deep Breath deals $?a134735[$s1% reduced][$s1% increased] damage and can be cast again within $1266165d of being used.
+
 Recall will be available after the second cast if talented.
 
 Name             : Strafing Run (id=1266165) [Spell Family (224)] 
@@ -13464,9 +13471,9 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1284732)  : Apply Aura (6) | Dummy (4)
                    Base Value: 4000 | Scaled Value: 4000 | Target: Self (1)
-Description      : When Dragonrage ends, Rising Fury persists for ${$s1/1000} sec per stack, and Dragonrage becomes Unbound Flame. Unbound Flame may be cast $1292323u times before Dragonrage finishes its cooldown.
-
-$@spellicon1292321 $@spellname1292321
+Description      : When Dragonrage ends, Rising Fury persists for ${$s1/1000} sec per stack, and Dragonrage becomes Unbound Flame. Unbound Flame may be cast $1292323u times before Dragonrage finishes its cooldown.
+
+$@spellicon1292321 $@spellname1292321
 $@spelldesc1292321
 
 Name             : Rising Fury (id=1271796) [Spell Family (224), Passive, Hidden] 
@@ -13509,8 +13516,8 @@ Effects          :
 #4 (id=1284752)  : Apply Aura (6) | Periodic Dummy (226): every 4 seconds
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc1271788
-Tooltip          : Haste increased by ${$w1}.1%.$?$w3>0[ Damage increased by $w3%][]
-
+Tooltip          : Haste increased by ${$w1}.1%.$?$w3>0[ Damage increased by $w3%][]
+
 Generating Essence Burst every $t4 sec.
 
 Name             : Blessing of the Bronze Highlight (id=1271912) [Spell Family (224), Hidden] 
@@ -13601,7 +13608,7 @@ Effects          :
                    Base Value: 10 | Scaled Value: 10 | PvP Coefficient: 0.33 | Target: Self (1)
 #4 (id=1298160)  : Apply Aura (6) | Modify Guardian Damage Done% (531)
                    Base Value: 10 | Scaled Value: 10 | PvP Coefficient: 0.33 | Target: Self (1)
-Description      : Damage done increased by $s1%.
+Description      : Damage done increased by $s1%.
 
 
 Name             : Evoker - Midnight PrePatch - 11.2 Class Set 2pc - Healing (id=1283653) [Spell Family (224), Passive, Hidden] 
@@ -13646,7 +13653,7 @@ Effects          :
                    Base Value: 10 | Scaled Value: 10 | PvP Coefficient: 0.33 | Misc Value: 22 | Target: Self (1)
                    Affected Spells: Emerald Blossom (355916), Dream Breath (355941), Verdant Embrace (361195), Fluttering Seedlings (361361), Living Flame (361509), Dream Flight (363502), Echo (364343), Reversion (366155), Spiritbloom (367230), Spiritbloom (367231), Reversion (367364), Lifebind (373267), Lifebind (373268), Emerald Blossom (373766), Temporal Anomaly (373862), Dream Breath (376788), Panacea (387763), Defy Fate (404381), Spiritbloom (409894), Verdant Embrace (409895), Molten Blood (410651), Insurance! (1215550), Insurance! (1215553), Merithra's Blessing (1256581), Twin Flame (1265991)
                    Family Flags: 1
-Description      : Healing is increased by $s1%.
+Description      : Healing is increased by $s1%.
 
 
 Name             : Fire Breath (desc=Red) (id=1283718) 
@@ -13661,21 +13668,21 @@ Effects          :
 #1 (id=1298286)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc357208
-Variables        : $bD=$?s375510[${$375510s1}][${0}]
-$bF=$?s375510[${$375510s1/2}][${0}]
-$bE=$?s1264321[${$1264321s1}][${0}]
-$dE=$?s1264321[${$1264321s1/2}][${0}]
-$dmI=${$357209s1}
-$doI=${$357209o2*(10+$<bF>+$<dE>)}
-$duI=${20+$<bD>+$<bE>}
-$dmII=${$357209s1+($357209o2*3)}
-$doII=${$357209o2*(7+$<bF>+$<dE>)}
-$duII=${14+$<bD>+$<bE>}
-$dmIII=${$357209s1+($357209o2*6)}
-$doIII=${$357209o2*(4+$<bF>+$<dE>)}
-$duIII=${8+$<bD>+$<bE>}
-$dmIV=${$357209s1+($357209o2*9)}
-$doIV=${$357209o2*(1+$<bF>+$<dE>)}
+Variables        : $bD=$?s375510[${$375510s1}][${0}]
+$bF=$?s375510[${$375510s1/2}][${0}]
+$bE=$?s1264321[${$1264321s1}][${0}]
+$dE=$?s1264321[${$1264321s1/2}][${0}]
+$dmI=${$357209s1}
+$doI=${$357209o2*(10+$<bF>+$<dE>)}
+$duI=${20+$<bD>+$<bE>}
+$dmII=${$357209s1+($357209o2*3)}
+$doII=${$357209o2*(7+$<bF>+$<dE>)}
+$duII=${14+$<bD>+$<bE>}
+$dmIII=${$357209s1+($357209o2*6)}
+$doIII=${$357209o2*(4+$<bF>+$<dE>)}
+$duIII=${8+$<bD>+$<bE>}
+$dmIV=${$357209s1+($357209o2*9)}
+$doIV=${$357209o2*(1+$<bF>+$<dE>)}
 $duIV=${2+$<bD>+$<bE>}
 
 Name             : Fire Breath (desc=Red) (id=1283719) 
@@ -13832,11 +13839,11 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Trigger Spell: 359618 | Target: Self (1)
 #3 (id=1312297)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Exhale destructive flame, critically striking for $<dmg> Fire damage to your target and nearby enemies, reduced beyond $<splashCap> targets.
-
+Description      : Exhale destructive flame, critically striking for $<dmg> Fire damage to your target and nearby enemies, reduced beyond $<splashCap> targets.
+
 |cFFFFFFFFCauses $s2 Essence $LBurst:Bursts;.|r
-Variables        : $critMult=$?s370845[${2.3}][${2}]
-$dmg=${$1292322s1*$<critMult>}
+Variables        : $critMult=$?s370845[${2.3}][${2}]
+$dmg=${$1292322s1*$<critMult>}
 $splashCap=${5}
 
 Name             : Unbound Flame (desc=Red) (id=1292322) [Spell Family (224)] 

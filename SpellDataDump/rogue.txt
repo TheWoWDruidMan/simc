@@ -1,4 +1,4 @@
-SimulationCraft 1210-01 for World of Warcraft 12.1.7.71263 Live
+SimulationCraft 1210-01 for World of Warcraft 12.1.7.71586 Live
 Name             : Backstab (id=53) [Spell Family (8)] 
 Replaces         : Sinister Strike (id=1752)
 Class            : Subtlety Rogue
@@ -25,8 +25,8 @@ Effects          :
                    Modified By: Shadow Blades (121471 effect#3), Backstab (245689 effect#1), The First of the Dead (248210 effect#3), The Rotten (341134 effect#2), The Rotten (394203 effect#2)
 #4 (id=297239)   : Dummy (3)
                    Base Value: 20 | Scaled Value: 20 | Target: Targeted Enemy (6)
-Description      : Stab the target, causing ${$s2*$<mult>} Physical damage. Damage increased by $s4% when you are behind your target$?s319949[, and critical strikes apply Find Weakness for $319949s1 sec][].
-
+Description      : Stab the target, causing ${$s2*$<mult>} Physical damage. Damage increased by $s4% when you are behind your target$?s319949[, and critical strikes apply Find Weakness for $319949s1 sec][].
+
 |cFFFFFFFFAwards $s3 combo $lpoint:points;.|r
 Variables        : $mult=${($max(0,$min($pl-10,10))*11+260)/370}
 
@@ -58,11 +58,11 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
 #2 (id=1179773)  : Dummy (3)
                    Base Value: 8 | Scaled Value: 8 | PvP Coefficient: 0.625
-Description      : Finishing move that stuns the target$?a426588[ and creates shadow clones to stun all other nearby enemies][]. Lasts longer per combo point, up to $s2 sec:
-   1 point : ${$m2-4} $Lsecond:seconds;
-   2 points: ${$s2-3} seconds
-   3 points: ${$s2-2} seconds
-   4 points: ${$s2-1} seconds
+Description      : Finishing move that stuns the target$?a426588[ and creates shadow clones to stun all other nearby enemies][]. Lasts longer per combo point, up to $s2 sec:
+   1 point : ${$m2-4} $Lsecond:seconds;
+   2 points: ${$s2-3} seconds
+   3 points: ${$s2-2} seconds
+   4 points: ${$s2-1} seconds
    5 points: $s2 seconds
 Tooltip          : Stunned.
 
@@ -109,8 +109,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
                    Affected Spells: Mutilate (5374), Ambush (8676), Mutilate (27576), Ambush (385897), Ambush (430023)
                    Family Flags: 9, 33, 34
-Description      : Garrote the enemy, causing $o1 Bleed damage over $d.$?a196861[ Silences the target for $1330d when used from Stealth.][]
-
+Description      : Garrote the enemy, causing $o1 Bleed damage over $d.$?a196861[ Silences the target for $1330d when used from Stealth.][]
+
 |cFFFFFFFFAwards $s3 combo $lpoint:points;.|r
 Tooltip          : Suffering $w1 damage every $t1 seconds.
 
@@ -140,8 +140,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 5374 | Target: Targeted Enemy (6)
 #4 (id=314319)   : Trigger Spell (64): Mutilate
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 27576 | Target: Targeted Enemy (6)
-Description      : Attack with both weapons, dealing a total of $<dmg> Physical damage.
-
+Description      : Attack with both weapons, dealing a total of $<dmg> Physical damage.
+
 |cFFFFFFFFAwards $s2 combo $lpoint:points;.|r
 Variables        : $dmg=${$5374s2+$27576s2*0.5}
 
@@ -207,8 +207,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | AP Coefficient: 0.89424 | Target: Targeted Enemy (6)
 #2 (id=536)      : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
-Description      : Viciously strike an enemy, causing $s1 Physical damage.
-
+Description      : Viciously strike an enemy, causing $s1 Physical damage.
+
 |cFFFFFFFFAwards $s2 combo $lpoint:points;.|r
 
 Name             : Kick (id=1766) [Spell Family (8)] 
@@ -264,10 +264,10 @@ Effects          :
 #2 (id=169690)   : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
                    Modified By: Shadow Blades (121471 effect#2), Broadside (193356 effect#2)
-Description      : Gouges the eyes of an enemy target, incapacitating for $d. Damage may interrupt the effect.
-
-Must be in front of your target.
-
+Description      : Gouges the eyes of an enemy target, incapacitating for $d. Damage may interrupt the effect.
+
+Must be in front of your target.
+
 |cFFFFFFFFAwards $s2 combo $lpoint:points;.|r
 Tooltip          : Incapacitated.
 
@@ -304,7 +304,7 @@ Effects          :
                    Affected Spells: Garrote (703), Garrote (360830)
                    Family Flags: 8
 Description      : Conceals you in the shadows until cancelled, allowing you to stalk enemies without being seen. $?s14062[Movement speed while stealthed is increased by $s3% and damage dealt is increased by $s4%.]?s108209[ Abilities cost $112942s1% less while stealthed. ][]$?s31223[ Attacks from Stealth and for $31223s1 sec after deal $31665s1% more damage.][]
-Tooltip          : Stealthed.$?$w3!=0[
+Tooltip          : Stealthed.$?$w3!=0[
 Movement speed increased by $w3%.][]
 
 Name             : Pick Lock (id=1804) [Spell Family (8)] 
@@ -352,8 +352,8 @@ Effects          :
 #2 (id=565)      : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
                    Modified By: Shadow Blades (121471 effect#2), Broadside (193356 effect#2)
-Description      : Stuns the target for $d.
-
+Description      : Stuns the target for $d.
+
 |cFFFFFFFFAwards $s2 combo $lpoint:points;.|r
 Tooltip          : Stunned.
 
@@ -434,14 +434,14 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Delay: 160_ms | Trigger Spell: 199672 | Target: Targeted Enemy (6)
 #5 (id=331324)   : Trigger Spell (64): Rupture
                    Base Value: 0 | Scaled Value: 0 | Delay: 500_ms | Trigger Spell: 199672 | Target: Targeted Enemy (6)
-Description      : Finishing move that tears open the target, dealing Bleed damage over time. Lasts longer per combo point.
-
-   1 point  : ${$o1*2/6} over 8 sec
-   2 points: ${$o1*3/6} over 12 sec
-   3 points: ${$o1*4/6} over 16 sec
-   4 points: ${$o1*5/6} over 20 sec
-   5 points: ${$o1*6/6} over 24 sec$?s193531|((s394320|s394321}s457512)&!s193531)[
-   6 points: ${$o1*7/6} over 28 sec][]$?s193531&(s394320|s394321|s457512)[
+Description      : Finishing move that tears open the target, dealing Bleed damage over time. Lasts longer per combo point.
+
+   1 point  : ${$o1*2/6} over 8 sec
+   2 points: ${$o1*3/6} over 12 sec
+   3 points: ${$o1*4/6} over 16 sec
+   4 points: ${$o1*5/6} over 20 sec
+   5 points: ${$o1*6/6} over 24 sec$?s193531|((s394320|s394321}s457512)&!s193531)[
+   6 points: ${$o1*7/6} over 28 sec][]$?s193531&(s394320|s394321|s457512)[
    7 points: ${$o1*8/6} over 32 sec][]
 Tooltip          : Bleeding for $w1 damage every $t1 sec.
 
@@ -475,7 +475,7 @@ Effects          :
 #4 (id=1204625)  : Apply Aura (6) | Periodic Dummy (226): every 0.5 seconds
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Performs an evasive maneuver, $?a134735&a79008[reducing damage taken by $s2%.]?a79008[reducing damage taken from area-of-effect attacks by $s1% and all other damage taken by $s2%][reducing damage taken from area-of-effect attacks by $s1%] for $d.
-Tooltip          : Damage taken from area-of-effect attacks reduced by $s1%$?$w2!=0[ and all other damage taken reduced by $w2%.
+Tooltip          : Damage taken from area-of-effect attacks reduced by $s1%$?$w2!=0[ and all other damage taken reduced by $w2%.
 ][.]
 
 Name             : Blind (id=2094) [Spell Family (8)] 
@@ -527,13 +527,13 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=622)      : School Damage (2): physical
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | AP Coefficient: 0.6116 | PvP Coefficient: 1.2 | Target: Targeted Enemy (6)
-Description      : Finishing move that dispatches the enemy, dealing damage per combo point:
-   1 point  : ${$m1*1} damage
-   2 points: ${$m1*2} damage
-   3 points: ${$m1*3} damage
-   4 points: ${$m1*4} damage
-   5 points: ${$m1*5} damage$?s193531|((s394320|s394321)&!s193531)[
-   6 points: ${$m1*6} damage][]$?s193531&(s394320|s394321)[
+Description      : Finishing move that dispatches the enemy, dealing damage per combo point:
+   1 point  : ${$m1*1} damage
+   2 points: ${$m1*2} damage
+   3 points: ${$m1*3} damage
+   4 points: ${$m1*4} damage
+   5 points: ${$m1*5} damage$?s193531|((s394320|s394321)&!s193531)[
+   6 points: ${$m1*6} damage][]$?s193531&(s394320|s394321)[
    7 points: ${$m1*7} damage][]
 
 Name             : Deadly Poison (id=2818) [Spell Family (8)] 
@@ -632,11 +632,11 @@ Effects          :
                    Modified By: Featherfoot (423683 effect#1)
 #2 (id=328458)   : Apply Aura (6) | Periodic Dummy (226): every 0.25 seconds
                    Base Value: 1 | Scaled Value: 1
-Description      : Increases your movement speed by $s1% for $d. Usable while stealthed.$?s245751[
-
+Description      : Increases your movement speed by $s1% for $d. Usable while stealthed.$?s245751[
+
 Allows you to run over water.][]
-Tooltip          : Movement speed increased by $w1%.$?s245751[
-
+Tooltip          : Movement speed increased by $w1%.$?s245751[
+
 Allows you to run over water.][]
 
 Name             : Crippling Poison (id=3408) [Spell Family (8)] 
@@ -683,7 +683,7 @@ Effects          :
 #1 (id=1114)     : Apply Aura (6) | Decrease Movement Speed% (33)
                    Base Value: -50 | Scaled Value: -50 | PvP Coefficient: 0.6 | Target: Targeted Enemy (6)
                    Modified By: Master Poisoner (378436 effect#1), Superior Mixture (423701 effect#1)
-Description      : Coats a weapon with poison that lasts for 1 hour.
+Description      : Coats a weapon with poison that lasts for 1 hour.
 Each strike has a $3408h% chance of poisoning the enemy, slowing their movement speed by $3409s1% for $3409d.
 Tooltip          : Movement slowed by $w1%.
 
@@ -737,8 +737,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | AP Coefficient: 1.15 | PvP Coefficient: 2 | Target: Targeted Enemy (6)
 #3 (id=715089)   : Dummy (3)
                    Base Value: 1 | Scaled Value: 1 | Target: Targeted Enemy (6)
-Description      : Instantly attacks for $s2 Physical damage.
-
+Description      : Instantly attacks for $s2 Physical damage.
+
 |cFFFFFFFFAwards $s3 combo $lpoint:points;.|r
 
 Name             : Numbing Poison (id=5760) [Spell Family (8)] 
@@ -819,14 +819,14 @@ Effects          :
                    Modified By: Shadow Blades (121471 effect#3), Broadside (193356 effect#3)
 #4 (id=872827)   : Dispel (38)
                    Base Value: 100 | Scaled Value: 100 | Misc Value: 9 | Target: Targeted Enemy (6)
-Description      : Attack with your $?s319032[poisoned blades][off-hand], dealing $sw1 Physical damage, dispelling all enrage effects and applying a concentrated form of your $?a3408[Crippling Poison, reducing movement speed by $115196s1% for $115196d.]?a5761[Numbing Poison, reducing casting speed by $359078s1% for $359078d.][]$?(!a3408&!a5761)[active Non-Lethal poison.][]$?(a319032&a400783)[
-
-Your Nature and Bleed ]?a319032[
-
-Your Nature ]?a400783[
-
-Your Bleed ][]$?(a400783|a319032)[damage done to the target is increased by $319504s1% for $319504d.][]$?a354124[ The target's healing received is reduced by $1291471S1% for $1291471d.][]
-
+Description      : Attack with your $?s319032[poisoned blades][off-hand], dealing $sw1 Physical damage, dispelling all enrage effects and applying a concentrated form of your $?a3408[Crippling Poison, reducing movement speed by $115196s1% for $115196d.]?a5761[Numbing Poison, reducing casting speed by $359078s1% for $359078d.][]$?(!a3408&!a5761)[active Non-Lethal poison.][]$?(a319032&a400783)[
+
+Your Nature and Bleed ]?a319032[
+
+Your Nature ]?a400783[
+
+Your Bleed ][]$?(a400783|a319032)[damage done to the target is increased by $319504s1% for $319504d.][]$?a354124[ The target's healing received is reduced by $1291471S1% for $1291471d.][]
+
 |cFFFFFFFFAwards $s3 combo $lpoint:points;.|r
 
 Name             : Sap (id=6770) [Spell Family (8)] 
@@ -856,7 +856,7 @@ Effects          :
 #1 (id=2442)     : Apply Aura (6) | Stun (12)
                    Base Value: 0 | Scaled Value: 0 (delta=0.15) | Target: Targeted Enemy (6)
 Description      : Incapacitates a target not in combat for $d. Only works on Humanoids, Beasts, Demons, and Dragonkin. Damage will revive the target. Limit 1.
-Tooltip          : Incapacitated.$?$w2!=0[
+Tooltip          : Incapacitated.$?$w2!=0[
 Damage taken increased by $w2%.][]
 
 Name             : Ambush (id=8676) [Spell Family (8)] 
@@ -881,10 +881,10 @@ Effects          :
 #2 (id=3613)     : Energize Power (30)
                    Base Value: 2 | Scaled Value: 2 | Resource: combo_points | Target: Self (1)
                    Modified By: Shadow Blades (121471 effect#2), Broadside (193356 effect#2), Improved Ambush (381620 effect#1), Double Trouble (1214934 effect#2), Triple Threat (1214935 effect#2), Jackpot (1214937 effect#2)
-Description      : Ambush the target, causing $s1 Physical damage.$?s383281[
-
-Has a ${$279876s1*$383281s1/100}% chance to grant Opportunity.][]
-
+Description      : Ambush the target, causing $s1 Physical damage.$?s383281[
+
+Has a ${$279876s1*$383281s1/100}% chance to grant Opportunity.][]
+
 |cFFFFFFFFAwards $s2 combo $lpoint:points;.|r
 
 Name             : Wound Poison (id=8679) [Spell Family (8)] 
@@ -980,8 +980,8 @@ Effects          :
                    Family Flags: 8
                    Modified By: Subterfuge (108208 effect#3)
 Description      : $@spelldesc1856
-Tooltip          : Improved stealth.$?$w3!=0[
-Movement speed increased by $w3%.][]$?$w4!=0[
+Tooltip          : Improved stealth.$?$w3!=0[
+Movement speed increased by $w3%.][]$?$w4!=0[
 Damage increased by $w4%.][]
 
 Name             : Adrenaline Rush (id=13750) [Spell Family (8)] 
@@ -1032,13 +1032,13 @@ Effects          :
                    Base Value: -17 | Scaled Value: -17 | Misc Value: 1 | Target: Self (1)
                    Affected Spells: Killing Spree (51690), Killing Spree (57841), Killing Spree (57842), Killing Spree (424556), Killing Spree (1235074), Killing Spree (1235097), Killing Spree (1235100), Killing Spree (1248603)
                    Family Flags: 55
-Description      : Increases your Energy regeneration rate by $s1%, your maximum Energy by $s6, and your attack speed by $s2% for $d.$?$s4>0[
-
-Damage of combo point generating abilities and finishers increased by $s4%.][]
+Description      : Increases your Energy regeneration rate by $s1%, your maximum Energy by $s6, and your attack speed by $s2% for $d.$?$s4>0[
 
-Tooltip          : Energy regeneration increased by $w1%.
-Maximum Energy increased by $w6.
-Attack speed increased by $w2%.
+Damage of combo point generating abilities and finishers increased by $s4%.][]
+
+Tooltip          : Energy regeneration increased by $w1%.
+Maximum Energy increased by $w6.
+Attack speed increased by $w2%.
 $?$w4>0[Damage of combo point generating abilities and finishers increased by $w4%.][]
 
 Name             : Blade Flurry (id=13877) [Spell Family (8)] 
@@ -1225,8 +1225,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | AP Coefficient: 1.15 | PvP Coefficient: 2 | Target: Targeted Enemy (6)
 #3 (id=715088)   : Dummy (3)
                    Base Value: 1 | Scaled Value: 1 | Target: Targeted Enemy (6)
-Description      : Instantly attacks for $s2 Physical damage.
-
+Description      : Instantly attacks for $s2 Physical damage.
+
 |cFFFFFFFFAwards $s3 combo $lpoint:points;.|r
 
 Name             : Fleet Footed (id=31209) [Spell Family (8), Passive] 
@@ -1384,16 +1384,16 @@ Effects          :
                    Family Flags: 54
 #10 (id=1295772) : Apply Aura (6) | Modify Auto Attack Damage Done% (344)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Finishing move that drives your poisoned blades in deep, dealing instant Nature damage and increasing your poison application chance by $s2%. Damage and duration increased per combo point.
-
-   1 point  : ${$m1*1} damage, ${$max(1-$<mod>,0)} sec
-   2 points: ${$m1*2} damage, ${2-$<mod>} sec
-   3 points: ${$m1*3} damage, ${3-$<mod>} sec
-   4 points: ${$m1*4} damage, ${4-$<mod>} sec
-   5 points: ${$m1*5} damage, ${5-$<mod>} sec$?s193531|((s457512)&!s193531)[
-   6 points: ${$m1*6} damage, ${6-$<mod>} sec ][]$?s193531&s457512[
-   7 points: ${$m1*7} damage, ${7-$<mod>} sec][]$?a381669[
-
+Description      : Finishing move that drives your poisoned blades in deep, dealing instant Nature damage and increasing your poison application chance by $s2%. Damage and duration increased per combo point.
+
+   1 point  : ${$m1*1} damage, ${$max(1-$<mod>,0)} sec
+   2 points: ${$m1*2} damage, ${2-$<mod>} sec
+   3 points: ${$m1*3} damage, ${3-$<mod>} sec
+   4 points: ${$m1*4} damage, ${4-$<mod>} sec
+   5 points: ${$m1*5} damage, ${5-$<mod>} sec$?s193531|((s457512)&!s193531)[
+   6 points: ${$m1*6} damage, ${6-$<mod>} sec ][]$?s193531&s457512[
+   7 points: ${$m1*7} damage, ${7-$<mod>} sec][]$?a381669[
+
 Up to 2 Envenom applications can overlap.][]
 Tooltip          : Poison application chance increased by $s2%.$?a455072[ Envenom damage increased by $s3%.][]$?$w8!=0[ All damage increased by $w8%.][]$?a393724[ Poison damage increased by $w7%][]
 Variables        : $mod=$?s1298812[${$1298812s2/-1000}][${0}]
@@ -1488,7 +1488,7 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Allow While Stealthed 
 Effects          :
 #1 (id=29415)    : Enchant Item Temporary (54)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 3102
-Description      : Coats a weapon with poison that lasts for 30 minutes.
+Description      : Coats a weapon with poison that lasts for 30 minutes.
 Each strike has a $h% chance of poisoning the enemy which instantly inflicts $38616s1 Nature damage.
 
 Name             : Poison (id=38616) [Spell Family (8)] 
@@ -1527,7 +1527,7 @@ Effects          :
 #1 (id=37131)    : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : You have a $s1% chance to completely avoid any damaging attack that would otherwise kill you and reduce all damage taken by $45182s1% for $45182d.  This effect cannot occur more than once per minute.
-Tooltip          : You have recently escaped certain death.
+Tooltip          : You have recently escaped certain death.
 You will not be so lucky a second time.
 
 Name             : Cheating Death (id=45182) 
@@ -1605,16 +1605,16 @@ Effects          :
                    Base Value: 40 | Scaled Value: 40 | PvP Coefficient: 0.5 | Target: Self (1)
 #4 (id=1341035)  : Apply Aura (6) | Dummy (4)
                    Base Value: 15 | Scaled Value: 15 | Target: Self (1)
-Description      : Finishing move that unleashes a barrage of gunfire, striking random enemies within $r yards for Physical damage. Number of strikes increased per combo point.
-
-Restores $1235074m2 combo $Lpoint:points; every ${$t1}.2 sec. Each combo point spent above $?s193531&s394321[7]?s193531|s394321[6][5] increases damage by $s4%.
-
-   1 point  : ${$<dmg>*2} over ${$424556d}.2 sec
-   2 points: ${$<dmg>*3} over ${$424556d*2}.2 sec
-   3 points: ${$<dmg>*4} over ${$424556d*3}.2 sec
-   4 points: ${$<dmg>*5} over ${$424556d*4}.2 sec
-   5 points: ${$<dmg>*6} over ${$424556d*5}.2 sec$?s193531|((s394320|s394321)&!s193531)[
-   6 points: ${$<dmg>*7} over ${$424556d*6}.2 sec][]$?s193531&(s394320|s394321)[
+Description      : Finishing move that unleashes a barrage of gunfire, striking random enemies within $r yards for Physical damage. Number of strikes increased per combo point.
+
+Restores $1235074m2 combo $Lpoint:points; every ${$t1}.2 sec. Each combo point spent above $?s193531&s394321[7]?s193531|s394321[6][5] increases damage by $s4%.
+
+   1 point  : ${$<dmg>*2} over ${$424556d}.2 sec
+   2 points: ${$<dmg>*3} over ${$424556d*2}.2 sec
+   3 points: ${$<dmg>*4} over ${$424556d*3}.2 sec
+   4 points: ${$<dmg>*5} over ${$424556d*4}.2 sec
+   5 points: ${$<dmg>*6} over ${$424556d*5}.2 sec$?s193531|((s394320|s394321)&!s193531)[
+   6 points: ${$<dmg>*7} over ${$424556d*6}.2 sec][]$?s193531&(s394320|s394321)[
    7 points: ${$<dmg>*8} over ${$424556d*7}.2 sec][]
 Tooltip          : Blasting nearby enemies every ${$t1}.2 sec.
 Variables        : $dmg=${$57841s2+$57842s1}
@@ -1640,8 +1640,8 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1
 #3 (id=819846)   : Dummy (3)
                    Base Value: 5 | Scaled Value: 5
-Description      : Sprays knives at all enemies within $A1 yards, dealing $s1 Physical damage and applying your active poisons at their normal rate. Deals reduced damage beyond $s3 targets.
-
+Description      : Sprays knives at all enemies within $A1 yards, dealing $s1 Physical damage and applying your active poisons at their normal rate. Deals reduced damage beyond $s3 targets.
+
 |cFFFFFFFFAwards $s2 combo $lpoint:points;.|r
 
 Name             : Detection (id=56814) [Spell Family (8)] 
@@ -1761,7 +1761,7 @@ Effects          :
 #1 (id=53201)    : Apply Aura (6) | Dummy (4)
                    Base Value: 15 | Scaled Value: 15 | Misc Value: 127 | Target: Self (1)
 Description      : The current party or raid member becomes the target of your Tricks of the Trade$?s221622[, increasing you and the target's damage by $221622m1%][]. The threat caused by your next attack and all actions taken for $57933d afterwards will be transferred to the target.
-Tooltip          : All threat transferred from the Rogue to the target.
+Tooltip          : All threat transferred from the Rogue to the target.
 $?s221622[Damage increased by $221622m1%.][]
 
 Name             : Combat Potency (id=61329) [Spell Family (8), Passive] 
@@ -1824,7 +1824,7 @@ Effects          :
 #1 (id=67975)    : Create Area Trigger (179)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 1461 | Target: at Ground (125)
 Description      : Creates a cloud of thick smoke in an 8 yard radius around the Rogue for $76577d. Enemies are unable to target into or out of the smoke cloud. Allies take $88611s2% less damage while within the cloud.
-Tooltip          : A smoke cloud interferes with targeting.
+Tooltip          : A smoke cloud interferes with targeting.
 Allies take less damage.
 
 Name             : Mastery: Potent Assassin (id=76803) [Spell Family (8), Passive] 
@@ -1934,8 +1934,8 @@ Effects          :
 #1 (id=68363)    : Apply Aura (6) | Dummy (4)
                    Base Value: 10 | Scaled Value: 10 | PvP Coefficient: 0.8 | Misc Value: 127 | Target: Self (1)
                    Modified By: True Bearing (193359 effect#1), Triple Threat (1214935 effect#4), Jackpot (1214937 effect#4)
-Description      : Finishing moves reduce the remaining cooldown of many Rogue skills by $<cdr> sec per combo point spent.
-
+Description      : Finishing moves reduce the remaining cooldown of many Rogue skills by $<cdr> sec per combo point spent.
+
 Affected skills: Adrenaline Rush, Between the Eyes, Blade Flurry, Blade Rush, Grappling Hook, Keep it Rolling, Killing Spree, Roll the Bones, and Sprint.
 Variables        : $cdr=${$s1/10}.1
 
@@ -1959,8 +1959,8 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 #3 (id=1250174)  : Apply Aura (6) | Dummy (4)
                    Base Value: 78 | Scaled Value: 78 | Target: Self (1)
-Description      : You regain $s1 Energy each time your Garrote or Rupture deal Bleed damage to a target affected by your weapon poisons. Energy gain is reduced for bleeds beyond the first.
-
+Description      : You regain $s1 Energy each time your Garrote or Rupture deal Bleed damage to a target affected by your weapon poisons. Energy gain is reduced for bleeds beyond the first.
+
 If an enemy dies while afflicted by your Rupture, you regain energy based on its remaining duration.
 
 Name             : Parry (desc=Passive) (id=82245) [Spell Family (8), Passive] 
@@ -2027,7 +2027,7 @@ Effects          :
                    Base Value: -10 | Scaled Value: -10 | Misc Value: 0x7f | Target: Current Target (25)
                    Affected School(s): All
 Description      : $@spelldesc76577
-Tooltip          : A smoke cloud interferes with targeting.
+Tooltip          : A smoke cloud interferes with targeting.
 Allies take $s2% less damage.
 
 Name             : Find Weakness (id=91021) [Spell Family (8)] 
@@ -2103,8 +2103,8 @@ Effects          :
                    Family Flags: 96
 #4 (id=1277119)  : Apply Aura (6) | Dummy (4)
                    Base Value: 2000 | Scaled Value: 2000 | Target: Self (1)
-Description      : Abilities requiring Stealth can be used for $?a137035[${$s4/1000}][${$s2/1000}] sec after Stealth breaks.
-
+Description      : Abilities requiring Stealth can be used for $?a137035[${$s4/1000}][${$s2/1000}] sec after Stealth breaks.
+
 Combat benefits requiring Stealth persist for an additional $?a137035[${$s4/1000}][${$s2/1000}] sec after Stealth breaks.
 
 Name             : Shadow Focus (id=108209) [Spell Family (8), Passive] 
@@ -2181,10 +2181,10 @@ Effects          :
                    Base Value: 35 | Scaled Value: 35 | Target: Self (1)
 #5 (id=709929)   : Dummy (3)
                    Base Value: 25 | Scaled Value: 25 | Target: Self (1)
-Description      : Exploits the vulnerability of foes with less than $s4% health, dealing $s2 Physical damage to the target.
-
-Mutilate has a $s5% chance to make your next Blindside free and usable on any target, regardless of their health.
-
+Description      : Exploits the vulnerability of foes with less than $s4% health, dealing $s2 Physical damage to the target.
+
+Mutilate has a $s5% chance to make your next Blindside free and usable on any target, regardless of their health.
+
 |cFFFFFFFFAwards $s3 combo $lpoint:points;.|r
 
 Name             : Shadow Focus (id=112942) [Spell Family (8)] 
@@ -2248,8 +2248,8 @@ Effects          :
                    Modified By: Shadow Blades (121471 effect#2)
 #3 (id=344591)   : Dummy (3)
                    Base Value: 200 | Scaled Value: 200 | Target: Self (1)
-Description      : Throws a shuriken at an enemy target for ${$s1*$<CAP>/$AP} Physical damage.
-
+Description      : Throws a shuriken at an enemy target for ${$s1*$<CAP>/$AP} Physical damage.
+
 |cFFFFFFFFAwards $s2 combo $lpoint:points;.|r
 Variables        : $CAP=$?$OWB==0[${$AP*0.98}][${($AP+$OAP)*2/3}]--2H, DW
 
@@ -2520,7 +2520,7 @@ Effects          :
 #11 (id=1312900) : Apply Aura (6) | Modify Healing Taken% from Caster (504)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc134732
-Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
+Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
 Damage taken increased by $w2.][]
 
 Name             : Rogue (id=137034) [Spell Family (8), Passive, Hidden] 
@@ -2803,7 +2803,7 @@ Effects          :
 #5 (id=256845)   : Apply Aura (6) | Modify Expertise% (240)
                    Base Value: 12 | Scaled Value: 12 | Target: Self (1)
 Description      : $@spelldesc134732
-Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
+Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
 Damage taken increased by $w2.][]
 
 Name             : Toxic Mutilator (id=184916) [Spell Family (8), Passive] 
@@ -2945,8 +2945,8 @@ Effects          :
 #1 (id=269038)   : Apply Aura (6) | Cast Linked Spell w/ Value (285): Deepening Shadows
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1271702 | Target: Self (1)
                    Modified By: Deepening Shadows (1271702 effect#4)
-Description      : Shadow Dance duration is increased by $1271702s3% of your Haste stat.
-
+Description      : Shadow Dance duration is increased by $1271702s3% of your Haste stat.
+
 Current bonus duration: ${$s1/1000}.2 sec
 
 Name             : Shadow Dance (id=185422) [Spell Family (8)] 
@@ -2977,8 +2977,8 @@ Effects          :
                    Affected Spells: Ambush (8676), Ambush (385897), Ambush (430023)
                    Family Flags: 9
 Description      : $@spelldesc185313
-Tooltip          : Access to Stealth abilities.$?$w3!=0[
-Movement speed increased by $w3%.][]$?$w4!=0[
+Tooltip          : Access to Stealth abilities.$?$w3!=0[
+Movement speed increased by $w3%.][]$?$w4!=0[
 Damage increased by $w4%.][]
 
 Name             : Shadowstrike (id=185438) [Spell Family (8)] 
@@ -3005,10 +3005,10 @@ Effects          :
 #2 (id=269260)   : Energize Power (30)
                    Base Value: 2 | Scaled Value: 2 | Resource: combo_points | Target: Self (1)
                    Modified By: Shadow Blades (121471 effect#2), The First of the Dead (248210 effect#1), The Rotten (341134 effect#1), The Rotten (394203 effect#1)
-Description      : Strike the target, dealing $s1 Physical damage.
-
-While Stealthed, you strike through the shadows and appear behind your target up to ${5+$245623s1} yds away, dealing $245623s2% additional damage.
-
+Description      : Strike the target, dealing $s1 Physical damage.
+
+While Stealthed, you strike through the shadows and appear behind your target up to ${5+$245623s1} yds away, dealing $245623s2% additional damage.
+
 |cFFFFFFFFAwards $s2 combo $lpoint:points;.|r
 
 Name             : Poisoned Knife (id=185565) [Spell Family (8)] 
@@ -3032,8 +3032,8 @@ Effects          :
 #2 (id=269457)   : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
                    Modified By: Shadow Blades (121471 effect#2)
-Description      : Throws a poison-coated knife, dealing $s1 damage and applying your active Lethal and Non-Lethal Poisons.
-
+Description      : Throws a poison-coated knife, dealing $s1 damage and applying your active Lethal and Non-Lethal Poisons.
+
 |cFFFFFFFFAwards $s2 combo $lpoint:points;.|r
 
 Name             : Pistol Shot (id=185763) [Spell Family (8)] 
@@ -3060,8 +3060,8 @@ Effects          :
                    Modified By: Shadow Blades (121471 effect#2), Broadside (193356 effect#2)
 #3 (id=269974)   : Apply Aura (6) | Decrease Movement Speed% (33)
                    Base Value: -30 | Scaled Value: -30 | PvP Coefficient: 0.666667 | Mechanic: Snare | Target: Targeted Enemy (6)
-Description      : Draw a concealed pistol and fire a quick shot at an enemy, dealing ${$s1*$<CAP>/$AP} Physical damage and reducing the target's movement speed by $s3% for $d.
-
+Description      : Draw a concealed pistol and fire a quick shot at an enemy, dealing ${$s1*$<CAP>/$AP} Physical damage and reducing the target's movement speed by $s3% for $d.
+
 |cFFFFFFFFAwards $s2 combo $lpoint:points;.|r
 Tooltip          : Movement speed reduced by $s3%$?a428377[ and dealing $s4% less damage to the Rogue.][.]
 Variables        : $CAP=$?$OWB==0[${$AP*0.98}][${($AP+$OAP)*2/3}]--2H, DW
@@ -3091,7 +3091,7 @@ Effects          :
 #4 (id=1212211)  : Apply Aura (6) | Periodic Dummy (226): every 1 seconds
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc186257
-Tooltip          : Movement speed increased by $w1%.$?a459455[
+Tooltip          : Movement speed increased by $w1%.$?a459455[
 You cannot be slowed below $w2% of your normal movement speed.][]
 
 Name             : Adrenaline Rush (id=186286) [Spell Family (8)] 
@@ -3124,7 +3124,7 @@ Effects          :
                    Affected School(s): All
                    Modified By: Menacing Rush (1256630 effect#1)
 Description      : $@spelldesc13750
-Tooltip          : Energy regeneration increased by $s1%.
+Tooltip          : Energy regeneration increased by $s1%.
 Attack speed increased by $s2%.
 
 Name             : Poison Knives (id=192376) [Spell Family (8), Passive] 
@@ -3141,8 +3141,8 @@ Effects          :
                    Base Value: 4 | Scaled Value: 4 | Misc Value: 3 | Target: Self (1)
                    Affected Spells: Wound Poison (8680), Wound Poison (394327)
                    Family Flags: 120
-Description      : When Fan of Knives strikes targets poisoned with your Deadly Poison, Deadly Poison instantly deals $s1% of its remaining damage.$?s200802[
-
+Description      : When Fan of Knives strikes targets poisoned with your Deadly Poison, Deadly Poison instantly deals $s1% of its remaining damage.$?s200802[
+
 Increases the effect of Agonizing Poison's damage bonus by ${$m2/$<agonizingratio>}.1%][]
 Variables        : $agonizingratio = ${2}
 
@@ -3194,10 +3194,10 @@ Effects          :
 #2 (id=283620)   : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
                    Modified By: Shadow Blades (121471 effect#2), Broadside (193356 effect#2), Double Trouble (1214934 effect#2), Triple Threat (1214935 effect#2), Jackpot (1214937 effect#2)
-Description      : Viciously strike an enemy, causing ${$s1*$<mult>} Physical damage.$?s279876[
-
-Has a $279876s1% chance to hit an additional time and make your next Pistol Shot cost $279876s1% less Energy and deal $279876s2% increased damage.][]
-
+Description      : Viciously strike an enemy, causing ${$s1*$<mult>} Physical damage.$?s279876[
+
+Has a $279876s1% chance to hit an additional time and make your next Pistol Shot cost $279876s1% less Energy and deal $279876s2% increased damage.][]
+
 |cFFFFFFFFAwards $s2 combo $lpoint:points; each time it strikes.|r
 Variables        : $mult=${($max(0,$min($pl-10,10))*8+195)/275}
 
@@ -3261,7 +3261,7 @@ Effects          :
                    Affected Spells: Between the Eyes (315341)
                    Family Flags: 111
 Description      : Increases the critical ctrike chance of Between the Eyes by  ${$s1+$s2}% and the critical strike chance of all other abilities by $s1% for the duration of Roll the Bones.
-Tooltip          : Critical strike chance of Between the Eyes increased by ${$s1+$s2}%.
+Tooltip          : Critical strike chance of Between the Eyes increased by ${$s1+$s2}%.
 Critical strike chance of all other abilities increased by $s1%.
 
 Name             : Grand Melee (id=193358) [Spell Family (8)] 
@@ -3287,11 +3287,11 @@ Effects          :
                    Family Flags: 54
 #4 (id=1107260)  : Apply Aura (6) | Modify Auto Attack Damage Done% (344)
                    Base Value: 5 | Scaled Value: 5
-Description      : Damage increased by $s1%.
-
+Description      : Damage increased by $s1%.
+
 Blade Flurry deals $s2% additional damage to nearby enemies.
-Tooltip          : Damage increased by $w1%.
-
+Tooltip          : Damage increased by $w1%.
+
 Blade Flurry deals $w2% additional damage to nearby enemies.
 
 Name             : True Bearing (id=193359) [Spell Family (8)] 
@@ -3343,8 +3343,8 @@ Effects          :
 #6 (id=1105232)  : Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Max Stacks (37)
                    Base Value: 2 | Scaled Value: 2 | Misc Value: 37 | Misc Value 2: 2943 (Label) | Target: Self (1)
                    Affected Spells (Label): Shadow Techniques (196911)
-Description      : Gain $s1 additional max combo point.
-
+Description      : Gain $s1 additional max combo point.
+
 Your finishing moves that consume more than $s3 combo points have increased effects, and your finishing moves deal $s4% increased damage.
 
 Name             : Weaponmaster (id=193536) [Spell Family (8)] 
@@ -3491,13 +3491,13 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=288959)   : School Damage (2): physical
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | AP Coefficient: 0.37325 | PvP Coefficient: 1.375 | Target: Targeted Enemy (6)
-Description      : Finishing move that disembowels the target, causing damage per combo point.$?s382511[ Targets with Find Weakness suffer an additional $382511s1% damage as Shadow.][]
-   1 point  : ${$m1*1} damage
-   2 points: ${$m1*2} damage
-   3 points: ${$m1*3} damage
-   4 points: ${$m1*4} damage
-   5 points: ${$m1*5} damage$?s193531|((s394320|s394321)&!s193531)[
-   6 points: ${$m1*6} damage][]$?s193531&(s394320|s394321)[
+Description      : Finishing move that disembowels the target, causing damage per combo point.$?s382511[ Targets with Find Weakness suffer an additional $382511s1% damage as Shadow.][]
+   1 point  : ${$m1*1} damage
+   2 points: ${$m1*2} damage
+   3 points: ${$m1*3} damage
+   4 points: ${$m1*4} damage
+   5 points: ${$m1*5} damage$?s193531|((s394320|s394321)&!s193531)[
+   6 points: ${$m1*6} damage][]$?s193531&(s394320|s394321)[
    7 points: ${$m1*7} damage][]
 
 Name             : Iron Wire (id=196861) [Spell Family (8), Passive] 
@@ -3516,8 +3516,8 @@ Effects          :
                    Family Flags: 61
 #2 (id=705892)   : Dummy (3)
                    Base Value: 5 | Scaled Value: 5 | PvP Coefficient: 0.6 | Target: Self (1)
-Description      : Garrotes applied from stealth or during the Improved Garrote window silence their target for $s2 sec.
-
+Description      : Garrotes applied from stealth or during the Improved Garrote window silence their target for $s2 sec.
+
 Enemies silenced by Garrote deal $256148s1% reduced damage for $256148d.
 
 Name             : Shadow Techniques (id=196911) [Spell Family (8)] 
@@ -3569,8 +3569,8 @@ Effects          :
 #2 (id=1109358)  : Apply Aura (6) | Dummy (4)
                    Base Value: 28 | Scaled Value: 28 | Target: Self (1)
                    Modified By: Shadow Dance (185313 effect#7)
-Description      : Your auto attacks have a $s2% chance to generate $196911s2 Energy and store $m1 combo $Lpoint:points;, up to $196911u.
-
+Description      : Your auto attacks have a $s2% chance to generate $196911s2 Energy and store $m1 combo $Lpoint:points;, up to $196911u.
+
 Attacks that generate combo points can expend those stored to generate additional combo points, up to your maximum.
 
 Name             : Hit and Run (id=196922) [Spell Family (8), Passive] 
@@ -3685,12 +3685,12 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=289987)   : School Damage (2): physical
                    Base Value: 0 | Scaled Value: 0 | AP Coefficient: 0.315 | Target: Targeted Enemy (6)
-Description      : Finishing move that disembowels the target, causing damage per combo point.
-   1 point  : ${$<mult>*$m1*1} damage
-   2 points: ${$<mult>*$m1*2} damage
-   3 points: ${$<mult>*$m1*3} damage
-   4 points: ${$<mult>*$m1*4} damage
-   5 points: ${$<mult>*$m1*5} damage$?s193531[
+Description      : Finishing move that disembowels the target, causing damage per combo point.
+   1 point  : ${$<mult>*$m1*1} damage
+   2 points: ${$<mult>*$m1*2} damage
+   3 points: ${$<mult>*$m1*3} damage
+   4 points: ${$<mult>*$m1*4} damage
+   5 points: ${$<mult>*$m1*5} damage$?s193531[
    6 points: ${$<mult>*$m1*6} damage][]
 Variables        : $mult=${(1+$@versadmg)}
 
@@ -3714,16 +3714,16 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | AP Coefficient: 0.294 | Target: Targeted Enemy (6)
 #2 (id=289990)   : Apply Aura (6) | Periodic Dummy (226): every 2 seconds
                    Base Value: 1 | Scaled Value: 1 | Mechanic: Bleed | Target: Targeted Enemy (6)
-Description      : Finishing move that infects the target with shadowy energy, dealing Shadow damage over time and causing attacks against the target to reduce movement speed by $206760s1% for $206760d. Lasts longer per combo point.
-   1 point  : ${$<bonus>*$m1*8/2} over 8 sec
-   2 points: ${$<bonus>*$m1*10/2} over 10 sec
-   3 points: ${$<bonus>*$m1*12/2} over 12 sec
-   4 points: ${$<bonus>*$m1*14/2} over 14 sec
-   5 points: ${$<bonus>*$m1*16/2} over 16 sec$?s193531[
+Description      : Finishing move that infects the target with shadowy energy, dealing Shadow damage over time and causing attacks against the target to reduce movement speed by $206760s1% for $206760d. Lasts longer per combo point.
+   1 point  : ${$<bonus>*$m1*8/2} over 8 sec
+   2 points: ${$<bonus>*$m1*10/2} over 10 sec
+   3 points: ${$<bonus>*$m1*12/2} over 12 sec
+   4 points: ${$<bonus>*$m1*14/2} over 14 sec
+   5 points: ${$<bonus>*$m1*16/2} over 16 sec$?s193531[
    6 points: ${$<bonus>*$m1*18/2} over 18 sec][]
 Tooltip          : Suffering $w1 Shadow damage every $t1 sec and snared by attacks.
-Variables        : $resolve=$?s84601[${1.17}][${1}]
-$deeper=$?s193531[${1.1}][${1}]
+Variables        : $resolve=$?s84601[${1.17}][${1}]
+$deeper=$?s193531[${1.1}][${1}]
 $bonus=${$<resolve>*(1+$@versadmg)*$<deeper>}/1.1
 
 Name             : Finality: Eviscerate (id=197496) [Spell Family (8)] 
@@ -3799,10 +3799,10 @@ Effects          :
                    Base Value: 50 | Scaled Value: 50 | Radius: 0 - 10 yards | Target: Source (22) -> Enemy in Area (15)
 #4 (id=819853)   : Dummy (3)
                    Base Value: 8 | Scaled Value: 8
-Description      : Sprays shurikens at all enemies within $A1 yards, dealing ${$s1*$<CAP>/$AP} Physical damage$?a277953[ and reducing movement speed by $206760s1% for $206760d]?a428387[ and increasing movement speed by $428389s1% for $428389d when striking $428387s1 or more enemies][]. Deals reduced damage beyond $s4 targets.$?s319951[
-
-Critical strikes with Shuriken Storm apply Find Weakness for $319949s1 sec.][]
-
+Description      : Sprays shurikens at all enemies within $A1 yards, dealing ${$s1*$<CAP>/$AP} Physical damage$?a277953[ and reducing movement speed by $206760s1% for $206760d]?a428387[ and increasing movement speed by $428389s1% for $428389d when striking $428387s1 or more enemies][]. Deals reduced damage beyond $s4 targets.$?s319951[
+
+Critical strikes with Shuriken Storm apply Find Weakness for $319949s1 sec.][]
+
 |cFFFFFFFFAwards $s2 combo $lpoint:points; per target hit.|r
 Variables        : $CAP=$?$OWB==0[${$AP*0.98}][${($AP+$OAP)*2/3}]--2H, DW
 
@@ -3913,8 +3913,8 @@ Effects          :
 #2 (id=295617)   : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
                    Modified By: Shadow Blades (121471 effect#2), The First of the Dead (248210 effect#2), The Rotten (341134 effect#1), The Rotten (394203 effect#1)
-Description      : Punctures your target with your shadow-infused blade for $s1 Shadow damage, bypassing armor.$?s319949[ Critical strikes apply Find Weakness for $319949s1 sec.][]
-
+Description      : Punctures your target with your shadow-infused blade for $s1 Shadow damage, bypassing armor.$?s319949[ Critical strikes apply Find Weakness for $319949s1 sec.][]
+
 |cFFFFFFFFAwards $s2 combo $lpoint:points;.|r
 
 Name             : Blunderbuss (id=202848) [Spell Family (8)] 
@@ -3959,8 +3959,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | AP Coefficient: 0.33033 | Target: Targeted Enemy (6)
 #6 (id=299187)   : School Damage (2): physical
                    Base Value: 0 | Scaled Value: 0 | AP Coefficient: 0.33033 | Target: Targeted Enemy (6)
-Description      : Draws a concealed blunderbuss and fires a quick shot at the target, dealing ${$m1*4} damage and reducing movement speed by $s3% for $d.
-
+Description      : Draws a concealed blunderbuss and fires a quick shot at the target, dealing ${$m1*4} damage and reducing movement speed by $s3% for $d.
+
 |cFFFFFFFFAwards $s2 combo $lpoint:points;.|r
 Tooltip          : Movement speed reduced by $s3%.
 
@@ -3976,9 +3976,9 @@ Effects          :
                    Base Value: 202895 | Scaled Value: 202895 | Target: Self (1)
 #2 (id=341775)   : Apply Aura (6) | Dummy (4)
                    Base Value: 33 | Scaled Value: 33 | Target: Self (1)
-Description      : When Saber Slash strikes an additional time, there is a $s2% chance that your next Pistol Shot will be replaced with Blunderbuss.
-
-|Tinterface\icons\inv_weapon_rifle_07.blp:24|t |cFFFFFFFFBlunderbuss|r
+Description      : When Saber Slash strikes an additional time, there is a $s2% chance that your next Pistol Shot will be replaced with Blunderbuss.
+
+|Tinterface\icons\inv_weapon_rifle_07.blp:24|t |cFFFFFFFFBlunderbuss|r
 $@spelldesc202895
 
 Name             : Shadow's Grasp (id=206760) [Spell Family (8)] 
@@ -4267,9 +4267,9 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 #2 (id=314590)   : None (0)
                    Base Value: 3 | Scaled Value: 3
-Description      : Create a Crimson Vial to share with allies. Maximum of $212205m2 can be carried at once. 
-
-$@spellicon212198 $@spellname212198
+Description      : Create a Crimson Vial to share with allies. Maximum of $212205m2 can be carried at once. 
+
+$@spellicon212198 $@spellname212198
 $@spelldesc212198
 
 Name             : Deepening Shadows (id=212267) [Spell Family (8)] 
@@ -4535,7 +4535,7 @@ Effects          :
 #1 (id=344495)   : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 Description      : $@spelldesc134732
-Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
+Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
 Damage taken increased by $w2.][]
 
 Name             : Improved Sprint (id=231691) [Spell Family (8), Passive] 
@@ -4583,7 +4583,7 @@ Effects          :
 #1 (id=349578)   : Apply Aura (6) | Modify Damage Taken% (87)
                    Base Value: -5 | Scaled Value: -5 | Misc Value: 0x1 | Target: Self (1)
                    Affected School(s): Physical
-Description      : Physical damage taken reduced by $s1%.
+Description      : Physical damage taken reduced by $s1%.
 
 
 Name             : Master Assassin's Initiative (id=235022) [Spell Family (8), Passive] 
@@ -4626,7 +4626,7 @@ Effects          :
                    Base Value: 50 | Scaled Value: 50 | PvP Coefficient: 0.75 | Misc Value: 15 | Target: Self (1)
                    Affected Spells: Between the Eyes (315341)
                    Family Flags: 111
-Description      : Critical strikes with Between the Eyes deal ${$s1/100+2}.1 times normal damage.
+Description      : Critical strikes with Between the Eyes deal ${$s1/100+2}.1 times normal damage.
 
 
 Name             : Soul of the Shadowblade (id=245011) [Spell Family (8), Passive] 
@@ -4664,10 +4664,10 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
 #4 (id=373280)   : Trigger Spell (64): Toxic Blade
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 245389 | Target: Targeted Enemy (6)
-Description      : Stab your enemy with a toxic poisoned blade, dealing $s2 Nature damage.
-
-Your Nature damage done against the target is increased by $245389s1% for $245389d.
-
+Description      : Stab your enemy with a toxic poisoned blade, dealing $s2 Nature damage.
+
+Your Nature damage done against the target is increased by $245389s1% for $245389d.
+
 |cFFFFFFFFAwards $s3 combo $lpoint:points;.|r
 
 Name             : Toxic Blade (id=245389) [Spell Family (8)] 
@@ -5121,10 +5121,10 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), No
 Effects          :
 #1 (id=722352)   : Dummy (3)
                    Base Value: 100 | Scaled Value: 100 | Target: Targeted Enemy (6)
-Description      : Charge to your target with your blades out, dealing ${$271881sw1*$271881s2/100} Physical damage to the target and $271881sw1 to all other nearby enemies. Damage reduced beyond $271881sw3 targets.
-
-While Blade Flurry is active, damage to non-primary targets is increased by $s1%.
-
+Description      : Charge to your target with your blades out, dealing ${$271881sw1*$271881s2/100} Physical damage to the target and $271881sw1 to all other nearby enemies. Damage reduced beyond $271881sw3 targets.
+
+While Blade Flurry is active, damage to non-primary targets is increased by $s1%.
+
 |cFFFFFFFFGenerates ${$271896s1*$271896d/$271896t1} Energy over $271896d.
 
 Name             : Blade Rush (id=271878) [Spell Family (8)] 
@@ -5602,9 +5602,9 @@ Effects          :
 #1 (id=736488)   : Apply Aura (6) | Dummy (4)
                    Base Value: 30 | Scaled Value: 30 | Misc Value: 15 | Target: Self (1)
                    Modified By: Skull and Crossbones (199603 effect#1), Keep Your Wits About You (288988 effect#1), Rogue Outlaw 10.2 Class Set 2pc (422907 effect#1), Destiny Defined (454435 effect#2), One of a Kind (1214933 effect#1), Double Trouble (1214934 effect#1), Triple Threat (1214935 effect#1), Jackpot (1214937 effect#1), Find an Opening (1259457 effect#1)
-Description      : Sinister Strike has a $s1% chance to hit an additional time and grant Opportunity.
-
-$@spellicon195627 $@spellname195627
+Description      : Sinister Strike has a $s1% chance to hit an additional time and grant Opportunity.
+
+$@spellicon195627 $@spellname195627
 Your next Pistol Shot costs $195627s1% less Energy and deals $195627s2% increased damage.
 
 Name             : Shrouded Mantle (id=280199) [Spell Family (8), Hidden] 
@@ -5687,13 +5687,13 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 #6 (id=819854)   : Dummy (3)
                    Base Value: 6 | Scaled Value: 6
-Description      : Finishing move that creates shadow clones of yourself. You and your shadow clones each perform a piercing attack on all enemies near your target, dealing Physical damage to the primary target and reduced damage to other targets.
-   1 point  : ${$280720m1*1*$<mult>} total damage
-   2 points: ${$280720m1*2*$<mult>} total damage
-   3 points: ${$280720m1*3*$<mult>} total damage
-   4 points: ${$280720m1*4*$<mult>} total damage
-   5 points: ${$280720m1*5*$<mult>} total damage$?s193531|((s394320|s394321)&!s193531)[
-   6 points: ${$280720m1*6*$<mult>} total damage][]$?s193531&(s394320|s394321)[
+Description      : Finishing move that creates shadow clones of yourself. You and your shadow clones each perform a piercing attack on all enemies near your target, dealing Physical damage to the primary target and reduced damage to other targets.
+   1 point  : ${$280720m1*1*$<mult>} total damage
+   2 points: ${$280720m1*2*$<mult>} total damage
+   3 points: ${$280720m1*3*$<mult>} total damage
+   4 points: ${$280720m1*4*$<mult>} total damage
+   5 points: ${$280720m1*5*$<mult>} total damage$?s193531|((s394320|s394321)&!s193531)[
+   6 points: ${$280720m1*6*$<mult>} total damage][]$?s193531&(s394320|s394321)[
    7 points: ${$280720m1*7*$<mult>} total damage][]
 Variables        : $mult=${3}
 
@@ -5774,7 +5774,8 @@ Triggered By     : Secret Technique (282438), Secret Technique (282439), Ancient
 Attributes       : Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Sheath (18), No Threat (42), Suppress Caster Procs (112), Suppress Target Procs (113), Do Not Display Range (126), Allow Cast While Casting (135), No Aura Log (202), No Attack Parry (248), Aura Points On Client (268), Allow Cast While Channeling (308), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=742067)   : Summon Guardian (28)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 144961 | Misc Value 2: 3726 | Target: at Area (87)
+                   Base Value: 1 | Scaled Value: 1 | Summon NPC ID: 144961 | Summon Properties ID: 3726 | Control Type: Guardian (1) | Slot: None (0) | Target: at Area (87)
+                   Summon Flags: Join Summoners Spawn Group (9), Despawn When Expired (11), Unit Clutter (22)
 Description      : $@spelldesc280719
 
 Name             : Secret Technique (id=282448) [Spell Family (8), Hidden] 
@@ -6055,16 +6056,16 @@ Effects          :
 #4 (id=1267032)  : Apply Aura (6) | Apply Percent Modifier w/ Label (218): Spell Effect 2 (12) | Attributes: Suppress Points Stacking (6)
                    Base Value: 50 | Scaled Value: 50 | Misc Value: 12 | Misc Value 2: 5691 (Label) | Target: Self (1)
                    Affected Spells (Label): Summarily Dispatched (381990)
-Description      : Finishing move that blasts your target with your pistol, dealing Physical damage and increasing your damage dealt by $s2%. Multiple instances of this bonus can overlap.$?a235484[ Critical strikes with this ability deal four times normal damage.][]
-   1 point : ${$<damage>*1} damage, 4 sec
-   2 points: ${$<damage>*2} damage, 6 sec
-   3 points: ${$<damage>*3} damage, 8 sec
-   4 points: ${$<damage>*4} damage, 10 sec
-   5 points: ${$<damage>*5} damage, 12 sec$?s193531|((s394320|s394321)&!s193531)[
-   6 points: ${$<damage>*6} damage, 14 sec][]$?s193531&(s394320|s394321)[
+Description      : Finishing move that blasts your target with your pistol, dealing Physical damage and increasing your damage dealt by $s2%. Multiple instances of this bonus can overlap.$?a235484[ Critical strikes with this ability deal four times normal damage.][]
+   1 point : ${$<damage>*1} damage, 4 sec
+   2 points: ${$<damage>*2} damage, 6 sec
+   3 points: ${$<damage>*3} damage, 8 sec
+   4 points: ${$<damage>*4} damage, 10 sec
+   5 points: ${$<damage>*5} damage, 12 sec$?s193531|((s394320|s394321)&!s193531)[
+   6 points: ${$<damage>*6} damage, 14 sec][]$?s193531&(s394320|s394321)[
    7 points: ${$<damage>*7} damage, 16 sec][]
 Tooltip          : Damage dealt increased by $w2%.
-Variables        : $CAP=${($AP+$OAP)*2/3}
+Variables        : $CAP=${($AP+$OAP)*2/3}
 $damage=${$m1*$<CAP>/$AP}
 
 Name             : Slice and Dice (id=315496) [Spell Family (8)] 
@@ -6091,13 +6092,13 @@ Effects          :
                    Modified By: Swift Slasher (381988 effect#1), Thousand Cuts (441346 effect#1)
 #2 (id=840602)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 426605 | Target: Self (1)
-Description      : Finishing move that consumes combo points to increase attack speed by $s1%. Lasts longer per combo point.
-   1 point  : 12 seconds
-   2 points: 18 seconds
-   3 points: 24 seconds
-   4 points: 30 seconds
-   5 points: 36 seconds$?s193531|((s394320|s394321|s457512)&!s193531)[
-   6 points: 42 seconds][]$?s193531&(s394320|s394321|s457512)[
+Description      : Finishing move that consumes combo points to increase attack speed by $s1%. Lasts longer per combo point.
+   1 point  : 12 seconds
+   2 points: 18 seconds
+   3 points: 24 seconds
+   4 points: 30 seconds
+   5 points: 36 seconds$?s193531|((s394320|s394321|s457512)&!s193531)[
+   6 points: 42 seconds][]$?s193531&(s394320|s394321|s457512)[
    7 points: 48 seconds][]
 Tooltip          : Attack speed increased by $w1%.
 
@@ -6228,15 +6229,15 @@ Effects          :
                    Base Value: 100 | Scaled Value: 100 | Target: [at Self (18)]
 #4 (id=826459)   : Dummy (3)
                    Base Value: 8 | Scaled Value: 8
-Description      : Finishing move that launches explosive Black Powder at all nearby enemies dealing Physical damage. Deals reduced damage beyond $s4 targets.$?s382511[ All nearby targets with your Find Weakness suffer an additional $382511s1% damage as Shadow.][]
-
-   1 point  : ${$m1*1} damage
-   2 points: ${$m1*2} damage
-   3 points: ${$m1*3} damage
-   4 points: ${$m1*4} damage
-   5 points: ${$m1*5} damage$?s193531|((s394320|s394321)&!s193531)[
-   6 points: ${$m1*6} damage][]$?s193531&(s394320|s394321)[
-   7 points: ${$m1*7} damage][]
+Description      : Finishing move that launches explosive Black Powder at all nearby enemies dealing Physical damage. Deals reduced damage beyond $s4 targets.$?s382511[ All nearby targets with your Find Weakness suffer an additional $382511s1% damage as Shadow.][]
+
+   1 point  : ${$m1*1} damage
+   2 points: ${$m1*2} damage
+   3 points: ${$m1*3} damage
+   4 points: ${$m1*4} damage
+   5 points: ${$m1*5} damage$?s193531|((s394320|s394321)&!s193531)[
+   6 points: ${$m1*6} damage][]$?s193531&(s394320|s394321)[
+   7 points: ${$m1*7} damage][]
 
 
 Name             : Black Powder (id=319190) [Spell Family (8)] 
@@ -6338,8 +6339,8 @@ Effects          :
                    Base Value: 15 | Scaled Value: 15 | Misc Value: 7
                    Affected Spells: Backstab (53), Gloomblade (200758), Backstab (1269209), Gloomblade (1269214)
                    Family Flags: 2, 109
-Description      : $?s200758[Gloomblade][Backstab] has $s2% increased critical strike chance.
-
+Description      : $?s200758[Gloomblade][Backstab] has $s2% increased critical strike chance.
+
 While behind your target, Backstab critical strikes grant Find Weakness for $s1 sec.
 
 Name             : Improved Shuriken Storm (id=319951) [Spell Family (8), Passive] 
@@ -6358,8 +6359,8 @@ Effects          :
                    Base Value: 15 | Scaled Value: 15 | Misc Value: 7 | Target: Self (1)
                    Affected Spells: Shuriken Storm (197835), Shuriken Storm (1269340)
                    Family Flags: 127
-Description      : Shuriken Storm has $s2% increased critical strike chance.
-
+Description      : Shuriken Storm has $s2% increased critical strike chance.
+
 Shuriken Storm critical strikes grant Find Weakness for $s1 sec.
 
 Name             : Echoing Reprimand (desc=Kyrian) (id=323547) [Spell Family (8)] 
@@ -6390,11 +6391,11 @@ Effects          :
                    Modified By: Shadow Blades (121471 effect#3), Broadside (193356 effect#3)
 #4 (id=834337)   : Energize Power (30)
                    Base Value: 0 | Scaled Value: 0 | Resource: energy | Target: Self (1)
-Description      : Deal $s1 Arcane damage to an enemy, extracting their anima to Animacharge a combo point for $323558d.
-
-Damaging finishing moves that consume the same number of combo points as your Animacharge function as if they consumed $s2 combo points.
-
-|cFFFFFFFFAwards $s3 combo $lpoint:points;.|r
+Description      : Deal $s1 Arcane damage to an enemy, extracting their anima to Animacharge a combo point for $323558d.
+
+Damaging finishing moves that consume the same number of combo points as your Animacharge function as if they consumed $s2 combo points.
+
+|cFFFFFFFFAwards $s3 combo $lpoint:points;.|r
 
 
 Name             : Echoing Reprimand (desc=Kyrian) (id=323558) [Spell Family (8)] 
@@ -6417,8 +6418,8 @@ Effects          :
 #1 (id=812561)   : Apply Aura (6) | Set Power Point Charge (494)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 2 | Target: Self (1)
 Description      : $@spelldesc323547
-Tooltip          : Rogue's second combo point is Animacharged. 
-
+Tooltip          : Rogue's second combo point is Animacharged. 
+
 Damaging finishing moves using exactly 2 combo points deal damage as if 7 combo points are consumed.
 
 Name             : Echoing Reprimand (desc=Kyrian) (id=323559) [Spell Family (8)] 
@@ -6442,8 +6443,8 @@ Effects          :
 #1 (id=812562)   : Apply Aura (6) | Set Power Point Charge (494)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 3 | Target: Self (1)
 Description      : $@spelldesc323547
-Tooltip          : Rogue's third combo point is Animacharged. 
-
+Tooltip          : Rogue's third combo point is Animacharged. 
+
 Damaging finishing moves using exactly 3 combo points deal damage as if 7 combo points are consumed.
 
 Name             : Echoing Reprimand (desc=Kyrian) (id=323560) [Spell Family (8)] 
@@ -6467,8 +6468,8 @@ Effects          :
 #1 (id=812563)   : Apply Aura (6) | Set Power Point Charge (494)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 4 | Target: Self (1)
 Description      : $@spelldesc323547
-Tooltip          : Rogue's fourth combo point is Animacharged. 
-
+Tooltip          : Rogue's fourth combo point is Animacharged. 
+
 Damaging finishing moves using exactly 4 combo points deal damage as if 7 combo points are consumed.
 
 Name             : Flagellation (desc=Venthyr) (id=323654) [Spell Family (8)] 
@@ -6567,8 +6568,8 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=813417)   : School Damage (2): physical
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | AP Coefficient: 2.2 | Target: Targeted Enemy (6)
-Description      : Embed a bone spike in the target, dealing $s1 Physical damage every $t2 sec until they die.
-
+Description      : Embed a bone spike in the target, dealing $s1 Physical damage every $t2 sec until they die.
+
 Attacking with Serrated Bone Spike causes all of your active bone spikes to fracture and strike your current target, increasing initial damage by $s3% per spike.
 Tooltip          : Bleeding for $w2 every $t sec.
 
@@ -6641,10 +6642,10 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1
 #7 (id=874064)   : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
-Description      : Infect the target's blood, dealing $o1 Nature damage over $d. If the target survives its full duration, they suffer an additional $328306s1 damage and you gain $s6 use of any Stealth ability for $347037d.
-
-Cooldown reduced by $s3 sec if Sepsis does not last its full duration.
-
+Description      : Infect the target's blood, dealing $o1 Nature damage over $d. If the target survives its full duration, they suffer an additional $328306s1 damage and you gain $s6 use of any Stealth ability for $347037d.
+
+Cooldown reduced by $s3 sec if Sepsis does not last its full duration.
+
 |cFFFFFFFFAwards $s7 combo $lpoint:points;.|r
 Tooltip          : Suffering $w1 Nature damage every $t1 sec, and $328306s1 when the poison ends.
 
@@ -6696,10 +6697,10 @@ Effects          :
                    Base Value: 300 | Scaled Value: 300 | Target: Targeted Enemy (6)
 #4 (id=821132)   : Apply Aura (6) | Dummy (4)
                    Base Value: 30 | Scaled Value: 30 | Target: Targeted Enemy (6)
-Description      : Embed a bone spike in the target, dealing $s1 Physical damage and $324073s1 Bleed damage every $324073t1 sec until they die or leave combat. 
-
-Refunds a charge when target dies.
-
+Description      : Embed a bone spike in the target, dealing $s1 Physical damage and $324073s1 Bleed damage every $324073t1 sec until they die or leave combat. 
+
+Refunds a charge when target dies.
+
 |cFFFFFFFFAwards 1 combo point plus 1 additional per active bone spike.|r
 
 Name             : Serrated Bone Spike (id=328548) 
@@ -6862,8 +6863,8 @@ Effects          :
                    Base Value: 45 | Scaled Value: 45 | Target: Self (1)
 #2 (id=840290)   : Apply Aura (6) | Dummy (4)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
-Description      : Mutilate deals an additional $s1% Bleed damage over ${$340431d+2} sec.
-
+Description      : Mutilate deals an additional $s1% Bleed damage over ${$340431d+2} sec.
+
 Envenom damage increased by $s2% for each Bleed you have on the target.
 
 Name             : Zoldyck Insignia (id=340083) [Spell Family (8), Passive] 
@@ -7790,8 +7791,8 @@ Effects          :
 #4 (id=887549)   : Apply Aura (6) | Set Power Point Charge (494)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 5 | Target: Self (1)
 Description      : $@spelldesc323547
-Tooltip          : Rogue's fourth combo point is Animacharged. 
-
+Tooltip          : Rogue's fourth combo point is Animacharged. 
+
 Damaging finishing moves using exactly 4 combo points deal damage as if 7 combo points are consumed.
 
 Name             : Resounding Clarity (id=354837) [Spell Family (8), Hidden] 
@@ -7829,8 +7830,8 @@ Effects          :
 #1 (id=887552)   : Apply Aura (6) | Set Power Point Charge (494)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 5 | Target: Self (1)
 Description      : $@spelldesc323547
-Tooltip          : Rogue's fifth combo point is Animacharged. 
-
+Tooltip          : Rogue's fifth combo point is Animacharged. 
+
 Damaging finishing moves using exactly 5 combo points deal damage as if 7 combo points are consumed.
 
 Name             : Seeds of Rampant Growth (id=356218) [Spell Family (8), Hidden] 
@@ -7862,7 +7863,7 @@ Effects          :
 #2 (id=890194)   : Apply Aura (6) | Modify Critical Strike% (290)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
 Description      : $@spelldesc356362
-Tooltip          : Haste increased by $s1%.
+Tooltip          : Haste increased by $s1%.
 Critical strike chance increased by $s2%.
 
 Name             : Fragments of the Elder Antlers (id=356375) [Spell Family (8), Hidden] 
@@ -7965,8 +7966,8 @@ Effects          :
                    Family Flags: 8, 16, 20, 28, 68
 #3 (id=1250577)  : Apply Aura (6) | Dummy (4)
                    Base Value: 80 | Scaled Value: 80 | Target: Targeted Enemy (6)
-Description      : Carve a deathmark into an enemy, dealing $o1 Bleed damage and restoring $s3 Energy to you over $d. Damage dealt to the target by your Garrote, Rupture, and Lethal Poisons is increased by $s2%.
-
+Description      : Carve a deathmark into an enemy, dealing $o1 Bleed damage and restoring $s3 Energy to you over $d. Damage dealt to the target by your Garrote, Rupture, and Lethal Poisons is increased by $s2%.
+
 Each time you apply a Lethal Poison to the target, apply it twice.
 Tooltip          : Bleeding for $w1 damage and restoring $w3 Energy to $@auracaster every $t sec. Damage taken from $@auracaster's Garrote, Rupture, and Lethal Poisons increased by $w2%.
 
@@ -8243,14 +8244,14 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 364926 | Target: Self (1)
 #4 (id=905375)   : Apply Aura (6) | Cast Linked Spell w/ Value (285): Toxic Onslaught
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 364928 | Target: Self (1)
-Description      : $?pc91397[Gain the legendary effect of $@spellname354837:
-
-$@spelldesc354837]?pc91400[Gain the legendary effect of $@spellname354703:
-
-$@spelldesc354703]?pc91398[Gain the legendary effect of $@spellname354731:
-
-$@spelldesc354731]?pc91399[Gain the legendary effect of $@spellname354473:
-
+Description      : $?pc91397[Gain the legendary effect of $@spellname354837:
+
+$@spelldesc354837]?pc91400[Gain the legendary effect of $@spellname354703:
+
+$@spelldesc354703]?pc91398[Gain the legendary effect of $@spellname354731:
+
+$@spelldesc354731]?pc91399[Gain the legendary effect of $@spellname354473:
+
 $@spelldesc354473][Gain a legendary effect of your chosen Covenant.]
 
 Name             : Resounding Clarity (id=364925) [Spell Family (8), Passive, Hidden] 
@@ -8554,8 +8555,8 @@ Aura Interrupt   : Raid Encounter Start or M+ Start (40)
 Effects          :
 #1 (id=1012585)  : Energize Power (30)
                    Base Value: 100 | Scaled Value: 100 | Resource: energy | Target: Self (1)
-Description      : Restore $s1 Energy.
-
+Description      : Restore $s1 Energy.
+
 When your Energy is reduced below $469779s2, drink a Thistle Tea.
 
 Name             : Improved Poisons (id=381624) [Spell Family (8), Passive] 
@@ -8970,10 +8971,10 @@ Effects          :
                    Base Value: 80 | Scaled Value: 80 | Target: Self (1)
                    Affected Spells: Ambush (8676), Ambush (385897), Ambush (430023)
                    Family Flags: 9
-Description      : Using Pistol Shot with Opportunity has a $279876s1% chance to make your next Ambush usable without Stealth.
-
-Chance to trigger this effect matches the chance for Sinister Strike to grant Opportunity.
-
+Description      : Using Pistol Shot with Opportunity has a $279876s1% chance to make your next Ambush usable without Stealth.
+
+Chance to trigger this effect matches the chance for Sinister Strike to grant Opportunity.
+
 Ambush damage increased by $s2%.
 
 Name             : Fan the Hammer (id=381846) [Spell Family (8), Passive] 
@@ -8998,8 +8999,8 @@ Effects          :
                    Family Flags: 108
 #3 (id=1046162)  : Apply Aura (6) | Dummy (4)
                    Base Value: 20 | Scaled Value: 20 | Target: Self (1)
-Description      : When you gain Opportunity, gain $m1 additional $Lcharge:charges;. Max ${$s2+1} charges.
-
+Description      : When you gain Opportunity, gain $m1 additional $Lcharge:charges;. Max ${$s2+1} charges.
+
 Pistol Shot consumes $m1 additional $Lcharge:charges; of Opportunity to fire $m1 additional $Lbullet:bullets;. Additional shots deal $s3% reduced damage.
 
 Name             : Combat Stamina (id=381877) [Spell Family (8), Passive] 
@@ -9017,7 +9018,7 @@ Effects          :
 #2 (id=1092655)  : Dummy (3)
                    Base Value: 3 | Scaled Value: 3
 Description      : Stamina increased by $<stam>%.
-Variables        : $pvp=$?a134735[${$s2}][${1}]
+Variables        : $pvp=$?a134735[${$s2}][${1}]
 $stam=${$s1*$<pvp>}
 
 Name             : Deft Maneuvers (id=381878) [Spell Family (8), Passive] 
@@ -9275,8 +9276,8 @@ Effects          :
                    Base Value: 10 | Scaled Value: 10 | Misc Value: 18 | Target: Self (1)
                    Affected Spells: Deadly Poison (2818), Deadly Poison (2823), Crippling Poison (3408), Crippling Poison (3409), Numbing Poison (5760), Numbing Poison (5761), Wound Poison (8679), Wound Poison (8680), Deadly Poison (113780), Crippling Poison (115196), Instant Poison (315584), Instant Poison (315585), Slaughter Poison (323660), Numbing Poison (359078), Atrophic Poison (381637), Amplifying Poison (381664), Amplifying Poison (383414), Atrophic Poison (392388), Instant Poison (394326), Wound Poison (394327), Amplifying Poison (394328)
                    Family Flags: 14, 16, 28, 45, 68, 83
-Description      : Your weapon poisons have $s8% increased application chance and now deal damage as Shadow instead of Nature.
-
+Description      : Your weapon poisons have $s8% increased application chance and now deal damage as Shadow instead of Nature.
+
 Shadow damage increased by $s2%.
 
 Name             : The First Dance (id=382505) [Spell Family (8), Passive] 
@@ -9551,8 +9552,8 @@ Effects          :
                    Base Value: -5 | Scaled Value: -5 | Misc Value: 14 | Target: Self (1)
                    Affected Spells: Ambush (8676), Ambush (385897), Ambush (430023)
                    Family Flags: 9
-Description      : Ambush has a chance to grant Opportunity. Chance to trigger this effect is $s1% of the chance for Sinister Strike to grant Opportunity.
-
+Description      : Ambush has a chance to grant Opportunity. Chance to trigger this effect is $s1% of the chance for Sinister Strike to grant Opportunity.
+
 Energy cost of Ambush reduced by $s2.
 
 Name             : Amplifying Poison (id=383414) [Spell Family (8)] 
@@ -9665,10 +9666,10 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
 #6 (id=1019027)  : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
-Description      : Release a powerful poison from your weapons and inject it into your target, dealing $s2 Nature damage instantly and an additional $o4 Nature damage over $d. 
-
-Each time you apply a Lethal Poison to a target affected by Kingsbane, Kingsbane damage increases by $394095s1%, up to ${$394095s1*$394095u}%.
-
+Description      : Release a powerful poison from your weapons and inject it into your target, dealing $s2 Nature damage instantly and an additional $o4 Nature damage over $d. 
+
+Each time you apply a Lethal Poison to a target affected by Kingsbane, Kingsbane damage increases by $394095s1%, up to ${$394095s1*$394095u}%.
+
 |cFFFFFFFFAwards $s6 combo $lpoint:points;.|r
 Tooltip          : Suffering $w4 Nature damage every $t4 sec.
 
@@ -9958,7 +9959,7 @@ Effects          :
                    Base Value: -10 | Scaled Value: -10 | Misc Value: 0x7f | Target: Self (1)
                    Affected School(s): All
 Description      : $@spelldesc341532
-Tooltip          : Movement speed increased by $w1%.
+Tooltip          : Movement speed increased by $w1%.
 Damage taken reduced by $w2%.
 
 Name             : Audacity (id=386270) [Spell Family (8)] 
@@ -10430,8 +10431,8 @@ Effects          :
 #6 (id=1105233)  : Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Max Stacks (37)
                    Base Value: 2 | Scaled Value: 2 | Misc Value: 37 | Misc Value 2: 2943 (Label) | Target: Self (1)
                    Affected Spells (Label): Shadow Techniques (196911)
-Description      : Gain $s1 additional max combo point.
-
+Description      : Gain $s1 additional max combo point.
+
 Your finishing moves that consume more than $s3 combo points have increased effects, and your finishing moves deal $s4% increased damage.
 
 Name             : Devious Stratagem (id=394321) [Spell Family (8), Passive] 
@@ -10460,8 +10461,8 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | Misc Value: 22 | Target: Self (1)
                    Affected Spells: Rupture (1943), Weaponmaster (193536), Eviscerate (245691), Secret Technique (280719), Secret Technique (280720), Secret Technique (282449), Secret Technique (282480), Black Powder (319175), Black Powder (319190), Rupture (360826), Internal Bleeding (381628), Rupture (394031), Crimson Tempest (1247227), Secret Technique (1269560), Black Powder (1269565), Rupture (1270203), Secret Technique (1305994)
                    Family Flags: 20, 32, 44, 81, 95, 100
-Description      : Gain $s1 additional max combo point.
-
+Description      : Gain $s1 additional max combo point.
+
 Your finishing moves that consume more than $s3 combo points have increased effects, and your finishing moves deal $s4% increased damage.
 
 Name             : Instant Poison (id=394326) [Spell Family (8)] 
@@ -10934,7 +10935,7 @@ Effects          :
                    Base Value: 6 | Scaled Value: 6 | PvP Coefficient: 0.5 | Target: Self (1)
 #2 (id=1080613)  : Apply Aura (6) | Dummy (4)
                    Base Value: 4 | Scaled Value: 4 | PvP Coefficient: 0.5 | Target: Self (1)
-Description      : Shadow Dance grants you Symbols of Death for $s1 sec and extends the duration of Rupture by $s2 sec. 
+Description      : Shadow Dance grants you Symbols of Death for $s1 sec and extends the duration of Rupture by $s2 sec. 
 
 Tooltip          : Shadow Dance grants you Symbols of Death for $s1 sec and extends the duration of Rupture by $s2 sec.
 
@@ -11139,8 +11140,8 @@ Attributes       : Passive (6), Not In Spellbook (143), Do Not Log on Learn (355
 Effects          :
 #1 (id=1096990)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
-Description      : Envenom or Kingsbane apply Caustic Spatter for $421976d. Limit 1.
-
+Description      : Envenom or Kingsbane apply Caustic Spatter for $421976d. Limit 1.
+
 Caustic Spatter causes $421976s1% of your Nature damage dealt to splash onto other nearby enemies, reduced beyond $421976s2 targets.
 
 Name             : Caustic Spatter (id=421976) [Spell Family (8)] 
@@ -11175,8 +11176,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 2694 (Label) | Target: Targeted Enemy (6)
                    Affected Spells (Label): Ambush (385794), Mutilate (385802), Mutilate (385806)
 Description      : $@spelldesc421975
-Tooltip          : $w1% of Nature damage taken from $@auracaster splashes onto other nearby enemies.$?$w3>0[
-
+Tooltip          : $w1% of Nature damage taken from $@auracaster splashes onto other nearby enemies.$?$w3>0[
+
 Nature damage taken from $@auracaster increased by $w3%.][]
 
 Name             : Caustic Spatter (id=421979) [Spell Family (8)] 
@@ -11243,7 +11244,7 @@ Effects          :
                    Base Value: 30 | Scaled Value: 30 | Target: Self (1)
 Description      : Envenom additionally empowers itself, causing an Envenomous Explosion dealing $426581s1 Nature damage to all nearby enemies when cast with Envenom active. Deals reduced damage beyond $s2 targets. If Envenomous Explosion deals damage to a single target, it is increased by $s3%.
 Tooltip          : Envenom additionally empowers itself, causing an Envenomous Explosion dealing $426581s1 Nature damage to all nearby enemies when cast with Envenom active. Deals reduced damage beyond $s2 targets. If Envenomous Explosion deals damage to a single target, it is increased by $s3%.
-Variables        : $targetBonus=${$cond($gt($s1,0),1,0)}
+Variables        : $targetBonus=${$cond($gt($s1,0),1,0)}
 $targetBonusAlso=${$s1}
 
 Name             : Rogue Outlaw 10.2 Class Set 2pc (id=422907) [Spell Family (8), Passive, Hidden] 
@@ -11347,8 +11348,8 @@ Effects          :
                    Base Value: 150 | Scaled Value: 150 | PvP Coefficient: 1.66667 | Target: Self (1)
 #3 (id=1098992)  : Apply Aura (6) | Dummy (4)
                    Base Value: 35 | Scaled Value: 35 | PvP Coefficient: 0.285714 | Target: Self (1)
-Description      : Bleed damage increased by $s1%.
-
+Description      : Bleed damage increased by $s1%.
+
 Targets below $s3% health instantly bleed out and take fatal damage when the remaining Bleed damage you would deal to them exceeds $s2% of their remaining health.
 
 Name             : Graceful Guile (id=423647) [Spell Family (8), Passive] 
@@ -11365,7 +11366,7 @@ Effects          :
 #1 (id=1099803)  : Apply Aura (6) | Modify Cooldown Charge (Category) (411)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 2190 (Category) | Target: Self (1)
                    Affected Spells (Category): Feint (1966)
-Description      : Feint has $m1 additional $Lcharge:charges;.
+Description      : Feint has $m1 additional $Lcharge:charges;.
 
 
 Name             : Stillshroud (id=423662) [Spell Family (8), Passive] 
@@ -11383,7 +11384,7 @@ Effects          :
                    Base Value: -50 | Scaled Value: -50 | Misc Value: 11 | Target: Self (1)
                    Affected Spells: Shroud of Concealment (114018)
                    Family Flags: 71
-Description      : Shroud of Concealment has $s1% reduced cooldown.
+Description      : Shroud of Concealment has $s1% reduced cooldown.
 
 
 Name             : Featherfoot (id=423683) [Spell Family (8), Passive] 
@@ -11437,8 +11438,8 @@ Effects          :
                    Base Value: 115191 | Scaled Value: 115191 | Trigger Spell: 1784 | Target: Self (1)
 #2 (id=1100577)  : Apply Aura (6) | Dummy (4)
                    Base Value: 3000 | Scaled Value: 3000 | Target: Self (1)
-Description      : Blade Flurry does not lose duration during Adrenaline Rush.
-
+Description      : Blade Flurry does not lose duration during Adrenaline Rush.
+
 Adrenaline Rush does not lose duration while Stealthed.
 
 Name             : Underhanded Upper Hand (SnD) (id=424066) [Spell Family (8), Hidden] 
@@ -11633,7 +11634,7 @@ Effects          :
 #3 (id=1115210)  : Apply Aura (6) | Apply Percent Modifier w/ Label (218): Spell Effect 1 (3)
                    Base Value: 8 | Scaled Value: 8 | Misc Value: 3 | Misc Value 2: 173 (Label) | Target: Self (1)
                    Affected Spells (Label): Crimson Vial (185311), Crimson Vial (212198), Crimson Vial (354494)
-Description      : Increases healing received by $s1%.
+Description      : Increases healing received by $s1%.
 
 
 Name             : Natureblight (id=426568) [Spell Family (8)] 
@@ -11697,7 +11698,7 @@ Effects          :
                    Base Value: 100 | Scaled Value: 100 | Misc Value: 14 | Target: Self (1)
                    Affected Spells: Kidney Shot (408), Kidney Shot (426589)
                    Family Flags: 21
-Description      : Kidney Shot has $s1% increased cooldown and Energy cost, and now creates shadow clones to stun all other nearby enemies.
+Description      : Kidney Shot has $s1% increased cooldown and Energy cost, and now creates shadow clones to stun all other nearby enemies.
 
 
 Name             : Kidney Shot (id=426589) [Spell Family (8)] 
@@ -11744,8 +11745,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 426593 | Target: Targeted Enemy (6)
 #3 (id=1338222)  : Trigger Spell (64): Goremaw's Bite
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1309274 | Target: Self (1)
-Description      : Lash out at your target and $s1 additional nearby enemies, inflicting $426592s1 Shadow damage and causing them to Bleed for $426593o1 damage over $426593d.
-
+Description      : Lash out at your target and $s1 additional nearby enemies, inflicting $426592s1 Shadow damage and causing them to Bleed for $426593o1 damage over $426593d.
+
 $1309274s2% of all damage from Finishing Moves is repeated as Shadow, split evenly among affected enemies.
 
 Name             : Goremaw's Bite (id=426592) [Spell Family (8)] 
@@ -12051,10 +12052,10 @@ Effects          :
 #2 (id=1114701)  : Energize Power (30)
                    Base Value: 2 | Scaled Value: 2 | Resource: combo_points | Target: Self (1)
                    Modified By: Shadow Blades (121471 effect#2), Broadside (193356 effect#2), Improved Ambush (381620 effect#1), Double Trouble (1214934 effect#2), Triple Threat (1214935 effect#2), Jackpot (1214937 effect#2)
-Description      : Ambush the target, causing $s1 Physical damage.$?s383281[
-
-Has a $193315s3% chance to hit an additional time, making your next Pistol Shot half cost and double damage.][]
-
+Description      : Ambush the target, causing $s1 Physical damage.$?s383281[
+
+Has a $193315s3% chance to hit an additional time, making your next Pistol Shot half cost and double damage.][]
+
 |cFFFFFFFFAwards $s2 combo $lpoint:points;$?s383281[ each time it strikes][].|r
 
 Name             : Take 'em by Surprise (id=430035) [Spell Family (8)] 
@@ -12107,10 +12108,10 @@ Attributes       : Passive (6), Not In Spellbook (143), Do Not Log on Learn (355
 Effects          :
 #1 (id=1135423)  : Apply Aura (6) | Dummy (4)
                    Base Value: 10000 | Scaled Value: 10000 | Target: Self (1)
-Description      : $?a137036[Sinister Strike]?s200758[Gloomblade][Backstab] and $?a137036[Ambush][Shadowstrike] now also strike with an Unseen Blade dealing $441144s1 damage. Targets struck are Fazed for $441224d.
-
-Fazed enemies take $441224s1% more damage from you and cannot parry your attacks.
-
+Description      : $?a137036[Sinister Strike]?s200758[Gloomblade][Backstab] and $?a137036[Ambush][Shadowstrike] now also strike with an Unseen Blade dealing $441144s1 damage. Targets struck are Fazed for $441224d.
+
+Fazed enemies take $441224s1% more damage from you and cannot parry your attacks.
+
 This effect may occur once every $459485d.
 
 Name             : Fazed (id=441224) [Spell Family (8)] 
@@ -12322,8 +12323,8 @@ Attributes       : Passive (6), Not In Spellbook (143), Do Not Log on Learn (355
 Effects          :
 #1 (id=1135766)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
-Description      : Taking damage from an area-of-effect attack while Feint is active or dodging while Evasion is active refreshes your opportunity to strike with Unseen Blade.
-
+Description      : Taking damage from an area-of-effect attack while Feint is active or dodging while Evasion is active refreshes your opportunity to strike with Unseen Blade.
+
 This effect may only occur once every $proccooldown sec.
 
 Name             : Nimble Flurry (id=441367) [Spell Family (8), Passive] 
@@ -12405,8 +12406,8 @@ Effects          :
                    Base Value: 10 | Scaled Value: 10 | PvP Coefficient: 0.5 | Misc Value: 5 | Target: Self (1)
                    Affected Spells: Sap (6770)
                    Family Flags: 7, 31
-Description      : Blind and Shroud of Concealment have $s1% reduced cooldown.
-
+Description      : Blind and Shroud of Concealment have $s1% reduced cooldown.
+
 Pick Pocket and Sap have $s2 yd increased range.
 
 Name             : Coup de Grace (id=441423) [Spell Family (8), Passive] 
@@ -12443,8 +12444,8 @@ Effects          :
                    Base Value: 6000 | Scaled Value: 6000 | Target: Self (1)
 #2 (id=1313710)  : Apply Aura (6) | Dummy (4)
                    Base Value: 6000 | Scaled Value: 6000 | Target: Self (1)
-Description      : Activating $?a137036[Adrenaline Rush][Shadow Blades] creates a cloud of smoke for $441587d, allowing attacks from within the cloud to apply Fazed, stacking up to $441640m2 additional $Ltime:times;.
-
+Description      : Activating $?a137036[Adrenaline Rush][Shadow Blades] creates a cloud of smoke for $441587d, allowing attacks from within the cloud to apply Fazed, stacking up to $441640m2 additional $Ltime:times;.
+
 Effect persists for $?a137036[${$s1/1000}][${$s2/1000}] sec after leaving the cloud.
 
 Name             : Cloud Cover (id=441587) [Spell Family (8)] 
@@ -12596,8 +12597,8 @@ Effects          :
                    Base Value: 50 | Scaled Value: 50 | Target: Self (1)
                    Affected Spells: Fatebound Coin (Tails) (452538)
                    Family Flags: 25
-Description      : Flip a Fatebound Coin each time a finishing move consumes $s1 or more combo points. Heads increases the damage of your attacks by ${$452923s4+$452923s1}%, lasting $452923d or until you flip Tails. Tails deals $452538s1 Cosmic damage to your target.
-
+Description      : Flip a Fatebound Coin each time a finishing move consumes $s1 or more combo points. Heads increases the damage of your attacks by ${$452923s4+$452923s1}%, lasting $452923d or until you flip Tails. Tails deals $452538s1 Cosmic damage to your target.
+
 For each time the same face is flipped in a row, Heads increases damage by an additional $452923s1% and Tails increases its damage by $452917s1%.
 
 Name             : Fatebound Coin (Tails) (id=452538) [Spell Family (8)] 
@@ -12798,8 +12799,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #3 (id=1160700)  : Apply Aura (6) | Modify Min Speed% (305) | Attributes: Suppress Points Stacking (6)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Flip a Fatebound Coin each time a finishing move consumes $452536s1 or more combo points. Tails deals $s1 Cosmic damage to your target.
-
+Description      : Flip a Fatebound Coin each time a finishing move consumes $452536s1 or more combo points. Tails deals $s1 Cosmic damage to your target.
+
 For each time the same face is flipped in a row, Tails increases its damage by $s1%.
 Tooltip          : Fatebound Coin damage increased by $w1%.$?a454300[ Leech increased by ${$W2}.1%.][]
 
@@ -12833,9 +12834,9 @@ Effects          :
                    Base Value: 8 | Scaled Value: 8 | Target: Self (1)
 #5 (id=1170663)  : Apply Aura (6) | Modify Min Speed% (305) | Attributes: Suppress Points Stacking (6)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Flip a Fatebound Coin each time a finishing move consumes $452536s1 or more combo points. Heads increases the damage of your attacks by ${$s3+$s1}%, lasting $d or until you flip Tails.
-
-For each time the same face is flipped in a row, Heads increases damage by an additional $s1%.
+Description      : Flip a Fatebound Coin each time a finishing move consumes $452536s1 or more combo points. Heads increases the damage of your attacks by ${$s3+$s1}%, lasting $d or until you flip Tails.
+
+For each time the same face is flipped in a row, Heads increases damage by an additional $s1%.
 
 Tooltip          : Damage increased by $w1%.$?a454300[ Leech increased by ${$W3}.1%.][]
 
@@ -13316,8 +13317,8 @@ Effects          :
                    Base Value: -20 | Scaled Value: -20 | Misc Value: 23 | Target: Self (1)
                    Affected Spells: Cloak of Shadows (31224)
                    Family Flags: 48
-Description      : Evasion reduces magical damage taken by ${-$s1}%. 
-
+Description      : Evasion reduces magical damage taken by ${-$s1}%. 
+
 Cloak of Shadows reduces physical damage taken by ${-$s2}%.
 
 Name             : Deathstalker's Mark (id=457052) [Spell Family (8), Passive] 
@@ -13337,12 +13338,12 @@ Effects          :
                    Base Value: 3 | Scaled Value: 3 | Target: Self (1)
 #2 (id=1161759)  : Apply Aura (6) | Dummy (4)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
-Description      : $?c1[Garrote][Shadowstrike] applies $s1 stacks of Deathstalker's Mark to your target, unless Deathstalker's Mark is already active. You learn Mark for Death.
-
-When you spend $s2 or more combo points on attacks against a Marked target you consume an application of Deathstalker's Mark, dealing $457157s1 Plague damage.
-
-$@spellicon1293340
-$@spellname1293340
+Description      : $?c1[Garrote][Shadowstrike] applies $s1 stacks of Deathstalker's Mark to your target, unless Deathstalker's Mark is already active. You learn Mark for Death.
+
+When you spend $s2 or more combo points on attacks against a Marked target you consume an application of Deathstalker's Mark, dealing $457157s1 Plague damage.
+
+$@spellicon1293340
+$@spellname1293340
 $@spelldesc1293340
 
 Name             : Hunt Them Down (id=457054) [Spell Family (8), Passive] 
@@ -13377,7 +13378,7 @@ Attributes       : Passive (6), Allow While Stealthed (37), Not an Action (92), 
 Effects          :
 #1 (id=1161717)  : Apply Aura (6) | Dummy (4)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
-Description      : Damage dealt to targets other than your Marked target deals $s1% Plague damage to your Marked target.
+Description      : Damage dealt to targets other than your Marked target deals $s1% Plague damage to your Marked target.
 
 
 Name             : Lingering Darkness (id=457056) [Spell Family (8), Passive] 
@@ -13423,8 +13424,8 @@ Attributes       : Passive (6), Not In Spellbook (143), Aura Points On Client (2
 Effects          :
 #1 (id=1161720)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : When you consume the final Deathstalker's Mark from a target or your target dies, gain $457280s1 Energy and Darkest Night, causing your next $?c1[Envenom][Eviscerate] cast with 5 or more combo points to critically strike, deal $457280s2% additional damage, and apply $457280s3 stacks of Deathstalker's Mark to the target if no other Deathstalker's Mark is active.
-
+Description      : When you consume the final Deathstalker's Mark from a target or your target dies, gain $457280s1 Energy and Darkest Night, causing your next $?c1[Envenom][Eviscerate] cast with 5 or more combo points to critically strike, deal $457280s2% additional damage, and apply $457280s3 stacks of Deathstalker's Mark to the target if no other Deathstalker's Mark is active.
+
 $?c1[Envenom][Eviscerate] cast with Darkest Night does not consume a stack of active Deathstalker's Marks.
 
 Name             : Symbolic Victory (id=457062) [Spell Family (8), Passive] 
@@ -13695,8 +13696,8 @@ Effects          :
 #4 (id=1162179)  : Apply Aura (6) | Dummy (4)
                    Base Value: 100 | Scaled Value: 100 | Target: Self (1)
 Description      : $@spelldesc457058
-Tooltip          : Your next $?c1[Envenom][Eviscerate] cast with 5 or more combo points is guaranteed to critically strike, deals $w2% additional damage, and applies $w3 stacks of Deathstalker's Mark to the target if no other Deathstalker's Mark is active.
-
+Tooltip          : Your next $?c1[Envenom][Eviscerate] cast with 5 or more combo points is guaranteed to critically strike, deals $w2% additional damage, and applies $w3 stacks of Deathstalker's Mark to the target if no other Deathstalker's Mark is active.
+
 $?c1[Envenom][Eviscerate] cast with Darkest Night does not consume a stack of active Deathstalker's Marks.
 
 Name             : Death's Arrival (id=457333) [Spell Family (8)] 
@@ -13761,8 +13762,8 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | Misc Value: 22 | Target: Self (1)
                    Affected Spells: Rupture (1943), Weaponmaster (193536), Eviscerate (245691), Secret Technique (280719), Secret Technique (280720), Secret Technique (282449), Secret Technique (282480), Black Powder (319175), Black Powder (319190), Rupture (360826), Internal Bleeding (381628), Rupture (394031), Crimson Tempest (1247227), Secret Technique (1269560), Black Powder (1269565), Rupture (1270203), Secret Technique (1305994)
                    Family Flags: 20, 32, 44, 81, 95, 100
-Description      : Gain $s1 additional max combo point.
-
+Description      : Gain $s1 additional max combo point.
+
 Your finishing moves that consume more than $s3 combo points have increased effects, and your finishing moves deal $s4% increased damage.
 
 Name             : Vile Tincture (id=458475) [Spell Family (8)] 
@@ -14169,13 +14170,13 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=1179999)  : School Damage (2): physical
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | AP Coefficient: 0.6116 | PvP Coefficient: 1.2 | Target: Targeted Enemy (6)
-Description      : Finishing move that dispatches the enemy, dealing damage per combo point:
-   1 point  : ${$m1*1} damage
-   2 points: ${$m1*2} damage
-   3 points: ${$m1*3} damage
-   4 points: ${$m1*4} damage
-   5 points: ${$m1*5} damage$?s193531|((s394320|s394321)&!s193531)[
-   6 points: ${$m1*6} damage][]$?s193531&(s394320|s394321)[
+Description      : Finishing move that dispatches the enemy, dealing damage per combo point:
+   1 point  : ${$m1*1} damage
+   2 points: ${$m1*2} damage
+   3 points: ${$m1*3} damage
+   4 points: ${$m1*4} damage
+   5 points: ${$m1*5} damage$?s193531|((s394320|s394321)&!s193531)[
+   6 points: ${$m1*6} damage][]$?s193531&(s394320|s394321)[
    7 points: ${$m1*7} damage][]
 
 Name             : Darkest Night (id=469637) [Spell Family (8), Hidden] 
@@ -14194,8 +14195,8 @@ Effects          :
 #1 (id=1184103)  : Apply Aura (6) | Dummy (4)
                    Base Value: 100 | Scaled Value: 100 | Target: Targeted Enemy (6)
 Description      : $@spelldesc457058
-Tooltip          : Your next $?c1[Envenom][Eviscerate] cast with 5 or more combo points is guaranteed to critically strike, deal $w2% additional damage, and apply $w3 stacks of Deathstalker's Mark to the target.
-
+Tooltip          : Your next $?c1[Envenom][Eviscerate] cast with 5 or more combo points is guaranteed to critically strike, deal $w2% additional damage, and apply $w3 stacks of Deathstalker's Mark to the target.
+
 $?c1[Garrote][Shadowstrike] does not apply Deathstalker's Mark while you have Darkest Night.
 
 Name             : Death Perception (id=469642) [Spell Family (8), Passive] 
@@ -14222,10 +14223,10 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | PvP Coefficient: 0.6 | Misc Value: 33 | Target: Self (1)
                    Affected Spells: Shadow Blades (121471), Shadow Blades (279043)
                    Family Flags: 78
-Description      : Find Weakness increases the damage of finishing moves by $s1%.
-
-Shadow Dance increases the damage of finishing moves by $s2%.
-
+Description      : Find Weakness increases the damage of finishing moves by $s1%.
+
+Shadow Dance increases the damage of finishing moves by $s2%.
+
 Shadow Blades increases the damage of finishing moves by $s3%.
 
 Name             : Thistle Tea (id=469779) [Spell Family (8), Passive] 
@@ -14260,8 +14261,8 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 #2 (id=1185470)  : Apply Aura (6) | Dummy (4)
                    Base Value: 2 | Scaled Value: 2 | Target: Self (1)
-Description      : $?a137035[Shadow Dance]?a137036[Adrenaline Rush][Kingsbane] supercharges $m1 combo $Lpoint:points;.
-
+Description      : $?a137035[Shadow Dance]?a137036[Adrenaline Rush][Kingsbane] supercharges $m1 combo $Lpoint:points;.
+
 Damaging finishing moves consume a supercharged combo point to function as if they spent $m2 additional combo $Lpoint:points;.
 
 Name             : Supercharge (id=470398) [Spell Family (8), Hidden] 
@@ -14281,8 +14282,8 @@ Effects          :
 #1 (id=1185581)  : Apply Aura (6) | Set Power Point Charge (494)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 1 | Target: Self (1)
 Description      : $@spelldesc470347
-Tooltip          : Rogue's first combo point is supercharged. 
-
+Tooltip          : Rogue's first combo point is supercharged. 
+
 Damaging finishing moves consume a supercharged combo point to function as if they spent $470347s2 additional combo points.
 
 Name             : Supercharge (id=470406) [Spell Family (8), Hidden] 
@@ -14302,8 +14303,8 @@ Effects          :
 #1 (id=1185593)  : Apply Aura (6) | Set Power Point Charge (494)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 2 | Target: Self (1)
 Description      : $@spelldesc470347
-Tooltip          : Rogue's second combo point is supercharged. 
-
+Tooltip          : Rogue's second combo point is supercharged. 
+
 Damaging finishing moves consume a supercharged combo point to function as if they spent $470347s2 additional combo points.
 
 Name             : Supercharge (id=470409) [Spell Family (8), Hidden] 
@@ -14325,8 +14326,8 @@ Effects          :
 #1 (id=1185598)  : Apply Aura (6) | Set Power Point Charge (494)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 3 | Target: Self (1)
 Description      : $@spelldesc470347
-Tooltip          : Rogue's third combo point is supercharged. 
-
+Tooltip          : Rogue's third combo point is supercharged. 
+
 Damaging finishing moves consume a supercharged combo point to function as if they spent $470347s2 additional combo points.
 
 Name             : Supercharge (id=470412) [Spell Family (8), Hidden] 
@@ -14348,8 +14349,8 @@ Effects          :
 #1 (id=1185603)  : Apply Aura (6) | Set Power Point Charge (494)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 4 | Target: Self (1)
 Description      : $@spelldesc470347
-Tooltip          : Rogue's fourth combo point is supercharged. 
-
+Tooltip          : Rogue's fourth combo point is supercharged. 
+
 Damaging finishing moves consume a supercharged combo point to function as if they spent $470347s2 additional combo points.
 
 Name             : Supercharge (id=470414) [Spell Family (8), Hidden] 
@@ -14371,8 +14372,8 @@ Effects          :
 #1 (id=1185605)  : Apply Aura (6) | Set Power Point Charge (494)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 5 | Target: Self (1)
 Description      : $@spelldesc470347
-Tooltip          : Rogue's fifth combo point is supercharged. 
-
+Tooltip          : Rogue's fifth combo point is supercharged. 
+
 Damaging finishing moves consume a supercharged combo point to function as if they spent $470347s2 additional combo points.
 
 Name             : Supercharge (id=470415) [Spell Family (8), Hidden] 
@@ -14394,8 +14395,8 @@ Effects          :
 #1 (id=1185606)  : Apply Aura (6) | Set Power Point Charge (494)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 6 | Target: Self (1)
 Description      : $@spelldesc470347
-Tooltip          : Rogue's sixth combo point is supercharged. 
-
+Tooltip          : Rogue's sixth combo point is supercharged. 
+
 Damaging finishing moves consume a supercharged combo point to function as if they spent $470347s2 additional combo points.
 
 Name             : Supercharge (id=470416) [Spell Family (8), Hidden] 
@@ -14415,8 +14416,8 @@ Effects          :
 #1 (id=1185607)  : Apply Aura (6) | Set Power Point Charge (494)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 7 | Target: Self (1)
 Description      : $@spelldesc470347
-Tooltip          : Rogue's seventh combo point is supercharged. 
-
+Tooltip          : Rogue's seventh combo point is supercharged. 
+
 Damaging finishing moves consume a supercharged combo point to function as if they spent $470347s2 additional combo points.
 
 Name             : Forced Induction (id=470668) [Spell Family (8), Passive] 
@@ -14480,7 +14481,7 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), In
 Effects          :
 #1 (id=1186197)  : School Damage (2): physical
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | AP Coefficient: 1.18 | Target: Targeted Enemy (6)
-Description      : $@spelldesc470669
+Description      : $@spelldesc470669
 
 
 Name             : The First Dance (id=470677) [Spell Family (8)] 
@@ -14690,14 +14691,14 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Do Not Sheath (18), No
 Effects          :
 #1 (id=1197464)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Roll the dice of fate, providing a combat enhancement of random power for $d.
-
-1 set or better: Add $1214937s1% increased chance to gain Opportunity.
-
-2 sets or better: Add increased combo point generation.
-
-3 sets or better: Add $1214937s4% bonus to Restless Blades' effect.
-
+Description      : Roll the dice of fate, providing a combat enhancement of random power for $d.
+
+1 set or better: Add $1214937s1% increased chance to gain Opportunity.
+
+2 sets or better: Add increased combo point generation.
+
+3 sets or better: Add $1214937s4% bonus to Restless Blades' effect.
+
 Jackpot: Add $1214937s5% increased critical strike chance.
 Tooltip          : Gained a random combat enhancement.
 
@@ -14747,8 +14748,8 @@ Effects          :
                    Family Flags: 9, 98
                    Modified By: Dragon-Bone Dice (1259481 effect#2)
 Description      : $@spelldesc1214774
-Tooltip          : Sinister Strike has a $w1% increased chance to strike twice and grant Opportunity.
-
+Tooltip          : Sinister Strike has a $w1% increased chance to strike twice and grant Opportunity.
+
 Sinister Strike and Ambush generate $w2 additional combo $Lpoint:points; and deal $w3% increased damage.
 
 Name             : Triple Threat (id=1214935) [Spell Family (8)] 
@@ -14782,10 +14783,10 @@ Effects          :
                    Family Flags: 77
                    Modified By: Dragon-Bone Dice (1259481 effect#3)
 Description      : $@spelldesc1214774
-Tooltip          : Sinister Strike has a $w1% increased chance to strike twice and grant Opportunity.
-
-Sinister Strike and Ambush generate $w2 additional combo $Lpoint:points; and deal $w3% increased damage.
-
+Tooltip          : Sinister Strike has a $w1% increased chance to strike twice and grant Opportunity.
+
+Sinister Strike and Ambush generate $w2 additional combo $Lpoint:points; and deal $w3% increased damage.
+
 Restless Blades cooldown reduction increased by $w4%.
 
 Name             : Jackpot (id=1214937) [Spell Family (8)] 
@@ -14822,12 +14823,12 @@ Effects          :
                    Base Value: 10 | Scaled Value: 10 | Target: Self (1)
                    Modified By: Dragon-Bone Dice (1259481 effect#4)
 Description      : $@spelldesc1214774
-Tooltip          : Sinister Strike has a $w1% increased chance to strike twice and grant Opportunity.
-
-Sinister Strike and Ambush generate $w2 additional combo $Lpoint:points; and deal $w3% increased damage.
-
-Restless Blades cooldown reduction increased by $w4%.
-
+Tooltip          : Sinister Strike has a $w1% increased chance to strike twice and grant Opportunity.
+
+Sinister Strike and Ambush generate $w2 additional combo $Lpoint:points; and deal $w3% increased damage.
+
+Restless Blades cooldown reduction increased by $w4%.
+
 Critical strike chance increased by $w5%.
 
 Name             : Rogue Assassination 11.1 Class Set 2pc (id=1215719) [Spell Family (8), Passive, Hidden] 
@@ -14937,8 +14938,8 @@ Effects          :
                    Base Value: 40 | Scaled Value: 40 | PvP Coefficient: 0.5 | Target: Self (1)
 #2 (id=1200925)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
-Description      : Roll the Bones has a $s1% increased chance of granting additional combat enhancements and also applies $m2 $Lstack:stacks; of |cFFFFFFFF Winning Streak!|r for each combat enhancement granted.
-
+Description      : Roll the Bones has a $s1% increased chance of granting additional combat enhancements and also applies $m2 $Lstack:stacks; of |cFFFFFFFF Winning Streak!|r for each combat enhancement granted.
+
 Stacks applied by Roll the Bones can exceed the normal |cFFFFFFFFWinning Streak!|r maximum of $1215720s2.
 
 Name             : Winning Streak! (id=1217078) [Spell Family (8)] 
@@ -15102,8 +15103,8 @@ Attributes       : Is Ability (4), Spellbook Hidden Until Overridden (335), Allo
 Effects          :
 #1 (id=1220649)  : Dummy (3)
                    Base Value: 25 | Scaled Value: 25 | Target: Current Target (25)
-Description      : Casts damaging abilities for use in combat, rotating through them based on priority.
-
+Description      : Casts damaging abilities for use in combat, rotating through them based on priority.
+
 The global cooldown of abilities used through the Single-Button Assistant is $s1% longer.
 
 Name             : Recuperate (id=1231411) 
@@ -15217,10 +15218,10 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Resource: combo_points | Target: Self (1)
 #4 (id=1249262)  : Dummy (3)
                    Base Value: 5 | Scaled Value: 5
-Description      : Slash all enemies within $A1 yds dealing $s1 damage. Deals reduced damage beyond $s4 targets.
-
-Copy the longest Garrote and Rupture on the enemies you hit onto up to $s2 other enemies. 
-
+Description      : Slash all enemies within $A1 yds dealing $s1 damage. Deals reduced damage beyond $s4 targets.
+
+Copy the longest Garrote and Rupture on the enemies you hit onto up to $s2 other enemies. 
+
 |cFFFFFFFFAwards $s3 combo $lpoint:points;.|r
 
 Name             : Motivated Murderer (id=1247993) [Spell Family (8), Passive] 
@@ -15366,8 +15367,8 @@ Attributes       : Passive (6), Can Proc From Procs (122), Not In Spellbook (143
 Effects          :
 #1 (id=1252175)  : Apply Aura (6) | Dummy (4)
                    Base Value: 7 | Scaled Value: 7 | Target: Self (1)
-Description      : Every $s1 coin flips, keep a lucky coin that bends you towards your fate for $1248971d. Your Agility is increased by $1248971s1%, the damage and bonuses of Fatebound Coins are increased by $1248971s3%, and coin flips are $1248971s5% more likely to match the same face as the last flip.
-
+Description      : Every $s1 coin flips, keep a lucky coin that bends you towards your fate for $1248971d. Your Agility is increased by $1248971s1%, the damage and bonuses of Fatebound Coins are increased by $1248971s3%, and coin flips are $1248971s5% more likely to match the same face as the last flip.
+
 Coin flips do not count toward finding a lucky coin while you have a lucky coin.
 
 Name             : Lucky Coin (id=1248971) [Spell Family (8)] 
@@ -15927,8 +15928,8 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 23 | Target: Self (1)
                    Affected Spells: Between the Eyes (315341)
                    Family Flags: 111
-Description      : The cooldown of Between the Eyes is reduced by ${-$s1/1000} sec.
-
+Description      : The cooldown of Between the Eyes is reduced by ${-$s1/1000} sec.
+
 Between the Eyes increases your damage dealt by an additional $s2%.
 
 Name             : Dragon-Bone Dice (id=1259481) [Spell Family (8), Passive] 
@@ -15953,11 +15954,11 @@ Effects          :
 #4 (id=1268619)  : Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Effect 5 (33)
                    Base Value: 5 | Scaled Value: 5 | Misc Value: 33 | Misc Value 2: 5707 (Label) | Target: Self (1)
                    Affected Spells (Label): One of a Kind (1214933), Double Trouble (1214934), Triple Threat (1214935), Jackpot (1214937)
-Description      : The bonuses granted by your Roll the Bones are stronger.
-
-Bonuses to chance for Sinister Strike to strike twice are $s1% greater.
-Bonuses to Sinister Strike and Ambush damage are $s2% greater.
-Bonuses to Restless Blades cooldown reduction are $s3% greater.
+Description      : The bonuses granted by your Roll the Bones are stronger.
+
+Bonuses to chance for Sinister Strike to strike twice are $s1% greater.
+Bonuses to Sinister Strike and Ambush damage are $s2% greater.
+Bonuses to Restless Blades cooldown reduction are $s3% greater.
 Jackpot's bonus to critical strike chance is $s4% greater.
 
 Name             : Zero In (id=1259485) [Spell Family (8), Passive] 
@@ -16626,7 +16627,7 @@ Attributes       : Passive (6), Not In Spellbook (143), Do Not Log on Learn (355
 Effects          :
 #1 (id=1280072)  : Apply Aura (6) | Modify Total Stat% (137)
                    Base Value: 3 | Scaled Value: 3 | Stat: Agi | Target: Self (1)
-Description      : Increases your Agility by $s1%.
+Description      : Increases your Agility by $s1%.
 
 
 Name             : Deep Cuts (id=1267216) [Spell Family (8), Passive] 
@@ -16647,7 +16648,7 @@ Effects          :
                    Base Value: 6 | Scaled Value: 6 | Misc Value: 22 | Target: Self (1)
                    Affected Spells: Kidney Shot (408), Rupture (1943), Dispatch (2098), Envenom (32645), Killing Spree (51690), Killing Spree (57841), Killing Spree (57842), Eviscerate (196819), Eviscerate (245691), Secret Technique (280719), Secret Technique (280720), Secret Technique (282449), Secret Technique (282480), Between the Eyes (315341), Black Powder (319175), Black Powder (319190), Eviscerate (328082), Rupture (360826), Rupture (394031), Killing Spree (424556), Kidney Shot (426589), Coup de Grace (441776), Dispatch (Coup de Grace) (462140), Dispatch (Coup de Grace) (462239), Dispatch (Coup de Grace) (462240), Eviscerate (Coup de Grace) (462241), Eviscerate (Coup de Grace) (462242), Eviscerate (Coup de Grace) (462243), Eviscerate (Coup de Grace) (462244), Eviscerate (Coup de Grace) (462247), Eviscerate (Coup de Grace) (462248), Dispatch (467059), Killing Spree (1235074), Killing Spree (1235097), Killing Spree (1235100), Killing Spree (1248603), Eviscerate (1269205), Secret Technique (1269560), Black Powder (1269565), Rupture (1270203), Secret Technique (1305994)
                    Family Flags: 17, 20, 21, 32, 35, 44, 55, 92, 111, 112
-Description      : Your finishing moves deal $s1% increased damage.
+Description      : Your finishing moves deal $s1% increased damage.
 
 
 Name             : Danger Sense (id=1267220) [Spell Family (8), Passive, Hidden] 
@@ -16710,8 +16711,8 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | Misc Value: 22 | Target: Self (1)
                    Affected Spells: Gloomblade (200758), Secret Technique (282449), Black Powder (319190), Eviscerate (328082), Rupture (394031), Goremaw's Bite (426592), Deathstalker's Mark (457157), Hunt Them Down (457193), Eviscerate (Coup de Grace) (462244), Eviscerate (Coup de Grace) (462247), Eviscerate (Coup de Grace) (462248), Lashe Macabre (1264397), Eviscerate (1269205), Backstab (1269209), Gloomblade (1269214), Goremaw's Bite (1269217), Shadowstrike (1269336), Shuriken Storm (1269340), Shuriken Toss (1269343), Secret Technique (1269560), Black Powder (1269565), Rupture (1270203), Deathstalker's Mark (1273061), Secret Technique (1305994)
                    Family Flags: 123
-Description      : Shadow damage increased by $s2%.
-
+Description      : Shadow damage increased by $s2%.
+
 Shadow Clones have a $s1% chance to trigger Shadow Techniques' effect.
 
 Name             : Ancient Arts (id=1268939) [Spell Family (8), Passive] 
@@ -16726,7 +16727,7 @@ Attributes       : Passive (6), Not In Spellbook (143), Do Not Log on Learn (355
 Effects          :
 #1 (id=1280510)  : Apply Aura (6) | Dummy (4)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
-Description      : After attacks that generate combo points, if $s1 or more stacks of Shadow Techniques remain, your next damaging finishing move will expend them to generate combo points up to your max.
+Description      : After attacks that generate combo points, if $s1 or more stacks of Shadow Techniques remain, your next damaging finishing move will expend them to generate combo points up to your max.
 
 
 Name             : Ancient Arts (id=1269163) [Spell Family (8)] 
@@ -16915,7 +16916,7 @@ Effects          :
                    Base Value: 100 | Scaled Value: 100 | Target: [at Self (18)]
 #4 (id=1281476)  : Dummy (3)
                    Base Value: 8 | Scaled Value: 8
-Description      : $@spelldesc319175
+Description      : $@spelldesc319175
 
 
 Name             : Ancient Arts (id=1269579) [Spell Family (8), Hidden] 
@@ -16963,7 +16964,8 @@ Triggered By     : Ancient Arts (1269584)
 Attributes       : Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Do Not Sheath (18), No Threat (42), Suppress Caster Procs (112), Suppress Target Procs (113), Do Not Display Range (126), Allow Cast While Casting (135), No Aura Log (202), No Attack Parry (248), Aura Points On Client (268), Allow Cast While Channeling (308), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=1281512)  : Summon Guardian (28)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 144961 | Misc Value 2: 3726 | Target: at Area (87)
+                   Base Value: 1 | Scaled Value: 1 | Summon NPC ID: 144961 | Summon Properties ID: 3726 | Control Type: Guardian (1) | Slot: None (0) | Target: at Area (87)
+                   Summon Flags: Join Summoners Spawn Group (9), Despawn When Expired (11), Unit Clutter (22)
 Description      : $@spelldesc1268932
 
 Name             : Eviscerate (id=1269630) [Spell Family (8)] 
@@ -17470,10 +17472,10 @@ Effects          :
                    Family Flags: 122
 #2 (id=1294597)  : Apply Aura (6) | Dummy (4)
                    Base Value: 50 | Scaled Value: 50 | Target: Self (1)
-Description      : Shadow Clones deal $s1% increased damage.
-
-Cheap Shot creates a Shadow Clone to Shadowstrike the target for $s2% of normal damage as Shadow.
-
+Description      : Shadow Clones deal $s1% increased damage.
+
+Cheap Shot creates a Shadow Clone to Shadowstrike the target for $s2% of normal damage as Shadow.
+
 Kidney Shot creates a Shadow Clone to Eviscerate the target for $s2% of normal damage as Shadow.
 
 Name             : Rogue - Midnight PrePatch - 11.2 Class Set 2pc (id=1283637) [Spell Family (8), Passive, Hidden] 
@@ -17526,7 +17528,7 @@ Effects          :
                    Base Value: 10 | Scaled Value: 10 | PvP Coefficient: 0.33 | Target: Self (1)
 #4 (id=1298120)  : Apply Aura (6) | Modify Guardian Damage Done% (531)
                    Base Value: 10 | Scaled Value: 10 | PvP Coefficient: 0.33 | Target: Self (1)
-Description      : Damage done increased by $s1%.
+Description      : Damage done increased by $s1%.
 
 
 Name             : Hemotoxin (id=1291471) [Spell Family (8)] 

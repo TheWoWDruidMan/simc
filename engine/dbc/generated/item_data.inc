@@ -68271,7 +68271,7 @@ static const dbc_item_data_t::stats_t __item_stats_data[68270] = {
   { 73,  5259, 0.000000f },
 };
 
-// Items, ilevel 33-1300, wow build 12.1.7.71263
+// Items, ilevel 33-1300, wow build 12.1.7.71586
 
 static const std::array<dbc_item_data_t, 16384> __item_data_chunk0 { {
   { "Worn Shortsword",     25, 0x00000000, 0x00002000, 0x00, 1, 1, 0, 0, 1, 21, 2, 7, 2, 2600, 0.500000f, 0.000000f, 0, 0, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
@@ -75698,7 +75698,7 @@ static const std::array<dbc_item_data_t, 16384> __item_data_chunk0 { {
   { "Staff of the Shadow Flame",  19356, 0x00000000, 0x00002200, 0x00, 29, 25, 0, 0, 4, 17, 2, 10, 1, 3600, 0.300000f, 0.000000f, &__item_stats_data[6113], 5, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Herald of Woe",  19357, 0x00000000, 0x00002000, 0x00, 29, 25, 0, 0, 4, 17, 2, 5, 1, 3600, 0.250000f, 0.000000f, &__item_stats_data[6118], 4, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Draconic Maul",  19358, 0x00000000, 0x00002000, 0x00, 29, 25, 0, 0, 4, 17, 2, 5, 1, 3600, 0.250000f, 0.000000f, &__item_stats_data[6122], 3, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
-  { "Lok'amir il Romathis",  19360, 0x00000000, 0x00002200, 0x00, 29, 25, 0, 0, 4, 13, 2, 4, 1, 2600, 0.250000f, 0.000000f, &__item_stats_data[6125], 4, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
+  { "Lok'the author il Romathis",  19360, 0x00000000, 0x00002200, 0x00, 29, 25, 0, 0, 4, 13, 2, 4, 1, 2600, 0.250000f, 0.000000f, &__item_stats_data[6125], 4, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Ashjre'thul, Crossbow of Smiting",  19361, 0x00000000, 0x00002000, 0x00, 29, 25, 0, 0, 4, 26, 2, 18, 1, 3000, 0.400000f, 0.000000f, &__item_stats_data[5873], 2, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Doom's Edge",  19362, 0x00080000, 0x00002000, 0x00, 29, 25, 0, 0, 4, 13, 2, 0, 1, 2600, 0.700000f, 0.000000f, &__item_stats_data[6129], 3, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },
   { "Crul'shorukh, Edge of Chaos",  19363, 0x00080000, 0x00002000, 0x00, 29, 25, 0, 0, 4, 13, 2, 0, 1, 2600, 0.700000f, 0.000000f, &__item_stats_data[6132], 2, 0xffff, 0xffffffffffffffff, { 0, 0, 0 }, 0, 0, 0, 0, 0, 0 },

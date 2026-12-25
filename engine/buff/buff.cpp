@@ -1907,6 +1907,11 @@ timespan_t buff_t::refresh_duration( timespan_t new_duration ) const
       return new_duration;
     case buff_refresh_behavior::TICK:
     {
+      // BracketSim (25 Dec 2026): a buff whose period was set to zero after construction keeps the TICK rule but has no
+      // tick event; refresh the full duration instead of reading a null event.
+      if ( !tick_event )
+        return new_duration;
+
       assert( tick_event );
       timespan_t residual = remains() % static_cast<tick_t*>( tick_event )->tick_time;
       if ( sim->debug )
@@ -3018,14 +3023,14 @@ void buff_t::aura_gain()
     {
       if ( !player->is_sleeping() )
       {
-        sim->print_log( "{} gains {} (value={:.7g}, time_duration_multiplier={:.7g})", *player, buff_display_name,
-                        current_value, get_time_duration_multiplier() );
+        sim->print_log( "{} gains {} (value={:.7g}, time_duration_multiplier={:.7g}), duration={}", *player, buff_display_name,
+                        current_value, get_time_duration_multiplier(), remains() > 0_s ? remains() : buff_duration() );
       }
     }
     else
     {
-      sim->print_log( "Raid gains {} (value={:.7g}, time_duration_multiplier={:.7g})", buff_display_name, current_value,
-                      get_time_duration_multiplier() );
+      sim->print_log( "Raid gains {} (value={:.7g}, time_duration_multiplier={:.7g}), duration={}", buff_display_name, current_value,
+                      get_time_duration_multiplier(), remains() > 0_s ? remains() : buff_duration() );
     }
   }
 }
@@ -3085,8 +3090,7 @@ void buff_t::merge( const buff_t& other )
 #ifndef NDEBUG
   if ( stack_uptime.size() != other.stack_uptime.size() )
   {
-    sim->error( "buff_t::merge {} from {} stack_uptime vector not of equal length.\n", *this,
-                 source_name() );
+    sim->error( SEVERE, "buff_t::merge {} from {} stack_uptime vector not of equal length.\n", *this, source_name() );
     assert( false );
   }
 #endif
@@ -4383,6 +4387,25 @@ bool damage_buff_t::is_affecting_crit_chance( const spell_data_t* s )
   }
 
   return false;
+}
+
+double damage_buff_t::get_initial_multiplier( const damage_buff_modifier_t& mod ) const
+{
+  if ( mod.dynamic_buff_multipliers.empty() )
+    return mod.initial_multiplier;
+
+  double multiplier = mod.initial_multiplier - 1.0;
+
+  // Iterate over dynamic buff multipliers, check they are currently active, and apply if they are
+  for ( const std::pair<buff_t*, double>& dynamic_buff_multiplier : mod.dynamic_buff_multipliers )
+  {
+    if ( dynamic_buff_multiplier.first->check() )
+    {
+      multiplier *= 1.0 + dynamic_buff_multiplier.second;
+    }
+  }
+
+  return 1.0 + multiplier;
 }
 
 double damage_buff_t::get_mod_multiplier( const damage_buff_modifier_t& mod ) const

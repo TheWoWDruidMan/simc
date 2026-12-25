@@ -1,4 +1,4 @@
-SimulationCraft 1210-01 for World of Warcraft 12.1.7.71263 Live
+SimulationCraft 1210-01 for World of Warcraft 12.1.7.71586 Live
 Name             : Invisibility (id=66) [Spell Family (3)] 
 Class            : Mage
 School           : Arcane
@@ -23,8 +23,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 35009 | Target: Self (1)
 #3 (id=40)       : None (0)
                    Base Value: 100 | Scaled Value: 100
-Description      : Turns you invisible over $66d, reducing threat each second. While invisible, you are untargetable by enemies. Lasts $32612d. Taking any action cancels the effect.$?a382293[
-
+Description      : Turns you invisible over $66d, reducing threat each second. While invisible, you are untargetable by enemies. Lasts $32612d. Taking any action cancels the effect.$?a382293[
+
 Increases your movement speed by $382293s1% for $337278d.][]
 Tooltip          : Fading.
 
@@ -47,8 +47,8 @@ Attributes       : Not Shapeshifted (16), DoT Stacking Rule (103), Do Not Chain 
 Effects          :
 #1 (id=75)       : Trigger Missiles (32): Frostbolt | Attributes: Add Target (Dest) Combat Reach to AOE (11), Area Effects Use Target Radius (17)
                    Base Value: 1 | Scaled Value: 1 | Chain Multiplier: 1 | Trigger Spell: 228597 | Chain Targets: 1 | Target: Targeted Enemy (6)
-Description      : Launches a bolt of frost at the enemy, causing $228597s1 Frost damage and slowing movement speed by $205708s1% for $205708d.$?a1246769[
-
+Description      : Launches a bolt of frost at the enemy, causing $228597s1 Frost damage and slowing movement speed by $205708s1% for $205708d.$?a1246769[
+
 |CFFffffffApplies $1246769s1 $lstack:stacks; of Freezing.|R][]
 
 Name             : Cone of Cold (id=120) [Spell Family (3)] 
@@ -71,14 +71,14 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | SP Coefficient: 0.43125 | Radius: 12 yards | Target: Enemies in Cone to Targeted Enemy (104)
                    Modified By: Rollin' Hot (1219035 effect#2)
 Description      : Targets in a cone in front of you take $s1 Frost damage and $?a386763[are frozen in place for $386770d][have movement slowed by $205708s1% for $205708d].
-Variables        : $arctic1=$?s31674[${1.01}][${1}]
-$arctic2=$?s31675[${1.02}][${$<arctic1>}]
-$arctic3=$?s31676[${1.03}][${$<arctic2>}]
-$arctic4=$?s31677[${1.04}][${$<arctic3>}]
-$arctic5=$?s31678[${1.05}][${$<arctic4>}]
-$piercing1=$?s11151[${1.02}][${1}]
-$piercing2=$?s12952[${1.04}][${$<piercing1>}]
-$piercing3=$?s12953[${1.06}][${$<piercing2>}]
+Variables        : $arctic1=$?s31674[${1.01}][${1}]
+$arctic2=$?s31675[${1.02}][${$<arctic1>}]
+$arctic3=$?s31676[${1.03}][${$<arctic2>}]
+$arctic4=$?s31677[${1.04}][${$<arctic3>}]
+$arctic5=$?s31678[${1.05}][${$<arctic4>}]
+$piercing1=$?s11151[${1.02}][${1}]
+$piercing2=$?s12952[${1.04}][${$<piercing1>}]
+$piercing3=$?s12953[${1.06}][${$<piercing2>}]
 $mult=${$<arctic5>*$<piercing3>}
 
 Name             : Frost Nova (id=122) [Spell Family (3)] 
@@ -109,14 +109,14 @@ Effects          :
                    Modified By: Rollin' Hot (1219035 effect#2)
 Description      : Blasts enemies within $A2 yds of you for $s2 Frost damage and freezes them in place for $d. Damage may interrupt the freeze effect.
 Tooltip          : Frozen in place.
-Variables        : $arctic1=$?s31674[${1.01}][${1}]
-$arctic2=$?s31675[${1.02}][${$<arctic1>}]
-$arctic3=$?s31676[${1.03}][${$<arctic2>}]
-$arctic4=$?s31677[${1.04}][${$<arctic3>}]
-$arctic5=$?s31678[${1.05}][${$<arctic4>}]
-$piercing1=$?s11151[${1.02}][${1}]
-$piercing2=$?s12952[${1.04}][${$<piercing1>}]
-$piercing3=$?s12953[${1.06}][${$<piercing2>}]
+Variables        : $arctic1=$?s31674[${1.01}][${1}]
+$arctic2=$?s31675[${1.02}][${$<arctic1>}]
+$arctic3=$?s31676[${1.03}][${$<arctic2>}]
+$arctic4=$?s31677[${1.04}][${$<arctic3>}]
+$arctic5=$?s31678[${1.05}][${$<arctic4>}]
+$piercing1=$?s11151[${1.02}][${1}]
+$piercing2=$?s12952[${1.04}][${$<piercing1>}]
+$piercing3=$?s12953[${1.06}][${$<piercing2>}]
 $mult=${$<arctic5>*$<piercing3>}
 
 Name             : Fireball (id=133) [Spell Family (3)] 
@@ -141,8 +141,8 @@ Effects          :
 #1 (id=91)       : School Damage (2): fire | Attributes: Chain from Initial Target (7), Add Target (Dest) Combat Reach to AOE (11), Area Effects Use Target Radius (17)
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | SP Coefficient: 3.88125 | PvP Coefficient: 2.592 | Chain Multiplier: 1 | Chain Targets: 1 | Target: Targeted Enemy (6)
                    Modified By: Rollin' Hot (1219035 effect#2)
-Description      : Throws a fiery ball that causes $s1 Fire damage.$?a157642[
-
+Description      : Throws a fiery ball that causes $s1 Fire damage.$?a157642[
+
 Each time your Fireball fails to critically strike a target, it gains a stacking $157644s1% increased critical strike chance. Effect ends when Fireball critically strikes.][]
 
 Name             : Remove Curse (id=475) [Spell Family (3)] 
@@ -189,8 +189,8 @@ Effects          :
 #3 (id=740027)   : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: none | Target: Self (1)
                    Modified By: Rollin' Hot (1219035 effect#2)
-Description      : Causes an explosion of magic around the caster, dealing $s2 Arcane damage to all enemies within $A2 yards.$?a137021[
-
+Description      : Causes an explosion of magic around the caster, dealing $s2 Arcane damage to all enemies within $A2 yards.$?a137021[
+
 |cFFFFFFFFGenerates $s1 Arcane Charge if any targets are hit.|r][]
 
 Name             : Arcane Intellect (id=1459) [Spell Family (3)] 
@@ -214,8 +214,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Radius: 100 yards | Target: Targeted Ally or Raid (118)
 #3 (id=1356090)  : Remove Aura (203): Arcane Intellect Highlight
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1271907 | Radius: 100 yards | Target: Targeted Ally or Raid (118)
-Description      : Infuses the target with brilliance, increasing their Intellect by $s1% for $d.  
-
+Description      : Infuses the target with brilliance, increasing their Intellect by $s1% for $d.  
+
 If the target is in your party or raid, all party and raid members will be affected.
 Tooltip          : Intellect increased by $w1%.
 
@@ -246,8 +246,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 0.25 | Misc Value: 12 | Target: Self (1)
 #3 (id=594)      : Apply Aura (6) | Mechanic Immunity (77)
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 0.25 | Misc Value: 7 | Target: Self (1)
-Description      : Teleports you forward $A1 yds or until reaching an obstacle, and frees you from all stuns and bonds.$?a382289[
-
+Description      : Teleports you forward $A1 yds or until reaching an obstacle, and frees you from all stuns and bonds.$?a382289[
+
 Gain a shield that absorbs $382289s1% of your maximum health for $382290d after you Blink.][]
 Tooltip          : Blinking.
 
@@ -274,10 +274,10 @@ Effects          :
 #2 (id=630)      : Dummy (3)
                    Base Value: 8 | Scaled Value: 8
                    Modified By: Rollin' Hot (1219035 effect#2)
-Description      : Calls down a pillar of fire, burning all enemies within the area for $s1 Fire damage. Deals reduced damage beyond $s2 targets.$?a205037[
-
-Leaves behind a patch of flames that burns enemies within it for ${$205470d*$205472s1} Fire damage over $205470d.][]
-
+Description      : Calls down a pillar of fire, burning all enemies within the area for $s1 Fire damage. Deals reduced damage beyond $s2 targets.$?a205037[
+
+Leaves behind a patch of flames that burns enemies within it for ${$205470d*$205472s1} Fire damage over $205470d.][]
+
 |cFFFFFFFFThis spell is cast at a selected location.|r
 
 Name             : Counterspell (id=2139) [Spell Family (3)] 
@@ -327,10 +327,10 @@ Effects          :
 #2 (id=1154626)  : Dummy (3)
                    Base Value: 30 | Scaled Value: 30 | Target: Self (1)
                    Modified By: Rollin' Hot (1219035 effect#2)
-Description      : Scorches an enemy for $s1 Fire damage.
-
-When cast on a target below $s2% health, Scorch is a guaranteed critical strike.
-
+Description      : Scorches an enemy for $s1 Fire damage.
+
+When cast on a target below $s2% health, Scorch is a guaranteed critical strike.
+
 Castable while moving.
 
 Name             : Shoot (id=5019) 
@@ -379,7 +379,7 @@ Effects          :
                    Family Flags: 11
 #4 (id=1242863)  : Apply Aura (6) | Decrease Movement Speed% (33)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : |cFFFFFFFFRequires Clearcasting|r
+Description      : |cFFFFFFFFRequires Clearcasting|r
 Launches ${($d/$t1)+1} waves of Arcane Missiles at the enemy over $5143d, causing a total of ${($d/$t1)*$7268s1} Arcane damage.
 
 Name             : Arcane Missiles (id=7268) [Spell Family (3)] 
@@ -464,11 +464,11 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
                    Affected Spells: Ice Barrier (11426)
                    Family Flags: 32
-Description      : Shields you with ice, absorbing $<shield> damage$?s235297[ and increasing your armor by $s3%][] for $d.
-
+Description      : Shields you with ice, absorbing $<shield> damage$?s235297[ and increasing your armor by $s3%][] for $d.
+
 Melee attacks against you reduce the attacker's movement speed by $205708s1%.
-Tooltip          : Absorbs $w1 damage.
-Melee attackers slowed by $205708s1%.$?s1244069[
+Tooltip          : Absorbs $w1 damage.
+Melee attackers slowed by $205708s1%.$?s1244069[
 Physical damage taken reduced by ${-$s3}%.][]
 Variables        : $shield=${$s2/100*$MHP*(1+$@versadmg)}
 
@@ -538,7 +538,7 @@ Effects          :
 #3 (id=260628)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
 Description      : $@spelldesc12846
-Tooltip          : Deals $w1 Fire damage every $t1 sec.$?$w3>0[
+Tooltip          : Deals $w1 Fire damage every $t1 sec.$?$w3>0[
 Movement speed reduced by $w3%.][]
 
 Name             : Mastery: Ignite (id=12846) [Spell Family (3), Passive] 
@@ -569,8 +569,8 @@ Effects          :
 #5 (id=1261329)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
                    Modified By: Ignition (1254756 effect#1), Wildfire (1254828 effect#1)
-Description      : Your target burns for an additional ${$s1}.1% over $12654d of the total direct damage caused by your Fireball, Fire Blast, Pyroblast$?s153561[, Meteor][], and Flamestrike. If this effect is reapplied, any remaining damage will be added to the new Ignite.$?a1254756[
-
+Description      : Your target burns for an additional ${$s1}.1% over $12654d of the total direct damage caused by your Fireball, Fire Blast, Pyroblast$?s153561[, Meteor][], and Flamestrike. If this effect is reapplied, any remaining damage will be added to the new Ignite.$?a1254756[
+
 Fire Blast causes $s2% of your Ignite to spread to $s5 nearby $Lenemy:enemies;.][]
 
 Name             : Fireball (id=13438) [Spell Family (3)] 
@@ -1062,10 +1062,10 @@ Effects          :
 #2 (id=20029)    : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: none | Target: Self (1)
                    Modified By: Impetus (383676 effect#1), Rollin' Hot (1219035 effect#2)
-Description      : Blasts the target with energy, dealing $30451s1 Arcane damage.
-
-Each Arcane Charge increases damage by $36032s1% and mana cost by $36032s5%, and reduces cast time by $36032s4%.
-
+Description      : Blasts the target with energy, dealing $30451s1 Arcane damage.
+
+Each Arcane Charge increases damage by $36032s1% and mana cost by $36032s5%, and reduces cast time by $36032s4%.
+
 |cFFFFFFFFGenerates $s2 Arcane $lCharge:Charges;.|r
 
 Name             : Ice Lance (id=30455) [Spell Family (3)] 
@@ -1088,14 +1088,14 @@ Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Redirection (35
 Effects          :
 #1 (id=20036)    : Server Side Script (77)
                    Base Value: 0 | Scaled Value: 0 | Chain Multiplier: 0.5 | Chain Targets: 1 | Target: Targeted Enemy (6)
-Description      : Quickly fling a shard of ice at the target, dealing $228598s1 Frost damage.
-
+Description      : Quickly fling a shard of ice at the target, dealing $228598s1 Frost damage.
+
 |CFFffffffShatters $1246769s4 stacks of Freezing.|R
-Variables        : $masteryMod=${$cond($gt($pl,79),1,0)}
-$masteryPoints=${$44544m4/100}
-$masteryMult=${(1+$<masteryMod>*$<masteryPoints>)}
-$fingersMult=${(2.00*$<masteryMult>)}
-
+Variables        : $masteryMod=${$cond($gt($pl,79),1,0)}
+$masteryPoints=${$44544m4/100}
+$masteryMult=${(1+$<masteryMod>*$<masteryPoints>)}
+$fingersMult=${(2.00*$<masteryMult>)}
+
 
 
 Name             : Dragon's Breath (id=31661) [Spell Family (3)] 
@@ -1131,8 +1131,8 @@ Effects          :
 #3 (id=1286449)  : Dummy (3)
                    Base Value: 12 | Scaled Value: 12
                    Modified By: Rollin' Hot (1219035 effect#2)
-Description      : Enemies in a $s3 yd cone in front of you take $s2 Fire damage and are disoriented for $d. Damage will cancel the effect.$?a235870[
-
+Description      : Enemies in a $s3 yd cone in front of you take $s2 Fire damage and are disoriented for $d. Damage will cancel the effect.$?a235870[
+
 Always deals a critical strike and contributes to Hot Streak.][]
 Tooltip          : Disoriented.
 
@@ -1281,10 +1281,10 @@ Effects          :
 #6 (id=1243641)  : Apply Aura (6) | Modify Critical Strike% (290)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc114664
-Tooltip          : Increases the damage of Arcane Blast, Arcane Missiles, Arcane Explosion, and Arcane Barrage by $36032w1%.
-
-Increases the mana cost of Arcane Blast by $36032w2%$?{$w5<0}[, and reduces the cast time of Arcane Blast by $w5%.][.]
-
+Tooltip          : Increases the damage of Arcane Blast, Arcane Missiles, Arcane Explosion, and Arcane Barrage by $36032w1%.
+
+Increases the mana cost of Arcane Blast by $36032w2%$?{$w5<0}[, and reduces the cast time of Arcane Blast by $w5%.][.]
+
 Increases the number of targets hit by Arcane Barrage for 50% damage by $36032w3.
 
 Name             : World Breaker (id=36111) [Spell Family (3)] 
@@ -1385,10 +1385,10 @@ Effects          :
 #2 (id=726826)   : Dummy (3)
                    Base Value: 40 | Scaled Value: 40 | Chain Multiplier: 1 | Target: Targeted Enemy (6)
                    Modified By: Rollin' Hot (1219035 effect#2)
-Description      : Launches bolts of arcane energy at the enemy target, causing $s1 Arcane damage. 
-
-For each Arcane Charge, deals $36032s2% additional damage$?a321526[, grants you ${$321526s1/100}.1% of your maximum mana,][]$?a231564[ and hits $231564s1 additional nearby $Ltarget:targets; for $231564s2% of its damage][].
-
+Description      : Launches bolts of arcane energy at the enemy target, causing $s1 Arcane damage. 
+
+For each Arcane Charge, deals $36032s2% additional damage$?a321526[, grants you ${$321526s1/100}.1% of your maximum mana,][]$?a231564[ and hits $231564s1 additional nearby $Ltarget:targets; for $231564s2% of its damage][].
+
 |cFFFFFFFFConsumes all Arcane Charges.|r
 
 Name             : Pyroblast Clearcasting Driver (id=44448) [Spell Family (3), Passive, Hidden] 
@@ -1422,8 +1422,8 @@ Attributes       : Not Shapeshifted (16), Aura Is Debuff (26), Spell Haste Affec
 Effects          :
 #1 (id=36371)    : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
-Description      : The target becomes a Living Bomb, taking $217694o1 Fire damage over $217694d, and then exploding to deal an additional $44461s2 Fire damage to the target and reduced damage to all other enemies within $44461A2 yds.
-
+Description      : The target becomes a Living Bomb, taking $217694o1 Fire damage over $217694d, and then exploding to deal an additional $44461s2 Fire damage to the target and reduced damage to all other enemies within $44461A2 yds.
+
 Other enemies hit by this explosion also become a Living Bomb, but this effect cannot spread further.
 Tooltip          : Causes $w1 Fire damage every $t1 sec. After $d, the target explodes, causing $w2 Fire damage to the target and all other enemies within $44461A2 yards$?$w3>0[, and spreading Living Bomb][].
 
@@ -1508,8 +1508,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 (delta=0.1) | Delay: 800_ms | Trigger Spell: 228596 | Target: Targeted Enemy (6)
 #5 (id=1289745)  : Trigger Spell (64): Flurry
                    Base Value: 0 | Scaled Value: 0 (delta=0.1) | Delay: 1200_ms | Trigger Spell: 228596 | Target: Targeted Enemy (6)
-Description      : Unleash a flurry of ice, striking the target $s1 times for a total of ${$228354s1*$s1} $?a1248002[Frostfire][Frost] damage.
-
+Description      : Unleash a flurry of ice, striking the target $s1 times for a total of ${$228354s1*$s1} $?a1248002[Frostfire][Frost] damage.
+
 |CFFffffffApplies ${$1246769s2*$s1} $lstack:stacks; of Freezing.|R
 
 Name             : Ice Block (id=45438) [Spell Family (3)] 
@@ -1549,12 +1549,12 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 #7 (id=877190)   : Apply Aura (6) | Periodic Heal% (20): every 1 seconds
                    Base Value: 6 | Scaled Value: 6 | Target: Self (1)
-Description      : Encases you in a block of ice, protecting you from all attacks and damage for $d, but during that time you cannot attack, move, or cast spells.$?a382292[
-
-While inside Ice Block, you heal for ${$382292s1*10}% of your maximum health over the duration.][]
-
+Description      : Encases you in a block of ice, protecting you from all attacks and damage for $d, but during that time you cannot attack, move, or cast spells.$?a382292[
+
+While inside Ice Block, you heal for ${$382292s1*10}% of your maximum health over the duration.][]
+
 Causes Hypothermia, preventing you from recasting Ice Block for $41425d.
-Tooltip          : Immune to all attacks and damage.
+Tooltip          : Immune to all attacks and damage.
 Cannot attack, move, or use spells.
 
 Name             : Heating Up (id=48107) [Spell Family (3)] 
@@ -1733,7 +1733,7 @@ Effects          :
 #8 (id=1316515)  : Apply Aura (6) | Modify Damage Taken% (87)
                    Base Value: 25 | Scaled Value: 25 | PvP Coefficient: 0 | Misc Value: 0x7f | Target: Self (1)
                    Affected School(s): All
-Description      : Reduces the damage your pet takes from area of effect attacks by an additional $s1%.
+Description      : Reduces the damage your pet takes from area of effect attacks by an additional $s1%.
 Reduces the range at which enemies detect your pet.
 
 Name             : Mastery: Icicles (id=76613) [Spell Family (3), Passive] 
@@ -1760,14 +1760,14 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
                    Affected Spells: Frozen Orb (84721)
                    Family Flags: 78
-Description      : Casting Frostbolt$?a381244[, Ice Lance,][] or Flurry grants you an Icicle. Casting Ice Lance causes all Icicles stored to begin launching at the target, each dealing $148022s1 Frost damage.$?a379049[
-
-Frostbolt and Flurry have a $379049s2% chance to generate $379049s1 Icicles.][]
-
-Up to $s2 Icicles can be stored. Any excess Icicles gained will be automatically launched.
-
-Increases the damage of Frozen Orb, Blizzard,$?a443739[ Frost Splinters,][] and Comet Storm by $321684s1%.
-
+Description      : Casting Frostbolt$?a381244[, Ice Lance,][] or Flurry grants you an Icicle. Casting Ice Lance causes all Icicles stored to begin launching at the target, each dealing $148022s1 Frost damage.$?a379049[
+
+Frostbolt and Flurry have a $379049s2% chance to generate $379049s1 Icicles.][]
+
+Up to $s2 Icicles can be stored. Any excess Icicles gained will be automatically launched.
+
+Increases the damage of Frozen Orb, Blizzard,$?a443739[ Frost Splinters,][] and Comet Storm by $321684s1%.
+
 Increases the damage of Ice Lance, Glacial Spike, and Ray of Frost by $321684s2%.
 
 Name             : Clearcasting (id=79684) [Spell Family (3), Passive] 
@@ -1819,13 +1819,13 @@ Effects          :
 #4 (id=809236)   : Apply Aura (6) | Modify Time Rate (399)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
                    Modified By: Echoes of Elisande (320919 effect#1)
-Description      : Warp the flow of time, increasing haste by $s1% $?a320919[and time rate by $s4% ][]for all party and raid members for $d.
-
-Allies will be unable to benefit from Bloodlust, Heroism, or Time Warp again for $57724d.$?a320920[
-
+Description      : Warp the flow of time, increasing haste by $s1% $?a320919[and time rate by $s4% ][]for all party and raid members for $d.
+
+Allies will be unable to benefit from Bloodlust, Heroism, or Time Warp again for $57724d.$?a320920[
+
 When the effect ends, all affected players are frozen in time for $356346d.][]
-Tooltip          : Haste increased by $w1%. $?$W4>0[Time rate increased by $w4%.][]$?$W3=1[
-
+Tooltip          : Haste increased by $w1%. $?$W4>0[Time rate increased by $w4%.][]$?$W3=1[
+
 When the effect ends, all affected players are frozen in time for $356346d.][]
 
 Name             : Temporal Displacement (id=80354) 
@@ -1899,8 +1899,8 @@ Effects          :
                    Base Value: 40 | Scaled Value: 40 | Misc Value: 34996 | Target: Front of Self (47)
 #4 (id=1316259)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Current Target (25)
-Description      : Launches an orb of swirling ice in front of you, dealing up to ${20*$84721s1} Frost damage to all enemies it passes through over $d. After a short delay, Frozen Orb will pursue its target. Deals reduced damage beyond $84721s2 targets.
-
+Description      : Launches an orb of swirling ice in front of you, dealing up to ${20*$84721s1} Frost damage to all enemies it passes through over $d. After a short delay, Frozen Orb will pursue its target. Deals reduced damage beyond $84721s2 targets.
+
 Enemies damaged by the Frozen Orb are slowed by $205708s1% for $205708d.
 
 Name             : Frozen Orb (id=84721) [Spell Family (3)] 
@@ -1941,10 +1941,10 @@ Effects          :
                    Base Value: 35 | Scaled Value: 35 | Target: Self (1)
 #3 (id=302842)   : Trigger Spell (64): Blazing Speed
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 108843 | Target: Self (1)
-Description      : Fatal damage instead brings you to $86949s2% health and then burns you for $87023o1% of your maximum health over $87023d.
-
-While burning, movement slowing effects are suppressed and your movement speed is increased by $108843s1%.
-
+Description      : Fatal damage instead brings you to $86949s2% health and then burns you for $87023o1% of your maximum health over $87023d.
+
+While burning, movement slowing effects are suppressed and your movement speed is increased by $108843s1%.
+
 This effect cannot occur more than once every $87024d.
 
 Name             : Cauterize (id=87023) [Spell Family (3)] 
@@ -2036,8 +2036,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | SP Coefficient: 0.21 | Target: Targeted Enemy (6)
 #2 (id=90298)    : Trigger Spell (64): Arcane Charge
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 36032 | Target: Self (1)
-Description      : Blasts the target with energy, dealing $30451s1 Arcane damage. Generates an Arcane Charge.
-
+Description      : Blasts the target with energy, dealing $30451s1 Arcane damage. Generates an Arcane Charge.
+
 Arcane Blast's damage is increased by $36032s1% per Arcane Charge, and its mana cost is increased by $36032s2% per Arcane Charge.
 
 Name             : Wizardry (desc=Passive) (id=89744) [Passive, Hidden] 
@@ -2118,8 +2118,8 @@ Effects          :
 #1 (id=120062)   : School Damage (2): fire
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | SP Coefficient: 0.98625 | PvP Coefficient: 0.92 | Target: Targeted Enemy (6)
                    Modified By: Rollin' Hot (1219035 effect#2)
-Description      : Blasts the enemy, critically striking for ${$s1*2} $?a1248002[Frostfire][Fire] damage.
-
+Description      : Blasts the enemy, critically striking for ${$s1*2} $?a1248002[Frostfire][Fire] damage.
+
 Castable while casting other spells.
 
 Name             : Alter Time (id=108978) [Spell Family (3)] 
@@ -2140,7 +2140,8 @@ Family Flags     : 67
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Trigger Cooldown On Spell Start (407), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=120234)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 58542 | Misc Value 2: 3189 | Target: at Self (18) -> at Area (87)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 58542 | Summon Properties ID: 3189 | Control Type: Guardian (1) | Slot: None (0) | Target: at Self (18) -> at Area (87)
+                   Summon Flags: Help When Summoned (1), Don't Snap Sessile To Ground (20)
 #2 (id=123139)   : Trigger Spell (64): Alter Time
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 110909 | Target: Self (1)
 #3 (id=809037)   : Dummy (3)
@@ -2183,8 +2184,8 @@ Aura Interrupt   : Action (2), Interacting (10), Attacking (12), Mount (17), Lea
 Effects          :
 #1 (id=123208)   : Trigger Spell (64): Greater Invisibility
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 110960 | Target: Self (1)
-Description      : Makes you invisible and untargetable for $110960d, removing all threat. Any action taken cancels this effect.$?a382293[
-
+Description      : Makes you invisible and untargetable for $110960d, removing all threat. Any action taken cancels this effect.$?a382293[
+
 Increases your movement speed by ${$382293s1}% for $337278d.][]
 
 Name             : Greater Invisibility (id=110960) [Spell Family (3)] 
@@ -2231,10 +2232,10 @@ Effects          :
                    Base Value: 10 | Scaled Value: 10
 #4 (id=163932)   : Dummy (3)
                    Base Value: 25 | Scaled Value: 25
-Description      : $?s431044[Frostfire Bolt][Frostbolt] has a $s1% chance to grant a charge of Fingers of Frost.
-
-Fingers of Frost causes your next Ice Lance to deal Shatter damage equal to $1246769s4 stacks of Freezing and does not consume Freezing stacks.
-
+Description      : $?s431044[Frostfire Bolt][Frostbolt] has a $s1% chance to grant a charge of Fingers of Frost.
+
+Fingers of Frost causes your next Ice Lance to deal Shatter damage equal to $1246769s4 stacks of Freezing and does not consume Freezing stacks.
+
 Maximum $44544u $Lcharge:charges;.
 
 Name             : Ring of Frost (id=113724) [Spell Family (3)] 
@@ -2260,13 +2261,14 @@ Attributes       : Not Shapeshifted (16), No Redirection (35), No Reflection (39
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=126711)   : Summon Guardian (28)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 44199 | Misc Value 2: 3018 | Target: at Area (87)
+                   Base Value: 1 | Scaled Value: 1 | Summon NPC ID: 44199 | Summon Properties ID: 3018 | Control Type: Guardian (1) | Slot: None (0) | Target: at Area (87)
+                   Summon Flags: Help When Summoned (1), Use Creature Level (8), Join Summoners Spawn Group (9), Use Summoner Faction (12)
 #2 (id=126712)   : Trigger Spell (64): Ring of Frost
                    Base Value: 10 | Scaled Value: 10 | Trigger Spell: 136511 | Target: Self (1)
 #3 (id=131422)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Radius: 6.5 - 8 yards | Target: at Area (87)
-Description      : Summons a Ring of Frost for $d at the target location. Enemies entering the ring are incapacitated for $82691d. Limit 10 targets.
-
+Description      : Summons a Ring of Frost for $d at the target location. Enemies entering the ring are incapacitated for $82691d. Limit 10 targets.
+
 When the incapacitate expires, enemies are slowed by $321329s1% for $321329d.
 
 Name             : Greater Invisibility (id=113862) [Spell Family (3)] 
@@ -2313,8 +2315,8 @@ Effects          :
 #2 (id=220453)   : Apply Aura (6) | Dummy (4)
                    Base Value: 10 | Scaled Value: 10 | Target: Targeted Enemy (6)
                    Modified By: Rollin' Hot (1219035 effect#2)
-Description      : Places a Nether Tempest on the target which deals $114923o1 Arcane damage over $114923d to the target and nearby enemies within 10 yds. Limit 1 target. Deals reduced damage to secondary targets.
-
+Description      : Places a Nether Tempest on the target which deals $114923o1 Arcane damage over $114923d to the target and nearby enemies within 10 yds. Limit 1 target. Deals reduced damage to secondary targets.
+
 Damage increased by $36032s1% per Arcane Charge.
 Tooltip          : Deals $w1 Arcane damage and an additional $w1 Arcane damage to all enemies within $114954A1 yards every $t sec.
 
@@ -2353,8 +2355,8 @@ Effects          :
                    Base Value: 4 | Scaled Value: 4 | Target: Self (1)
 #2 (id=132773)   : Apply Aura (6) | Modify Combat Rating Multiplier (405)
                    Base Value: 10 | Scaled Value: 10 | Rating: Crit | Target: Self (1)
-Description      : Your spells have a $s1% increased chance to deal a critical strike.
-
+Description      : Your spells have a $s1% increased chance to deal a critical strike.
+
 You gain $s2% more of the Critical Strike stat from all sources.
 
 Name             : Blink (id=119415) [Spell Family (3)] 
@@ -2523,7 +2525,7 @@ Effects          :
 #11 (id=1312900) : Apply Aura (6) | Modify Healing Taken% from Caster (504)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc134732
-Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
+Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
 Damage taken increased by $w2.][]
 
 Name             : Water Jet (id=135029) [Spell Family (3)] 
@@ -2741,7 +2743,8 @@ Attributes       : Not Shapeshifted (16), Allow Cast While Dead (23), Allow Whil
 Channel Interrupt: Damage (2), Action (3), Sheathing (10), Interacting (11), Looting (12), Attacking (13), Use Item (14)
 Effects          :
 #1 (id=185658)   : Summon Guardian (28)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 44199 | Misc Value 2: 3018 | Target: at Area (87)
+                   Base Value: 1 | Scaled Value: 1 | Summon NPC ID: 44199 | Summon Properties ID: 3018 | Control Type: Guardian (1) | Slot: None (0) | Target: at Area (87)
+                   Summon Flags: Help When Summoned (1), Use Creature Level (8), Join Summoners Spawn Group (9), Use Summoner Faction (12)
 #2 (id=185659)   : Trigger Spell (64): Ring of Frost
                    Base Value: 10 | Scaled Value: 10 | Trigger Spell: 136511 | Target: Self (1)
 #3 (id=185660)   : Dummy (3)
@@ -2901,8 +2904,8 @@ Attributes       : Not Shapeshifted (16), No Threat (42), Aura Points On Client 
 Effects          :
 #1 (id=212821)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Radius: 8 yards | Target: at Area (87) -> at Enemy in Area (16)
-Description      : Calls down a meteor which lands at the target location after $177345d, dealing $351140s1 Fire damage to all enemies, and burns the ground, dealing ${8*$155158s1} Fire damage over $175396d to all enemies in the area.
-
+Description      : Calls down a meteor which lands at the target location after $177345d, dealing $351140s1 Fire damage to all enemies, and burns the ground, dealing ${8*$155158s1} Fire damage over $175396d to all enemies in the area.
+
 $?a1254857[The enemy closest to the center of the Meteor's impact takes $1254857s1% increased damage. ][]Damage reduced beyond 8 targets.
 
 Name             : Meteor (id=153564) [Spell Family (3)] 
@@ -2993,8 +2996,8 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Resource: none | Target: Self (1)
 #3 (id=1179899)  : Create Area Trigger (179)
                    Base Value: 100 | Scaled Value: 100 | Misc Value: 34990 | Target: at Self (18) -> at Enemy in Area (16)
-Description      : Launches an Arcane Orb forward from your position, traveling up to 40 yds, dealing $153640s1 Arcane damage to enemies it passes through.
-
+Description      : Launches an Arcane Orb forward from your position, traveling up to 40 yds, dealing $153640s1 Arcane damage to enemies it passes through.
+
 |cFFFFFFFFGrants 1 Arcane Charge when cast and every time it deals damage.|r
 
 Name             : Arcane Orb (id=153640) [Spell Family (3)] 
@@ -3317,7 +3320,7 @@ Effects          :
 #5 (id=256845)   : Apply Aura (6) | Modify Expertise% (240)
                    Base Value: 12 | Scaled Value: 12 | Target: Self (1)
 Description      : $@spelldesc134732
-Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
+Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
 Damage taken increased by $w2.][]
 
 Name             : Wild Arcanist (id=184903) [Spell Family (3), Passive] 
@@ -3384,7 +3387,8 @@ Labels           : 107
 Attributes       : Ignore Line of Sight (66), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=273302)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 94630 | Misc Value 2: 3656 | Radius: 3 yards | Target: at Random (72)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 94630 | Summon Properties ID: 3656 | Control Type: Guardian (1) | Slot: None (0) | Radius: 3 yards | Target: at Random (72)
+                   Summon Flags: Help When Summoned (1), Join Summoners Spawn Group (9)
 Description      : $@spelldesc55342
 Variables        : $images=$?s63093[${$63093m1+$55342m2}][${$55342m2}]
 
@@ -3436,16 +3440,16 @@ Effects          :
                    Modified By: Burn It All (1254512 effect#3)
 #5 (id=1155130)  : Apply Aura (6) | Periodic Dummy (226): every 0.5 seconds
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Engulfs you in flames for $d, increasing your spells' critical strike chance by $s1%.$?a383967[
-
-Additionally, increases your Mastery by $383967s1% of your critical strike chance.]?a1254512[
-
-Additionally, increases your spell damage by $s3% plus an additional $1254512s1% of your critical strike chance.]?449382[
-
-Additionally, increases your spell damage by $s3%.][]
-
+Description      : Engulfs you in flames for $d, increasing your spells' critical strike chance by $s1%.$?a383967[
+
+Additionally, increases your Mastery by $383967s1% of your critical strike chance.]?a1254512[
+
+Additionally, increases your spell damage by $s3% plus an additional $1254512s1% of your critical strike chance.]?449382[
+
+Additionally, increases your spell damage by $s3%.][]
+
 Castable while casting other spells.
-Tooltip          : Critical Strike chance of your spells increased by $s1%.$?a383967[
+Tooltip          : Critical Strike chance of your spells increased by $s1%.$?a383967[
 Mastery increased by $w2]?a1254512[ Spell damage increased by $w3%]?a449382[ Spell damage increased by $w3%][].
 
 Name             : Conjure Refreshment (id=190336) [Spell Family (3)] 
@@ -3491,8 +3495,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Radius: 12 yards | Target: at Area (87) -> at Enemy in Area (16)
 #2 (id=278849)   : Create Area Trigger (179)
                    Base Value: 50 | Scaled Value: 50 | Misc Value: 4658 | Radius: 0 - 12 yards | Target: at Area (87) -> at Enemy in Area (16)
-Description      : Ice shards pelt the target area, dealing ${$190357m1*8} Frost damage over $d and reducing movement speed by $12486s1% for $12486d.
-
+Description      : Ice shards pelt the target area, dealing ${$190357m1*8} Frost damage over $d and reducing movement speed by $12486s1% for $12486d.
+
 |cFFFFFFFFThis spell is cast at a selected location
 
 Name             : Blizzard (id=190357) [Spell Family (3)] 
@@ -3606,10 +3610,10 @@ Effects          :
 #6 (id=1164032)  : Apply Aura (6) | Apply Percent Modifier w/ Label (218): Spell Direct Amount (0)
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 1.1 | Misc Value 2: 3408 (Label) | Target: Self (1)
                    Affected Spells (Label): Frost Splinter (443722), Arcane Splinter (443763)
-Description      : Increases your Mana regeneration rate and maximum Mana by ${$m1}.1%.
-
-Arcane Charges increase the damage of Arcane Blast by an additional ${$m2}.1% and Arcane Barrage by ${$m3}.1%.
-
+Description      : Increases your Mana regeneration rate and maximum Mana by ${$m1}.1%.
+
+Arcane Charges increase the damage of Arcane Blast by an additional ${$m2}.1% and Arcane Barrage by ${$m3}.1%.
+
 Increases all other Arcane damage by ${$s5}.1%
 
 Name             : Molten Skin (id=194315) [Spell Family (3), Passive] 
@@ -3710,8 +3714,8 @@ Aura Interrupt   : Leave World (19), Change Specialization (38)
 Effects          :
 #1 (id=286705)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Tooltip          : Increases the mana cost of Arcane Blast by $36032w2%$?{$w5<0}[, and reduces the cast time of Arcane Blast by $w5%.][.]
-
+Tooltip          : Increases the mana cost of Arcane Blast by $36032w2%$?{$w5<0}[, and reduces the cast time of Arcane Blast by $w5%.][.]
+
 Increases the number of targets hit by Arcane Barrage for 50% damage by $36032w3.
 
 Name             : Black Icicle (id=195609) [Spell Family (3)] 
@@ -3769,8 +3773,8 @@ Effects          :
                    Base Value: -40 | Scaled Value: -40 | Target: Self (1)
 #4 (id=1222905)  : Apply Aura (6) | Periodic Dummy (226): every 0.5 seconds
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
-Description      : Unleash a flurry of disruptive magic onto your target, stealing a beneficial magic effect every ${$t2}.1 sec for $d.
-
+Description      : Unleash a flurry of disruptive magic onto your target, stealing a beneficial magic effect every ${$t2}.1 sec for $d.
+
 Castable while moving, but movement speed is reduced by $s3% while channeling.
 
 Name             : Ice Form (desc=PvP Talent) (id=198144) [Spell Family (3)] 
@@ -3839,8 +3843,8 @@ Attributes       : Not Shapeshifted (16), No Redirection (35), No Reflection (39
 Effects          :
 #1 (id=294013)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Chain Multiplier: 0.5 | Chain Targets: 1 | Target: Targeted Enemy (6)
-Description      : Conjures a massive spike of ice that impales your target, dealing $228600s1 damage and slowing the target's movement speed by $205708s1% for $205708d.
-
+Description      : Conjures a massive spike of ice that impales your target, dealing $228600s1 damage and slowing the target's movement speed by $205708s1% for $205708d.
+
 $?a1280780[|CFFffffffShatters $1280780s1 $lstack:stacks; of Freezing.|R][|CFFffffffApplies $1246769s3 $lstack:stacks; of Freezing.|R]
 
 Name             : Glacial Spike! (id=199844) 
@@ -3949,8 +3953,8 @@ Effects          :
 #1 (id=302648)   : Apply Aura (6) | Periodic Damage (3): frost every 0.5 seconds
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 4.5 | PvP Coefficient: 0.576 | Target: Targeted Enemy (6)
                    Modified By: Ray of Frost (208141 effect#2), Rollin' Hot (1219035 effect#2)
-Description      : Channel an icy beam at the enemy for $d, dealing $s1 Frost damage every ${$t1}.2 sec.
-
+Description      : Channel an icy beam at the enemy for $d, dealing $s1 Frost damage every ${$t1}.2 sec.
+
 |CFFffffffApplies ${$d/$t1} $lstack:stacks; of Freezing over its duration.|R
 Tooltip          : Taking $w1 Frost damage every $t1 sec.
 
@@ -4333,7 +4337,7 @@ Effects          :
                    Affected Spells: Ray of Frost (205021)
                    Family Flags: 56
 Description      : $@spelldesc205021
-Tooltip          : Ray of Frost's damage increased by $s1%.
+Tooltip          : Ray of Frost's damage increased by $s1%.
 Ray of Frost's snare increased by $s2%.
 
 Name             : Lady Vashj's Grasp (id=208146) [Spell Family (3), Passive] 
@@ -4517,7 +4521,7 @@ Attributes       : Do Not Sheath (18), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=312151)   : Create Area Trigger (179)
                    Base Value: 15 | Scaled Value: 15 | Misc Value: 6845 | Target: At Enemy (53) -> at Area (87)
-Description      : Creates a runic prison at the target's location, slowing enemy movement speed by ${$211056s1/-1}%, inflicting ${$211088s1*6} Arcane damage over $d, and then detonating for Arcane damage equal to $s1% of your maximum mana.
+Description      : Creates a runic prison at the target's location, slowing enemy movement speed by ${$211056s1/-1}%, inflicting ${$211088s1*6} Arcane damage over $d, and then detonating for Arcane damage equal to $s1% of your maximum mana.
 
 
 Name             : Crashing Storm (id=210797) [Spell Family (3)] 
@@ -4757,8 +4761,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Radius: 0 - 20 yards | Target: Self (1) -> at Front of Leap Target (55)
 #2 (id=315358)   : Apply Aura (6) | Cast while Moving (377)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Teleports you $A1 yds forward, unless something is in the way. Unaffected by the global cooldown and castable while casting.$?a382289[
-
+Description      : Teleports you $A1 yds forward, unless something is in the way. Unaffected by the global cooldown and castable while casting.$?a382289[
+
 Gain a shield that absorbs $382289s1% of your maximum health for $382290d after you Shimmer.][]
 Tooltip          : Shimmering.
 
@@ -5194,7 +5198,7 @@ Effects          :
 #1 (id=344495)   : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 Description      : $@spelldesc134732
-Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
+Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
 Damage taken increased by $w2.][]
 
 Name             : Arcing Cleave (id=231564) [Spell Family (3), Passive] 
@@ -5243,8 +5247,8 @@ Effects          :
 #1 (id=354877)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc208213
-Tooltip          : You recently moved.
-
+Tooltip          : You recently moved.
+
 Stay still in order to gain Norgannon's Foresight.
 
 Name             : Cold Snap (id=235219) [Spell Family (3)] 
@@ -5300,14 +5304,14 @@ Effects          :
                    Modified By: Rollin' Hot (1219035 effect#2)
 Description      : Blasts enemies within $A1 yds of you for $s1 Frost damage and freezes them in place for $d. Damage may interrupt the freeze effect.
 Tooltip          : Frozen in place.
-Variables        : $arctic1=$?s31674[${1.01}][${1}]
-$arctic2=$?s31675[${1.02}][${$<arctic1>}]
-$arctic3=$?s31676[${1.03}][${$<arctic2>}]
-$arctic4=$?s31677[${1.04}][${$<arctic3>}]
-$arctic5=$?s31678[${1.05}][${$<arctic4>}]
-$piercing1=$?s11151[${1.02}][${1}]
-$piercing2=$?s12952[${1.04}][${$<piercing1>}]
-$piercing3=$?s12953[${1.06}][${$<piercing2>}]
+Variables        : $arctic1=$?s31674[${1.01}][${1}]
+$arctic2=$?s31675[${1.02}][${$<arctic1>}]
+$arctic3=$?s31676[${1.03}][${$<arctic2>}]
+$arctic4=$?s31677[${1.04}][${$<arctic3>}]
+$arctic5=$?s31678[${1.05}][${$<arctic4>}]
+$piercing1=$?s11151[${1.02}][${1}]
+$piercing2=$?s12952[${1.04}][${$<piercing1>}]
+$piercing3=$?s12953[${1.06}][${$<piercing2>}]
 $mult=${$<arctic5>*$<piercing3>}
 
 Name             : Glacial Insulation (id=235297) [Spell Family (3), Passive] 
@@ -5361,11 +5365,11 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
                    Affected Spells: Blazing Barrier (235313)
                    Family Flags: 94
-Description      : Shields you in flame, absorbing $<shield> damage$?s194315[ and reducing Physical damage taken by $s3%][] for $d.
-
+Description      : Shields you in flame, absorbing $<shield> damage$?s194315[ and reducing Physical damage taken by $s3%][] for $d.
+
 Melee attacks against you cause the attacker to take $235314s1 Fire damage.
-Tooltip          : Absorbs $w1 damage.
-Melee attackers take $235314s1 Fire damage.$?a321708[
+Tooltip          : Absorbs $w1 damage.
+Melee attackers take $235314s1 Fire damage.$?a321708[
 Heals you for $321708s1% of the damage absorbed.][]
 Variables        : $shield=${$s2/100*$MHP*(1+$@versadmg)}
 
@@ -5426,11 +5430,11 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
                    Affected Spells: Prismatic Barrier (235450)
                    Family Flags: 68
-Description      : Shields you with an arcane force, absorbing $<shield> damage and reducing magic damage taken by $s3% for $d.
-
+Description      : Shields you with an arcane force, absorbing $<shield> damage and reducing magic damage taken by $s3% for $d.
+
 The duration of harmful Magic effects against you is reduced by $s4%.
-Tooltip          : Absorbs $w1 damage.
-Magic damage taken reduced by $s3%.
+Tooltip          : Absorbs $w1 damage.
+Magic damage taken reduced by $s3%.
 Duration of all harmful Magic effects reduced by $w4%.
 Variables        : $shield=${$s2/100*$MHP*(1+$@versadmg)}
 
@@ -5689,10 +5693,10 @@ Attributes       : Passive (6), Include In Advanced Combat Log (72), Not In Aren
 Effects          :
 #1 (id=463897)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Gain one of the following talents based on your specialization:
-
-|cFFFFFFFFArcane:|r Amplification
-|cFFFFFFFFFire:|r Flame On
+Description      : Gain one of the following talents based on your specialization:
+
+|cFFFFFFFFArcane:|r Amplification
+|cFFFFFFFFFire:|r Flame On
 |cFFFFFFFFFrost:|r Frozen Touch
 
 Name             : Soul of the Archmage (id=247554) [Spell Family (3), Passive] 
@@ -6111,8 +6115,8 @@ Attributes       : Passive (6), Not In Spellbook (143), Allow Class Ability Proc
 Effects          :
 #1 (id=718056)   : Apply Aura (6) | Dummy (4)
                    Base Value: 15 | Scaled Value: 15 | Target: Self (1)
-Description      : Consuming Hot Streak has a $s1% chance to make your next non-instant Pyroblast or Flamestrike cast within $269651d deal $269651s1% additional damage.
-
+Description      : Consuming Hot Streak has a $s1% chance to make your next non-instant Pyroblast or Flamestrike cast within $269651d deal $269651s1% additional damage.
+
 Maximum $269651u stacks.
 
 Name             : Pyroclasm (id=269651) [Spell Family (3)] 
@@ -6197,8 +6201,8 @@ Effects          :
                    Base Value: 20 | Scaled Value: 20 | Target: Self (1)
                    Affected Spells: Blizzard (190356), Blizzard (190357), Freezing Winds (1247554), Blizzard (1248829)
                    Family Flags: 7
-Description      : Frozen Orb makes Blizzard instant cast.
-
+Description      : Frozen Orb makes Blizzard instant cast.
+
 Blizzard damage increased by $s2%.
 
 Name             : Arcane Pummeling (id=270670) [Spell Family (3)] 
@@ -6517,7 +6521,7 @@ Effects          :
 #2 (id=733031)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 277656
                    Modified By: Rollin' Hot (1219035 effect#2)
-Description      : $@spelldesc277656
+Description      : $@spelldesc277656
 
 Tooltip          : Suffering $w1 Fire damage every $t1 sec.
 
@@ -7029,9 +7033,9 @@ Effects          :
 #4 (id=797439)   : Interrupt Cast (68)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
                    Modified By: Rollin' Hot (1219035 effect#2)
-Description      : Conjure a radiant spark that causes $s1 Arcane damage instantly, and an additional $o2 damage over $d.
-
-The target takes $307454s1% increased damage from your direct damage spells, stacking each time they are struck. This effect ends after $307454u spells.
+Description      : Conjure a radiant spark that causes $s1 Arcane damage instantly, and an additional $o2 damage over $d.
+
+The target takes $307454s1% increased damage from your direct damage spells, stacking each time they are struck. This effect ends after $307454u spells.
 
 Tooltip          : Suffering $w2 Arcane damage every $t2 sec.
 
@@ -7096,8 +7100,8 @@ Effects          :
                    Base Value: 40 | Scaled Value: 40 | Target: Self (1)
 #4 (id=843436)   : Apply Aura (6) | Periodic Trigger Spell (23): Fae Tendrils every 1 seconds
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 342373 | Target: Self (1)
-Description      : Draw power from the ground beneath, dealing ${$325130s1*$d/$t} Nature damage over $d to enemies within $325130A1 yds. 
-
+Description      : Draw power from the ground beneath, dealing ${$325130s1*$d/$t} Nature damage over $d to enemies within $325130A1 yds. 
+
 While channeling, your Mage ability cooldowns are reduced by ${-$s2/1000*$d/$t} sec over $d.
 Tooltip          : Every $t1 sec, deal $325130s1 Nature damage to enemies within $325130A1 yds and reduce the remaining cooldown of your abilities by ${-$s2/1000} sec.
 
@@ -7129,13 +7133,13 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
 #2 (id=871274)   : Dummy (3)
                    Base Value: 6 | Scaled Value: 6
-Description      : Conjure $n mirrors to torment the enemy for $d. Whenever the target attacks, casts a spell, or uses an ability, a mirror is consumed to inflict $320035s1 Shadow damage and their movement and cast speed are slowed by $320035s3%. This effect cannot be triggered more often than once per $345977d.
-
-The final mirror will instead inflict $317589s1 Shadow damage to the enemy, Rooting and Silencing them for $317589d.
-
+Description      : Conjure $n mirrors to torment the enemy for $d. Whenever the target attacks, casts a spell, or uses an ability, a mirror is consumed to inflict $320035s1 Shadow damage and their movement and cast speed are slowed by $320035s3%. This effect cannot be triggered more often than once per $345977d.
+
+The final mirror will instead inflict $317589s1 Shadow damage to the enemy, Rooting and Silencing them for $317589d.
+
 Whenever a mirror is consumed $?c1[you gain Clearcasting][]$?c2[your Fire Blast cooldown is reduced by $s2 sec][]$?c3[you gain Brain Freeze][].
-Tooltip          : Attacking, casting a spell or ability, consumes a mirror to inflict Shadow damage and reduce cast and movement speed by $320035s3%. 
-
+Tooltip          : Attacking, casting a spell or ability, consumes a mirror to inflict Shadow damage and reduce cast and movement speed by $320035s3%. 
+
 Your final mirror will instead Root and Silence you for $317589d.
 
 Name             : Tormenting Backlash (id=317589) [Spell Family (3)] 
@@ -7186,8 +7190,8 @@ Effects          :
 #1 (id=806561)   : School Damage (2): fire
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | SP Coefficient: 0.828 | Target: Targeted Enemy (6)
                    Modified By: Rollin' Hot (1219035 effect#2)
-Description      : Blasts the enemy for $s1 Fire damage.$?a231568[
-
+Description      : Blasts the enemy for $s1 Fire damage.$?a231568[
+
 |cFFFFFFFFFire:|r Always deals a critical strike.][]
 
 Name             : Agonizing Backlash (id=320035) [Spell Family (3)] 
@@ -7293,8 +7297,8 @@ Attributes       : Passive (6), No Aura Icon (60), Allow Aura While Dead (116), 
 Effects          :
 #1 (id=809068)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Arcane damage dealt is increased based on your current mana, up to $1217242s2% at full mana.$?a1243926[][
-
+Description      : Arcane damage dealt is increased based on your current mana, up to $1217242s2% at full mana.$?a1243926[][
+
 Mana Regen is increased based on your current mana, up to $1217242s3% when out of mana.]
 
 Name             : Enlightened (id=321388) [Spell Family (3)] 
@@ -7369,8 +7373,8 @@ Effects          :
                    Base Value: 20 | Scaled Value: 20 | Misc Value: 4 | Trigger Spell: 210824 | Target: Targeted Enemy (6)
 #2 (id=843108)   : Energize Power (30)
                    Base Value: 4 | Scaled Value: 4 | Resource: none | Target: Self (1)
-Description      : Applies Touch of the Magi to your current target, accumulating $s1% of the damage you deal to the target for $210824d, and then exploding for that amount of Arcane damage to the target and reduced damage to all nearby enemies.
-
+Description      : Applies Touch of the Magi to your current target, accumulating $s1% of the damage you deal to the target for $210824d, and then exploding for that amount of Arcane damage to the target and reduced damage to all nearby enemies.
+
 |cFFFFFFFFGenerates $s2 Arcane Charges.|r
 
 Name             : Mana Adept (id=321526) [Spell Family (3), Passive, Hidden] 
@@ -7546,8 +7550,8 @@ Effects          :
                    Base Value: 15 | Scaled Value: 15 | Misc Value: 22 | Target: Self (1)
                    Affected Spells: Cone of Cold (120), Frost Nova (122), Fireball (133), Arcane Explosion (1449), Flamestrike (2120), Scorch (2948), Arcane Missiles (7268), Pyroblast (11366), Arcane Blast (30451), Dragon's Breath (31661), Arcane Barrage (44425), Living Bomb (44461), Frozen Orb (84721), Fire Blast (108853), Nether Tempest (114923), Nether Tempest (114954), Icicle (148022), Meteor (153564), Comet Storm (153596), Arcane Orb (153640), Meteor Burn (155158), Supernova (157980), Blast Wave (157981), Ice Nova (157997), Blizzard (190357), Ray of Frost (205021), Flame Patch (205472), Living Bomb (217694), Arcane Assault (225119), Flurry (228354), Frostbolt (228597), Ice Lance (228598), Glacial Spike (228600), Frost Nova (235235), Blazing Barrier (235314), Time and Space (240689), Living Bomb (244813), Ebonbolt (257538), Blast Wave (268467), Blast Wave (268473), Blast Wave (268474), Blast Wave (268475), Trailing Embers (277703), Glacial Assault (279856), Radiant Spark (307443), Tormenting Backlash (317589), Fire Blast (319836), Agonizing Backlash (320035), Pyroblast (321712), Shifting Power (325130), Glacial Fragments (327498), Arcane Echo (342232), Tormenting Backlash (342375), Meteor (351140), Arcane Surge (365350), Glacial Assault (379029), Blast Wave (389631), Arcane Explosion (414381), Frostfire Infusion (431171), Meteor (438607), Meteor (438608), Comet Storm (438609), Living Bomb (438671), Living Bomb (438672), Living Bomb (438674), Frost Splinter (443722), Arcane Splinter (443763), Volatile Magic (444966), Volatile Magic (444967), Archmage's Wrath (444968), Meteorite (449559), Meteorite (449560), Meteorite Burn (449561), Meteorite (449569), Greater Pyroblast (450421), Pyroblast (450461), Flamestrike (450462), Arcane Barrage (450499), Living Bomb (453251), Arcane Surge (453326), Meteorite (456139), Pyroblast (460475), Flamestrike (460476), Frigid Pulse (460623), Arcane Explosion (461508), Living Bomb (464884), Frostfire Bolt (468655), Frostbolt Volley (1216910), Glacial Spike (1236211), Arcane Pulse (1241462), Arcane Pulse (1243460), Shatter (1246949), Freezing Winds (1247554), Cinderstorm (1254024), Flamestrike (1254851), Hand of Frost (1262769), Glacial Spike (1262862), Pyroblast (1262863), Conflagration (1271173), Burnout (1271335), Winter's End (1280757), Prismatic Bolt (1295924), Prismatic Bolt (1295939)
                    Family Flags: 3
-Description      : Transform into a powerful skeletal mage for $d. 
-
+Description      : Transform into a powerful skeletal mage for $d. 
+
 While in the form of a skeletal mage, your Frostbolt, Fireball, and Arcane Blast hit up to $s4 enemies near your target and your spell damage is increased by $s2%.
 Tooltip          : Transformed into a powerful skeletal mage, greatly enhancing your Frostbolt, Fireball, and Arcane Blast and increasing your spell damage by $w2%.
 
@@ -8313,7 +8317,8 @@ Family Flags     : 67
 Attributes       : Not Shapeshifted (16), Do Not Sheath (18), No Threat (42), Trigger Cooldown On Spell Start (407), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=843168)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 58542 | Misc Value 2: 3189 | Target: at Self (18) -> at Area (87)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 58542 | Summon Properties ID: 3189 | Control Type: Guardian (1) | Slot: None (0) | Target: at Self (18) -> at Area (87)
+                   Summon Flags: Help When Summoned (1), Don't Snap Sessile To Ground (20)
 #2 (id=843169)   : Trigger Spell (64): Alter Time
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 342246 | Target: Self (1)
 #3 (id=843170)   : Dummy (3)
@@ -8394,8 +8399,8 @@ Effects          :
                    Base Value: 15 | Scaled Value: 15 | Target: Self (1)
                    Affected Spells: Fire Blast (108853), Fire Blast (319836)
                    Family Flags: 1
-Description      : Fire Blast damage increased by $s2%. 
-
+Description      : Fire Blast damage increased by $s2%. 
+
 Your direct damage spells reduce the cooldown of Fire Blast by ${$s1/-1000}.2 sec.
 
 Name             : Fae Tendrils (id=342372) 
@@ -8579,7 +8584,7 @@ Labels           : 16: Class Spells
 Attributes       : No Aura Icon (60), No 'Summon + Dest from Client' Targeting Pathing Requirement (277), Do Not Log on Learn (355), Cheap Missile AOI (374), Face Destination (395), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=883068)   : Summon Guardian (28)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 178819 | Misc Value 2: 5168 | Radius: 0.1 yards | Target: Front in Area (78)
+                   Base Value: 1 | Scaled Value: 1 | Summon NPC ID: 178819 | Summon Properties ID: 5168 | Control Type: Guardian (1) | Slot: None (0) | Radius: 0.1 yards | Target: Front in Area (78)
 #2 (id=884242)   : Transition through Door (50)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 368620 | Target: at Area (87)
 #3 (id=884244)   : Apply Aura (6) | Dummy (4)
@@ -8976,10 +8981,10 @@ Effects          :
 #3 (id=1109604)  : Dummy (3)
                    Base Value: 8 | Scaled Value: 8
                    Modified By: Rollin' Hot (1219035 effect#2)
-Description      : Expend all of your current mana to annihilate your enemy target and nearby enemies for up to $?a457521[${$s1*$s2*($457521s1/100+1)}][${$s1*$s2}] Arcane damage based on Mana spent. Deals reduced damage beyond $s3 targets.
-
-For the next $365362d, your Mana regeneration is increased by $365362s3% and spell damage is increased by $365362s1%.
-
+Description      : Expend all of your current mana to annihilate your enemy target and nearby enemies for up to $?a457521[${$s1*$s2*($457521s1/100+1)}][${$s1*$s2}] Arcane damage based on Mana spent. Deals reduced damage beyond $s3 targets.
+
+For the next $365362d, your Mana regeneration is increased by $365362s3% and spell damage is increased by $365362s1%.
+
 |cFFFFFFFFGenerates Clearcasting.|r
 
 Name             : Arcane Surge (id=365362) [Spell Family (3)] 
@@ -9014,7 +9019,7 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Resource: mana | Target: Self (1)
                    Modified By: Wild Arcanist (184903 effect#1)
 Description      : $@spelldesc365350
-Tooltip          : Spell damage increased by $w1% and Mana Regeneration increase $w3%.$?a443783[
+Tooltip          : Spell damage increased by $w1% and Mana Regeneration increase $w3%.$?a443783[
 You have a $443783s2% to conjure an additional Arcane Splinter.][]
 
 Name             : Time Spiral (id=375240) [Spell Family (3)] 
@@ -9113,8 +9118,8 @@ Effects          :
                    Base Value: 12 | Scaled Value: 12 | Target: Self (1)
 #2 (id=1250183)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
-Description      : Flurry has a $s1% chance each hit to call down an icy comet, crashing into your target and nearby enemies for $379029s1 Frost damage.
-
+Description      : Flurry has a $s1% chance each hit to call down an icy comet, crashing into your target and nearby enemies for $379029s1 Frost damage.
+
 |CFFffffffApplies $s2 $lstack:stacks; of Freezing.|R
 
 Name             : Glacial Assault (id=379024) [Spell Family (3), Hidden] 
@@ -9471,8 +9476,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Radius: 0 - 10 yards | Target: Source (22) -> Enemy in Area (15)
 #2 (id=1014831)  : Apply Aura (6) | Change Model (56)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 16372 | Misc Value 2: 9 | Radius: 0 - 10 yards | Target: Source (22) -> Enemy in Area (15)
-Description      : Transforms all enemies within $a1 yds into sheep, wandering around incapacitated for $d. While affected, the victims cannot take actions but will regenerate health very quickly. Damage will cancel the effect.
-
+Description      : Transforms all enemies within $a1 yds into sheep, wandering around incapacitated for $d. While affected, the victims cannot take actions but will regenerate health very quickly. Damage will cancel the effect.
+
 Only works on Beasts, Humanoids and Critters.
 Tooltip          : Incapacitated. Cannot attack or cast spells.  Increased health regeneration.
 
@@ -9684,8 +9689,8 @@ Attributes       : Passive (6), Can Proc From Procs (122), Not In Spellbook (143
 Effects          :
 #1 (id=1016039)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : While Combustion is not active, consuming Hot Streak has a low chance to cause all Pyroblasts and Flamestrikes to have no cast time and be guaranteed critical strikes for $383874d. 
-
+Description      : While Combustion is not active, consuming Hot Streak has a low chance to cause all Pyroblasts and Flamestrikes to have no cast time and be guaranteed critical strikes for $383874d. 
+
 Each cast of Pyroblast or Flamestrike during Hyperthermia increases the damage of Pyroblast and Flamestrike by $1242220s1%, up to ${$1242220u*$1242220s1}%.
 
 Name             : Hyperthermia (id=383874) [Spell Family (3)] 
@@ -9779,8 +9784,8 @@ Effects          :
                    Base Value: 75 | Scaled Value: 75 | Target: Self (1)
 #2 (id=1016213)  : Apply Aura (6) | Dummy (4)
                    Base Value: 15 | Scaled Value: 15 | Target: Self (1)
-Description      : Combustion grants mastery equal to $s1% of your Critical Strike stat.
-
+Description      : Combustion grants mastery equal to $s1% of your Critical Strike stat.
+
 Combustion causes your spells to apply Ignite at $s2% increased effectiveness.
 
 Name             : Arcane Tempo (id=383980) [Spell Family (3), Passive, Hidden] 
@@ -9900,8 +9905,8 @@ Effects          :
                    Base Value: 50 | Scaled Value: 50 | Misc Value: 12 | Target: Self (1)
                    Affected Spells: Mastery: Ignite (12846)
                    Family Flags: 42
-Description      : Ignite deals $s1% more damage when Combustion is not active.
-
+Description      : Ignite deals $s1% more damage when Combustion is not active.
+
 Fire Blast now spreads an additional $s2% of your Ignite.
 
 Name             : Arcane Salvo (id=384452) [Spell Family (3), Passive] 
@@ -10054,8 +10059,8 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 #2 (id=1293681)  : Apply Aura (6) | Dummy (4)
                    Base Value: 3 | Scaled Value: 3 | Target: Self (1)
-Description      : Casting Frozen Orb grants $s1 $Lstack:stacks; of Fingers of Frost.
-
+Description      : Casting Frozen Orb grants $s1 $Lstack:stacks; of Fingers of Frost.
+
 Damaging one or more enemies with Frozen Orb has a $s2% chance to grant Fingers of Frost.
 
 Name             : [DNT] Position Script (id=385499) [Hidden] 
@@ -10103,8 +10108,8 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1021057)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Enemies hit by Cone of Cold are frozen in place for $386770d instead of snared.
-
+Description      : Enemies hit by Cone of Cold are frozen in place for $386770d instead of snared.
+
 When your roots expire or are dispelled, your target is snared by $394255s1%, decaying over $394255d.
 
 Name             : Freezing Cold (id=386770) [Spell Family (3)] 
@@ -10272,8 +10277,8 @@ Effects          :
                    Base Value: 10 | Scaled Value: 10 | Target: Self (1)
 #2 (id=1033667)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Each time your $?a137021[Arcane Barrage]?a137019[Fireball]?a137020[Frostbolt][Arcane Barrage, Fireball, or Frostbolt] fails to critically strike, it gains $?a137021[$394195s3]?a137019[$394195s1]?a137020[$394195s2][$394195s2]% increased critical strike chance.
-
+Description      : Each time your $?a137021[Arcane Barrage]?a137019[Fireball]?a137020[Frostbolt][Arcane Barrage, Fireball, or Frostbolt] fails to critically strike, it gains $?a137021[$394195s3]?a137019[$394195s1]?a137020[$394195s2][$394195s2]% increased critical strike chance.
+
 Critical strike bonus is removed when the affected spell critically strikes.
 
 Name             : Demon Hunter Havoc Class Set 4pc (id=393629) [Spell Family (107), Passive, Hidden] 
@@ -10831,8 +10836,8 @@ Effects          :
 #3 (id=1083385)  : Energize Power (30)
                    Base Value: 1 | Scaled Value: 1 | Resource: none | Target: Self (1)
                    Modified By: Rollin' Hot (1219035 effect#2)
-Description      : Causes an explosion of magic around the caster, dealing $s2 Arcane damage to all enemies within $A2 yards.$?a137021[
-
+Description      : Causes an explosion of magic around the caster, dealing $s2 Arcane damage to all enemies within $A2 yards.$?a137021[
+
 |cFFFFFFFFGenerates $s1 Arcane Charge if any targets are hit.|r][]
 
 Name             : Displacement (id=414462) 
@@ -10887,12 +10892,12 @@ Effects          :
                    Affected School(s): All
 #9 (id=1118706)  : Apply Aura (6) | Increase Speed% (31)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Your blood runs cold, reducing all damage you take by $s8% for $d.$?a382292[
-
-While Ice Cold is active, you heal for ${$382292s1*10}% of your maximum health over the duration.][]
-
-Does not incur the Global Cooldown.
-
+Description      : Your blood runs cold, reducing all damage you take by $s8% for $d.$?a382292[
+
+While Ice Cold is active, you heal for ${$382292s1*10}% of your maximum health over the duration.][]
+
+Does not incur the Global Cooldown.
+
 Causes Hypothermia, preventing you from recasting Ice Cold for $41425d.
 Tooltip          : Damage taken reduced by $s8%.
 
@@ -10935,10 +10940,10 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 1421 | Misc Value 2: 7 | Radius: 0 - 40 yards | Target: at Self (18) -> At Ally in Area (31)
 #4 (id=1083973)  : Sanctuary (176)
                    Base Value: 0 | Scaled Value: 0 | Radius: 0 - 40 yards | Target: at Self (18) -> At Ally in Area (31)
-Description      : You and your allies within $A1 yards instantly become invisible for $d. Taking any action will cancel the effect.
-
-$?a415945[]
-
+Description      : You and your allies within $A1 yards instantly become invisible for $d. Taking any action will cancel the effect.
+
+$?a415945[]
+
 [Does not affect allies in combat.]
 Tooltip          : Invisible. Taking any action will cancel the effect.
 
@@ -10973,8 +10978,8 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
 #3 (id=1263200)  : Apply Aura (6) | Dummy (4)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
-Description      : Flamestrike has a chance equal to $s1% of your spell critical strike chance to build up to a Hot Streak.
-
+Description      : Flamestrike has a chance equal to $s1% of your spell critical strike chance to build up to a Hot Streak.
+
 Flamestrike deals $s2% increased damage for each enemy it damages, up to ${$s2*$s3}%.
 
 Name             : Intensifying Flame (id=416714) [Spell Family (3), Passive] 
@@ -11039,8 +11044,8 @@ Effects          :
                    Base Value: 3 | Scaled Value: 3 | PvP Coefficient: 0.5 | Target: Self (1)
 #2 (id=1089137)  : Apply Aura (6) | Modify Combat Rating Multiplier (405)
                    Base Value: 5 | Scaled Value: 5 | Rating: Haste | Target: Self (1)
-Description      : Your Haste is increased by $s1%.
-
+Description      : Your Haste is increased by $s1%.
+
 You gain $s2% more Haste from all sources of Haste.
 
 Name             : Numbing Blast (id=417490) [Spell Family (3)] 
@@ -11080,8 +11085,8 @@ Effects          :
                    Base Value: 45 | Scaled Value: 45 | Target: Self (1)
 #3 (id=1093835)  : Dummy (3)
                    Base Value: 3 | Scaled Value: 3
-Description      : Cone of Cold's cooldown is increased to $s2 sec and if Cone of Cold hits $s3 or more enemies it resets the cooldown of Frozen Orb and Comet Storm. In addition, Cone of Cold applies Winter's Chill to all enemies hit.
-
+Description      : Cone of Cold's cooldown is increased to $s2 sec and if Cone of Cold hits $s3 or more enemies it resets the cooldown of Frozen Orb and Comet Storm. In addition, Cone of Cold applies Winter's Chill to all enemies hit.
+
 Cone of Cold's cooldown can no longer be reduced by your cooldown reduction effects.
 
 Name             : Splintering Ray (id=418733) [Spell Family (3), Passive, Hidden] 
@@ -11145,7 +11150,7 @@ Effects          :
 #3 (id=1093691)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
 Description      : $@spelldesc12846
-Tooltip          : Deals $w1 Fire damage every $t1 sec.$?$w3>0[
+Tooltip          : Deals $w1 Fire damage every $t1 sec.$?$w3>0[
 Movement speed reduced by $w3%.][]
 
 Name             : Meteor (id=420218) 
@@ -11226,7 +11231,7 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1098478)  : Apply Aura (6) | Dummy (4)
                    Base Value: 2 | Scaled Value: 2 | Target: Self (1)
-Description      : Consuming Clearcasting grants increased spell damage by $424293s1% for $424293d, stacking up to ${$424293u*$s1}%.
+Description      : Consuming Clearcasting grants increased spell damage by $424293s1% for $424293d, stacking up to ${$424293u*$s1}%.
 
 
 Name             : Mage Arcane 10.2 Class Set 4pc (id=422881) [Spell Family (3), Passive, Hidden] 
@@ -11318,7 +11323,7 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1098483)  : Apply Aura (6) | Proc Trigger Spell (42)
                    Base Value: 40 | Scaled Value: 40 | Target: Self (1)
-Description      : Casting Glacial Spike has a $s1% chance to trigger Brain Freeze.
+Description      : Casting Glacial Spike has a $s1% chance to trigger Brain Freeze.
 
 
 Name             : Glacial Blast (id=424120) [Spell Family (3)] 
@@ -11469,8 +11474,8 @@ Attributes       : Not Shapeshifted (16), Spell Haste Affects Periodic (173), Do
 Effects          :
 #1 (id=1118526)  : Trigger Missiles (32): Frostfire Bolt
                    Base Value: 0 | Scaled Value: 0 | Chain Multiplier: 1 | Trigger Spell: 468655 | Chain Targets: 1 | Target: Targeted Enemy (6)
-Description      : Launches a bolt of frostfire at the enemy, causing $468655s1 Frostfire damage, slowing movement speed by $205708s1%, and causing an additional $468655o2 Frostfire damage over $468655d.$?a1246769[
-
+Description      : Launches a bolt of frostfire at the enemy, causing $468655s1 Frostfire damage, slowing movement speed by $205708s1%, and causing an additional $468655o2 Frostfire damage over $468655d.$?a1246769[
+
 |CFFffffffApplies $1246769s1 $lstack:stacks; of Freezing.|R][]
 
 Name             : Imbued Warding (id=431066) [Spell Family (3), Passive, Hidden] 
@@ -11535,10 +11540,10 @@ Effects          :
                    Base Value: 150 | Scaled Value: 150 | Target: Self (1)
 #2 (id=1131295)  : Apply Aura (6) | Dummy (4)
                    Base Value: 300 | Scaled Value: 300 | PvP Coefficient: 0.6667 | Target: Self (1)
-Description      : $?a137019[Meteor now also calls down a Comet Storm, dealing ${$438609s1*7} Frost damage to nearby enemies]?a137020[Comet Storm now also calls down a Meteor, dealing $438607s1 Fire damage to nearby enemies. Damage reduced beyond 8 targets.
-
-Damage from Meteor Shatters $1246769s5 stacks of Freezing][Meteor now also calls down a Comet Storm, dealing ${$438609s1*7} Frost damage to nearby enemies.
-
+Description      : $?a137019[Meteor now also calls down a Comet Storm, dealing ${$438609s1*7} Frost damage to nearby enemies]?a137020[Comet Storm now also calls down a Meteor, dealing $438607s1 Fire damage to nearby enemies. Damage reduced beyond 8 targets.
+
+Damage from Meteor Shatters $1246769s5 stacks of Freezing][Meteor now also calls down a Comet Storm, dealing ${$438609s1*7} Frost damage to nearby enemies.
+
 Comet Storm now also calls down a Meteor, dealing $438607s1 Fire damage to nearby enemies].
 
 Name             : Flame and Frost (id=431112) [Spell Family (3), Passive, Hidden] 
@@ -11553,8 +11558,8 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1118636)  : Apply Aura (6) | Dummy (4)
                    Base Value: 4 | Scaled Value: 4 | Target: Self (1)
-Description      : $?a137020[Ice Block and Ice Cold reset the cooldowns of your Fire spells.]?a137019[Cauterize resets the cooldown of your Frost spells with a base cooldown shorter than $s1 minutes when it activates.][Ice Block and Ice Cold reset the cooldowns of your Fire spells.
-
+Description      : $?a137020[Ice Block and Ice Cold reset the cooldowns of your Fire spells.]?a137019[Cauterize resets the cooldown of your Frost spells with a base cooldown shorter than $s1 minutes when it activates.][Ice Block and Ice Cold reset the cooldowns of your Fire spells.
+
 Cauterize resets the cooldown of your Frost spells with a base cooldown shorter than $s1 minutes when it activates.]
 
 Name             : Thermal Conditioning (id=431117) [Spell Family (3), Passive, Hidden] 
@@ -11587,8 +11592,8 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 #2 (id=1118707)  : Apply Aura (6) | Dummy (4)
                    Base Value: 4 | Scaled Value: 4 | Target: Self (1)
-Description      : You melt slightly out of your Ice Block and Ice Cold, allowing you to move slowly during Ice Block and increasing your movement speed over time.
-
+Description      : You melt slightly out of your Ice Block and Ice Cold, allowing you to move slowly during Ice Block and increasing your movement speed over time.
+
 Ice Block and Ice Cold trigger a Blazing Barrier when they end.
 
 Name             : Frostfire Infusion (id=431166) [Spell Family (3), Passive, Hidden] 
@@ -11617,8 +11622,8 @@ Effects          :
                    Base Value: 4 | Scaled Value: 4 | Misc Value: 22 | Target: Self (1)
                    Affected Spells: Frostbolt (116), Cone of Cold (120), Flamestrike (2120), Scorch (2948), Ignite (12654), Ice Lance (30455), Living Bomb (44461), Frozen Orb (84721), Fire Blast (108853), Meteor (153564), Comet Storm (153595), Comet Storm (153596), Blast Wave (157981), Ice Nova (157997), Blizzard (190356), Blizzard (190357), Ray of Frost (205021), Flame Patch (205472), Flurry (228354), Flurry (228596), Frostbolt (228597), Ice Lance (228598), Glacial Spike (228600), Comet Storm (228601), Blast Wave (268467), Blast Wave (268473), Blast Wave (268474), Blast Wave (268475), Fire Blast (319836), Meteor (351140), Blast Wave (389631), Meteor (438607), Meteor (438608), Comet Storm (438609), Living Bomb (438674), Meteorite (449560), Meteorite (449569), Living Bomb (453251), Flamestrike (460476), Living Bomb (464884), Frostfire Bolt (468655), Ignite (1236160), Glacial Spike (1236209), Glacial Spike (1236211), Shatter (1246949), Freezing Winds (1247554), Blizzard (1248829), Flamestrike (1254851), Glacial Spike (1262860), Glacial Spike (1262862), Ignite (1262887), Winter's End (1280757)
                    Family Flags: 1, 2, 4, 5, 7, 9, 17, 27, 28, 35, 38, 48, 52, 56, 64, 78, 82, 88, 96, 102, 119, 120
-Description      : $?a137020[Frostfire Bolt grants Brain Freeze $s1% more often]?a137019[Frostfire Bolt's critical strike chance is increased by $s2%][Frostfire Bolt grants Brain Freeze $s1% more often and its critical strike chance is increased by $s2%].
-
+Description      : $?a137020[Frostfire Bolt grants Brain Freeze $s1% more often]?a137019[Frostfire Bolt's critical strike chance is increased by $s2%][Frostfire Bolt grants Brain Freeze $s1% more often and its critical strike chance is increased by $s2%].
+
 The damage of your Frost spells and Fire spells are increased by $s3%.
 
 Name             : Frostfire Infusion (id=431171) [Spell Family (3)] 
@@ -11667,8 +11672,8 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
 #6 (id=1296950)  : Apply Aura (6) | Dummy (4)
                    Base Value: 60 | Scaled Value: 60 | PvP Coefficient: 0.5 | Target: Self (1)
-Description      : Casting Frostfire spells has a $s3% chance to activate Frostfire Empowerment, causing your next Frostfire Bolt to be instant cast, deal $431177s3% increased damage, and explode for $s2% of its damage to nearby enemies. Damage reduced beyond $s5 targets.$?c2[][
-
+Description      : Casting Frostfire spells has a $s3% chance to activate Frostfire Empowerment, causing your next Frostfire Bolt to be instant cast, deal $431177s3% increased damage, and explode for $s2% of its damage to nearby enemies. Damage reduced beyond $s5 targets.$?c2[][
+
 Damage from Frostfire Empowerment applies $s4 $Lstack:stacks; of Freezing.]
 
 Name             : Frostfire Empowerment (id=431177) [Spell Family (3)] 
@@ -11725,10 +11730,10 @@ Effects          :
                    Base Value: 25 | Scaled Value: 25 | Misc Value: 22 | Target: Self (1)
                    Affected Spells: Meteor (153561), Meteor (153564), Meteor Burn (155158), Meteor (351140), Meteor (438607), Meteor (438608), Meteorite (449560), Meteorite Burn (449561), Meteorite (449569)
                    Family Flags: 122
-Description      : $?a137020[Glacial Spike damage increased by $s1% and it now explodes on impact, dealing $s2% of its damage to up to $s3 nearby enemies.
-
-Additionally, Glacial Spike now grants Frostfire Empowerment][Meteor's damage is increased by $s4%.
-
+Description      : $?a137020[Glacial Spike damage increased by $s1% and it now explodes on impact, dealing $s2% of its damage to up to $s3 nearby enemies.
+
+Additionally, Glacial Spike now grants Frostfire Empowerment][Meteor's damage is increased by $s4%.
+
 Meteor now grants Frostfire Empowerment].
 
 Name             : Frostfire Empowerment (id=431186) [Spell Family (3)] 
@@ -11913,8 +11918,8 @@ Attributes       : Not Shapeshifted (16), Allow Cast While Dead (23), Aura Is De
 Effects          :
 #1 (id=1131421)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
-Description      : The target becomes a Living Bomb, taking $438672o1 Fire damage over $438672d, and then exploding to deal an additional $438674s2 Fire damage to the target and reduced damage to all other enemies within $438674A2 yds.
-
+Description      : The target becomes a Living Bomb, taking $438672o1 Fire damage over $438672d, and then exploding to deal an additional $438674s2 Fire damage to the target and reduced damage to all other enemies within $438674A2 yds.
+
 Other enemies hit by this explosion also become a Living Bomb, but this effect cannot spread further.
 
 Name             : Living Bomb (id=438674) [Spell Family (3)] 
@@ -11992,14 +11997,14 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 #3 (id=1211972)  : Apply Aura (6) | Dummy (4)
                    Base Value: 4 | Scaled Value: 4 | Target: Self (1)
-Description      : $?c1[Casting Arcane Blast or Arcane Pulse][Casting Frostbolt or Flurry] conjures $?c1[an Arcane][a Frost] Splinter.
-$?c1[
-$@spellicon443763$@spellname443763:
-$@spelldesc443763
-]
-[
-$@spellicon443722$@spellname443722:
-$@spelldesc443722
+Description      : $?c1[Casting Arcane Blast or Arcane Pulse][Casting Frostbolt or Flurry] conjures $?c1[an Arcane][a Frost] Splinter.
+$?c1[
+$@spellicon443763$@spellname443763:
+$@spelldesc443763
+]
+[
+$@spellicon443722$@spellname443722:
+$@spelldesc443722
 ]
 
 Name             : Arcane Splinter (id=443763) [Spell Family (3)] 
@@ -12039,8 +12044,8 @@ Effects          :
                    Base Value: 100 | Scaled Value: 100
 #3 (id=1250329)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
-Description      : $?c1[Casting Arcane Surge conjures $s1 Arcane Splinters][Each time Ray of Frost damages one or more enemies, it conjures $s3 Frost $LSplinter:Splinters;].
-
+Description      : $?c1[Casting Arcane Surge conjures $s1 Arcane Splinters][Each time Ray of Frost damages one or more enemies, it conjures $s3 Frost $LSplinter:Splinters;].
+
 $?c1[During Arcane Surge, your chance to conjure an additional Arcane Splinter is increased to $s2%][For $1247908d after casting Ray of Frost, your chance to conjure an additional Frost Splinter is increased to $s2%].
 
 Name             : Splintering Orbs (id=444256) [Spell Family (3), Passive, Hidden] 
@@ -12069,8 +12074,8 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 #6 (id=1190183)  : Apply Aura (6) | Dummy (4)
                    Base Value: 4 | Scaled Value: 4 | Target: Self (1)
-Description      : Enemies damaged by your $?c1[Arcane Orb][Frozen Orb] conjure $?c1[$s4 Arcane][$s5 Frost] $LSplinter:Splinters;, up to $?c1[$s1][$s6].
-
+Description      : Enemies damaged by your $?c1[Arcane Orb][Frozen Orb] conjure $?c1[$s4 Arcane][$s5 Frost] $LSplinter:Splinters;, up to $?c1[$s1][$s6].
+
 $?c1[Arcane Orb][Frozen Orb] damage is increased by $s3%.
 
 Name             : Controlled Instincts (id=444483) [Spell Family (3), Passive, Hidden] 
@@ -12171,7 +12176,7 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1141347)  : Apply Aura (6) | Dummy (4)
                    Base Value: 40 | Scaled Value: 40 | PvP Coefficient: 0.5 | Target: Self (1)
-Description      : You have $s1% increased movement speed during Alter Time$?a236457[ and Evocation][].
+Description      : You have $s1% increased movement speed during Alter Time$?a236457[ and Evocation][].
 
 
 Name             : Slippery Slinging (id=444754) [Spell Family (3)] 
@@ -12233,8 +12238,8 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1141448)  : Apply Aura (6) | Dummy (4)
                    Base Value: 25 | Scaled Value: 25 | PvP Coefficient: 0.5 | Target: Self (1)
-Description      : Your $?c1[Prismatic][Ice] Barrier can absorb up to $s1% more damage based on your missing health.
-
+Description      : Your $?c1[Prismatic][Ice] Barrier can absorb up to $s1% more damage based on your missing health.
+
 Max effectiveness when under $s1% health.
 
 Name             : Volatile Magic (id=444966) [Spell Family (3)] 
@@ -12304,8 +12309,8 @@ Effects          :
                    Affected Spells: Brain Freeze (190447)
                    Family Flags: 79
                    Modified By: Rollin' Hot (1219035 effect#2)
-Description      : $?c1[Arcane Surge][Ray of Frost] damage increased by $?c1[$s1][$s2]%.
-
+Description      : $?c1[Arcane Surge][Ray of Frost] damage increased by $?c1[$s1][$s2]%.
+
 Your chance to gain $?c1[Clearcasting][Brain Freeze from Frostbolt] is increased by $?c1[$s3][$s4]%.
 
 Name             : Spellfrost Teachings (id=444986) [Spell Family (3), Passive, Hidden] 
@@ -12345,11 +12350,11 @@ Effects          :
 #2 (id=1318913)  : Apply Aura (6) | Dummy (4)
                    Base Value: 12 | Scaled Value: 12 | Target: Self (1)
                    Modified By: Rondurmancy (449596 effect#2)
-Description      : $?c1[Casting a damaging spell][Consuming Hot Streak] has a $?c1[$s1][$s2]% chance to conjure a Spellfire Sphere.
-
-While you're out of combat, you will slowly conjure Spellfire Spheres over time.
-
-$@spellicon448604 $@spellname448604
+Description      : $?c1[Casting a damaging spell][Consuming Hot Streak] has a $?c1[$s1][$s2]% chance to conjure a Spellfire Sphere.
+
+While you're out of combat, you will slowly conjure Spellfire Spheres over time.
+
+$@spellicon448604 $@spellname448604
 $@spelldesc448604
 
 Name             : Spellfire Sphere (id=448604) [Spell Family (3)] 
@@ -12399,9 +12404,9 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1147288)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : When you cast $?c1[Arcane Surge][Combustion], summon an Arcane Phoenix to aid you in battle.
-
-$@spellicon448659  $@spellname448659
+Description      : When you cast $?c1[Arcane Surge][Combustion], summon an Arcane Phoenix to aid you in battle.
+
+$@spellicon448659  $@spellname448659
 Your Arcane Phoenix aids you for the duration of your $?c1[Arcane Surge][Combustion], casting random Arcane and Fire spells.
 
 Name             : Arcane Phoenix (id=448659) [Spell Family (3)] 
@@ -12417,7 +12422,8 @@ Attributes       : Not Shapeshifted (16), No Aura Cancel (31), No Aura Icon (60)
 Aura Interrupt   : Change Specialization (38), Change Talent (46)
 Effects          :
 #1 (id=1147289)  : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 223453 | Misc Value 2: 5940 | Radius: 3 yards | Target: at Radius (73)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 223453 | Summon Properties ID: 5940 | Control Type: Guardian (1) | Slot: None (0) | Radius: 3 yards | Target: at Radius (73)
+                   Summon Flags: Help When Summoned (1), Join Summoners Spawn Group (9), Guardian Acts Like Pet (19), Don't Snap Sessile To Ground (20)
 #2 (id=1147966)  : Apply Aura (6) | Periodic Dummy (226): every 1 seconds
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #3 (id=1153377)  : Apply Aura (6) | Dummy (4)
@@ -12497,8 +12503,8 @@ Effects          :
                    Base Value: 90 | Scaled Value: 90 | Target: Self (1)
 #3 (id=1320024)  : Apply Aura (6) | Dummy (4)
                    Base Value: 100 | Scaled Value: 100 | Target: Self (1)
-Description      : The bonuses provided by your Barrier spells persist at $s3% effectiveness for an additional $?c1[$449336d][$1246023d] after your Barrier is removed.$?c1[][
-
+Description      : The bonuses provided by your Barrier spells persist at $s3% effectiveness for an additional $?c1[$449336d][$1246023d] after your Barrier is removed.$?c1[][
+
 Additionally, Cauterize no longer deals damage to you.]
 
 Name             : Merely a Setback (id=449336) [Spell Family (3)] 
@@ -12564,8 +12570,8 @@ Effects          :
 #2 (id=1269781)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
                    Modified By: Rondurmancy (449596 effect#6)
-Description      : When your Arcane Phoenix is summoned, it consumes all your Spellfire Spheres.
-
+Description      : When your Arcane Phoenix is summoned, it consumes all your Spellfire Spheres.
+
 Each Sphere consumed increases your spell damage during $?c1[Arcane Surge][Combustion] by $?c1[$s1][$s2]% and causes your Arcane Phoenix to cast an exceptional Arcane or Fire spell over its duration.
 
 Name             : Glorious Incandescence (id=449394) [Spell Family (3), Passive, Hidden] 
@@ -12590,9 +12596,9 @@ Effects          :
                    Base Value: 8 | Scaled Value: 8
 #6 (id=1289173)  : Dummy (3)
                    Base Value: 1 | Scaled Value: 1
-Description      : $?c2[Generating a Spellfire Sphere causes your next cast of Fire Blast to call down a storm of $s1 Meteorites on its target.][Arcane Barrage summons $s6 $LMeteorite:Meteorites; for every $s4 Arcane Salvo stacks consumed.]
-
-$@spellicon449559 $@spellname449559
+Description      : $?c2[Generating a Spellfire Sphere causes your next cast of Fire Blast to call down a storm of $s1 Meteorites on its target.][Arcane Barrage summons $s6 $LMeteorite:Meteorites; for every $s4 Arcane Salvo stacks consumed.]
+
+$@spellicon449559 $@spellname449559
 $@spelldesc449559
 
 Name             : Savor the Moment (id=449412) [Spell Family (3), Passive, Hidden] 
@@ -12757,8 +12763,8 @@ Effects          :
 #6 (id=1318925)  : Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Effect 2 (12)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 12 | Misc Value 2: 6651 (Label) | Target: Self (1)
                    Affected Spells (Label): Codex of the Sunstriders (449382)
-Description      : Your chance to generate a Spellfire Sphere is increased by $?c1[$s1][$s2]%.
-
+Description      : Your chance to generate a Spellfire Sphere is increased by $?c1[$s1][$s2]%.
+
 Spellfire Spheres grant an additional $s3% spell damage.
 
 Name             : Memory of Al'ar (id=449619) [Spell Family (3), Passive, Hidden] 
@@ -12776,10 +12782,10 @@ Effects          :
                    Base Value: 4000 | Scaled Value: 4000 | Target: Self (1)
 #2 (id=1151358)  : Apply Aura (6) | Dummy (4)
                    Base Value: 4000 | Scaled Value: 4000 | Target: Self (1)
-Description      : When your Arcane Phoenix expires it empowers you, granting $?c1[Arcane Soul][Hyperthermia] for $?c1[${$s1/1000}.1][${$s2/1000}.1] sec.
-
-$?c1[$@spellicon451038$@spellname451038:
-$@spelldesc451038][$@spellicon383874 $@spellname383874:
+Description      : When your Arcane Phoenix expires it empowers you, granting $?c1[Arcane Soul][Hyperthermia] for $?c1[${$s1/1000}.1][${$s2/1000}.1] sec.
+
+$?c1[$@spellicon451038$@spellname451038:
+$@spelldesc451038][$@spellicon383874 $@spellname383874:
 $@spellaura383874]
 
 Name             : Lessons in Debilitation (id=449627) [Spell Family (3), Passive, Hidden] 
@@ -12837,8 +12843,8 @@ Effects          :
 #1 (id=1150371)  : School Damage (2): fire
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | SP Coefficient: 2.4 | Target: Targeted Enemy (6)
                    Modified By: Rollin' Hot (1219035 effect#2)
-Description      : Hurls an immense fiery boulder that causes $s1 Fire damage$?a321711[ and an additional $321712o2 Fire damage over $321712d][].$?a383669[
-
+Description      : Hurls an immense fiery boulder that causes $s1 Fire damage$?a321711[ and an additional $321712o2 Fire damage over $321712d][].$?a383669[
+
 Pyroblast's initial damage is increased by $383669s1% when the target is above $383669s3% health or below $383669s2% health.][]
 
 Name             : Flamestrike (id=450462) [Spell Family (3)] 
@@ -12864,8 +12870,8 @@ Effects          :
 #2 (id=1150373)  : Dummy (3)
                    Base Value: 8 | Scaled Value: 8
                    Modified By: Rollin' Hot (1219035 effect#2)
-Description      : Calls down a pillar of fire, burning all enemies within the area for $s1 Fire damage. Deals reduced damage beyond $s2 targets.$?a205037[
-
+Description      : Calls down a pillar of fire, burning all enemies within the area for $s1 Fire damage. Deals reduced damage beyond $s2 targets.$?a205037[
+
 Leaves behind a patch of flames that burns enemies within it for ${8*$205472s1} Fire damage over $205470d.][]
 Tooltip          : Movement speed slowed by $s2%.
 
@@ -12908,8 +12914,8 @@ Effects          :
                    Base Value: 250 | Scaled Value: 250 | Target: Self (1)
 #3 (id=1294840)  : Apply Aura (6) | Dummy (4)
                    Base Value: 30 | Scaled Value: 30 | Target: Self (1)
-Description      : Fireball always critically strikes enemies below $s3% health.
-
+Description      : Fireball always critically strikes enemies below $s3% health.
+
 When Fireball or Scorch damage an enemy below $s3% health, Fireball deals $s1% increased damage and Scorch deals $s2% increased damage.
 
 Name             : Fire's Ire (id=450831) [Spell Family (3), Passive] 
@@ -12936,8 +12942,8 @@ Effects          :
                    Modified By: Fire's Ire (453385 effect#2)
 #3 (id=1155226)  : Apply Aura (6) | Dummy (4)
                    Base Value: 2500 | Scaled Value: 2500 | Target: Self (1)
-Description      : Your spell critical strike chance is increased by ${$s3/1000}.1%.
-
+Description      : Your spell critical strike chance is increased by ${$s3/1000}.1%.
+
 Combustion increases your critical strike damage by ${$s3/1000}.1%.
 
 Name             : Burden of Power (id=451035) [Spell Family (3), Passive, Hidden] 
@@ -12966,10 +12972,10 @@ Effects          :
                    Base Value: 20 | Scaled Value: 20 | Target: Self (1)
                    Affected Spells: Arcane Pulse (1241462), Arcane Pulse (1243460)
                    Family Flags: 18
-Description      : $?c1[Arcane Blast damage increased by $s3%.
-
-Arcane Pulse damage increased by $s4%][Pyroblast damage increased by $s1%.
-
+Description      : $?c1[Arcane Blast damage increased by $s3%.
+
+Arcane Pulse damage increased by $s4%][Pyroblast damage increased by $s1%.
+
 Flamestrike damage increased by $s2%].
 
 Name             : Arcane Soul (id=451038) [Spell Family (3)] 
@@ -12988,8 +12994,8 @@ Effects          :
                    Base Value: 4 | Scaled Value: 4 | Target: Self (1)
 #2 (id=1270209)  : Apply Aura (6) | Dummy (4)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
-Description      : Arcane Barrage grants Clearcasting and generates $s1 Arcane Charges.
-
+Description      : Arcane Barrage grants Clearcasting and generates $s1 Arcane Charges.
+
 Each cast of Arcane Barrage grants $s2 stacks of Arcane Salvo and casting Arcane Barrage does not consume Arcane Salvo.
 Tooltip          : Arcane Barrage grants Clearcasting, $s2 stacks of Arcane Salvo, and generates $s1 Arcane Charges.
 
@@ -13076,8 +13082,8 @@ Effects          :
                    Base Value: 6 | Scaled Value: 6 | Target: Self (1)
 #2 (id=1170814)  : Apply Aura (6) | Dummy (4)
                    Base Value: 50 | Scaled Value: 50 | Target: Self (1)
-Description      : Casting Pyroblast or Flamestrike while Hot Streak is active has a $s1% chance to repeat the spell cast at $s2% effectiveness.
-
+Description      : Casting Pyroblast or Flamestrike while Hot Streak is active has a $s1% chance to repeat the spell cast at $s2% effectiveness.
+
 This effect counts as consuming Hot Streak.
 
 Name             : Spontaneous Combustion (id=451875) [Spell Family (3), Passive] 
@@ -13176,8 +13182,8 @@ Effects          :
                    Base Value: 4 | Scaled Value: 4 | Target: Self (1)
 #2 (id=1243968)  : Apply Aura (6) | Dummy (4)
                    Base Value: 6 | Scaled Value: 6 | Target: Self (1)
-Description      : During Arcane Surge, your Arcane Familiar fires $s1 bolts instead of 1.
-
+Description      : During Arcane Surge, your Arcane Familiar fires $s1 bolts instead of 1.
+
 Damage from your Arcane Familiar has a $s2% chance to restore $454020s1% of your maximum mana.
 
 Name             : Charring Embers (id=453122) [Spell Family (3)] 
@@ -13301,8 +13307,8 @@ Effects          :
 #3 (id=1155097)  : Dummy (3)
                    Base Value: 5 | Scaled Value: 5
                    Modified By: Rollin' Hot (1219035 effect#2)
-Description      : Expend all of your current mana to annihilate your enemy target and nearby enemies for up to ${$s1*$s2} Arcane damage based on Mana spent. Deals reduced damage beyond $s3 targets.
-
+Description      : Expend all of your current mana to annihilate your enemy target and nearby enemies for up to ${$s1*$s2} Arcane damage based on Mana spent. Deals reduced damage beyond $s3 targets.
+
 For the next $365362d, your Mana regeneration is increased by $365362s3% and spell damage is increased by $365362s1%.
 
 Name             : Fire's Ire (id=453385) [Spell Family (3)] 
@@ -13686,8 +13692,8 @@ Attributes       : Not Shapeshifted (16), No Threat (42), Immunity Purges Effect
 Effects          :
 #1 (id=1163201)  : Leap (29)
                    Base Value: 0 | Scaled Value: 0 | Radius: 0 - 6 yards | Target: Self (1) -> at Radius (73)
-Description      : Teleports you $A1 yds or until reaching an obstacle in a random direction.
-
+Description      : Teleports you $A1 yds or until reaching an obstacle in a random direction.
+
 Only usable in delves and outdoors in Khaz Algar.
 Tooltip          : Blinking.
 
@@ -13845,8 +13851,8 @@ Effects          :
 #2 (id=1168179)  : Dummy (3)
                    Base Value: 8 | Scaled Value: 8
                    Modified By: Rollin' Hot (1219035 effect#2)
-Description      : Calls down a pillar of fire, burning all enemies within the area for $s1 Fire damage. Deals reduced damage beyond $s2 targets.$?a205037[
-
+Description      : Calls down a pillar of fire, burning all enemies within the area for $s1 Fire damage. Deals reduced damage beyond $s2 targets.$?a205037[
+
 Leaves behind a patch of flames that burns enemies within it for ${8*$205472s1} Fire damage over $205470d.][]
 Tooltip          : Movement speed slowed by $s2%.
 
@@ -13918,8 +13924,8 @@ Effects          :
                    Base Value: 20 | Scaled Value: 20 | Target: Self (1)
                    Affected Spells: Arcane Missiles (7268)
                    Family Flags: 21
-Description      : Each wave of Arcane Missiles has a $s1% chance to grant you $461524s1 Arcane Charge.
-
+Description      : Each wave of Arcane Missiles has a $s1% chance to grant you $461524s1 Arcane Charge.
+
 Arcane Missiles damage increased by $s2%.
 
 Name             : Charged Missiles (id=461251) [Spell Family (3), Passive, Hidden] 
@@ -14005,8 +14011,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1233452 | Target: Targeted Enemy (6)
 #2 (id=1169589)  : Trigger Spell (64): Nether Flux
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1233443 | Target: Self (1)
-Description      : Brand your target, increasing the damage they receive from your next targeted spell by $1233452s1%.
-
+Description      : Brand your target, increasing the damage they receive from your next targeted spell by $1233452s1%.
+
 |cFFFFFFFFGenerates $1233443s1 Arcane Charges.|r
 
 Name             : Arcane Explosion (id=461508) [Spell Family (3)] 
@@ -14031,8 +14037,8 @@ Effects          :
 #3 (id=1170037)  : Dummy (3)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
                    Modified By: Rollin' Hot (1219035 effect#2)
-Description      : Causes an explosion of magic around the caster, dealing $s2 Arcane damage to all enemies within $A2 yards.$?a137021[
-
+Description      : Causes an explosion of magic around the caster, dealing $s2 Arcane damage to all enemies within $A2 yards.$?a137021[
+
 |cFFFFFFFFGenerates $s1 Arcane Charge if any targets are hit.|r][]
 
 Name             : High Voltage (id=461524) [Spell Family (3)] 
@@ -14220,10 +14226,10 @@ Effects          :
                    Base Value: 25 | Scaled Value: 25 | Target: Self (1)
                    Affected Spells: Frostbolt (116), Blizzard (190356), Blizzard (190357), Frostbolt (228597), Glacial Spike (228600), Frostfire Bolt (468655), Freezing Winds (1247554), Blizzard (1248829)
                    Family Flags: 5, 7
-Description      : $?c1[Arcane Blast and Arcane Pulse damage increased by $s3%.
-
-Casting Touch of the Magi conjures $s1 Arcane Splinters][Frostbolt and Blizzard damage increased by $s4%.
-
+Description      : $?c1[Arcane Blast and Arcane Pulse damage increased by $s3%.
+
+Casting Touch of the Magi conjures $s1 Arcane Splinters][Frostbolt and Blizzard damage increased by $s4%.
+
 Glacial Spike conjures $s2 additional Frost Splinters].
 
 Name             : Searing Blast (id=470633) [Spell Family (3)] 
@@ -14264,7 +14270,8 @@ Labels           : 16: Class Spells
 Attributes       : Do Not Display (Spellbook, Aura Icon, Combat Log) (7), Aura Points On Client (268), Allow Class Ability Procs (416), Unknown (467)
 Effects          :
 #1 (id=1187084)  : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 233557 | Misc Value 2: 5338 | Target: at Self (18)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 233557 | Summon Properties ID: 5338 | Control Type: Guardian (1) | Slot: None (0) | Target: at Self (18)
+                   Summon Flags: Join Summoners Spawn Group (9), Don't Snap Sessile To Ground (20), Despawn When Teleporting Out Of Range (26)
 #2 (id=1187089)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc371806
@@ -14522,7 +14529,7 @@ Effects          :
 #5 (id=1201183)  : Apply Aura (6) | Modify Power Regen (110)
                    Base Value: 0 | Scaled Value: 0 | Resource: mana | Target: Self (1)
 Description      : $@spelldesc321387
-Tooltip          : Arcane damage increased by $w4%.$?a$?a1243926[][
+Tooltip          : Arcane damage increased by $w4%.$?a$?a1243926[][
 Mana Regen increased by $w5%.]
 
 Name             : Master of Flame (id=1217750) [Spell Family (3), Hidden] 
@@ -14801,8 +14808,8 @@ Attributes       : Is Ability (4), Spellbook Hidden Until Overridden (335), Allo
 Effects          :
 #1 (id=1220649)  : Dummy (3)
                    Base Value: 25 | Scaled Value: 25 | Target: Current Target (25)
-Description      : Casts damaging abilities for use in combat, rotating through them based on priority.
-
+Description      : Casts damaging abilities for use in combat, rotating through them based on priority.
+
 The global cooldown of abilities used through the Single-Button Assistant is $s1% longer.
 
 Name             : Recuperate (id=1231411) 
@@ -14893,7 +14900,7 @@ Effects          :
 #3 (id=1231880)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
 Description      : $@spelldesc12846
-Tooltip          : Deals $w1 Fire damage every $t1 sec.$?$w3>0[
+Tooltip          : Deals $w1 Fire damage every $t1 sec.$?$w3>0[
 Movement speed reduced by $w3%.][]
 
 Name             : Glacial Spike (id=1236209) [Spell Family (3)] 
@@ -14915,10 +14922,10 @@ Attributes       : Not Shapeshifted (16), No Redirection (35), No Reflection (39
 Effects          :
 #1 (id=1231966)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Chain Multiplier: 0.8 | Chain Targets: 1 | Target: Targeted Enemy (6)
-Description      : Conjures a massive spike of ice, and merges your current Icicles into it. It impales your target, dealing $228600s1 damage plus all of the damage stored in your Icicles, and freezes the target in place for $228600d. Damage may interrupt the freeze effect.
-
-Requires 5 Icicles to cast.
-
+Description      : Conjures a massive spike of ice, and merges your current Icicles into it. It impales your target, dealing $228600s1 damage plus all of the damage stored in your Icicles, and freezes the target in place for $228600d. Damage may interrupt the freeze effect.
+
+Requires 5 Icicles to cast.
+
 |cFFFFFFFFPassive:|r Ice Lance no longer launches Icicles.
 Tooltip          : Frozen in place.
 
@@ -14967,8 +14974,8 @@ Effects          :
 #2 (id=1240466)  : Dummy (3)
                    Base Value: 5 | Scaled Value: 5
                    Modified By: Rollin' Hot (1219035 effect#2)
-Description      : A pulse of Arcane magic erupts from underneath your target, dealing $s1 Arcane damage to all enemies within $A1 yds. Damage reduced beyond $s2 targets.
-
+Description      : A pulse of Arcane magic erupts from underneath your target, dealing $s1 Arcane damage to all enemies within $A1 yds. Damage reduced beyond $s2 targets.
+
 |cFFFFFFFFGenerates $1295977s1 Arcane $LCharge:Charges; for each enemy struck.|r
 
 Name             : Hyperthermia (id=1242220) [Spell Family (3)] 
@@ -15015,8 +15022,8 @@ Effects          :
 #3 (id=1300304)  : Apply Aura (6) | Set Action Button Spell Count (408): Arcane Barrage
                    Base Value: 1 | Scaled Value: 1 | Trigger Spell: 44425 | Target: Self (1)
 Description      : $@spelldesc384452
-Tooltip          : Increases the damage of your next Arcane Barrage by $s1%.$?a384858[
-
+Tooltip          : Increases the damage of your next Arcane Barrage by $s1%.$?a384858[
+
 Arcane Barrage has a ${$s2*$384858s1 }% chance to also fire an Arcane Orb.][]
 
 Name             : Aether Attunement (id=1243307) [Spell Family (3), Passive, Hidden] 
@@ -15131,10 +15138,10 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 #3 (id=1324393)  : Apply Aura (6) | Dummy (4)
                    Base Value: 4 | Scaled Value: 4 | Target: Self (1)
-Description      : Casting Arcane Blast or Arcane Pulse grants $s1 $Lstack:stacks; of Arcane Salvo.
-
-Casting Arcane Orb grants $s2 $Lstack:stacks; of Arcane Salvo.
-
+Description      : Casting Arcane Blast or Arcane Pulse grants $s1 $Lstack:stacks; of Arcane Salvo.
+
+Casting Arcane Orb grants $s2 $Lstack:stacks; of Arcane Salvo.
+
 Casting Prismatic Bolt grants $s3 $Lstack:stacks; of Arcane Salvo.
 
 Name             : Draught of Power (id=1243926) [Spell Family (3), Passive] 
@@ -15168,9 +15175,9 @@ Effects          :
 #1 (id=1244522)  : Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Effect 1 (3)
                    Base Value: 2 | Scaled Value: 2 | PvP Coefficient: 0.5 | Misc Value: 3 | Misc Value 2: 5271 (Label) | Target: Self (1)
                    Affected Spells (Label): Arcane Salvo (1242974)
-Description      : Arcane Salvo damage bonus increased by $s1%.
-
-$@spellicon1242974 $@spellname1242974:
+Description      : Arcane Salvo damage bonus increased by $s1%.
+
+$@spellicon1242974 $@spellname1242974:
 Increases the damage of your next Arcane Barrage by $1242974s1%.
 
 Name             : Improved Conjuration (id=1244025) [Spell Family (3), Passive] 
@@ -15259,8 +15266,8 @@ Effects          :
 #3 (id=1279710)  : Apply Aura (6) | Dummy (4)
                    Base Value: 60000 | Scaled Value: 60000 | Target: Self (1)
                    Modified By: Master of Time (342249 effect#2), Time Twist (1255166 effect#2)
-Description      : When your health is brought below $s1%, your past self corrects your timeline if Alter Time is not on cooldown, instantly restoring $1244092s1% of your maximum health and healing you for an additional ${$1244092s2*$1244092d}% over $1244092d.
-
+Description      : When your health is brought below $s1%, your past self corrects your timeline if Alter Time is not on cooldown, instantly restoring $1244092s1% of your maximum health and healing you for an additional ${$1244092s2*$1244092d}% over $1244092d.
+
 This effect places Alter Time on cooldown as if it had been cast.
 
 Name             : Temporal Realignment (id=1244092) [Spell Family (3)] 
@@ -15467,8 +15474,8 @@ Effects          :
 #5 (id=1283499)  : Apply Aura (6) | Apply Percent Modifier w/ Label (218): Spell Direct Amount (0)
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 1.6 | Misc Value 2: 5945 (Label) | Target: Self (1)
                    Affected Spells (Label): Glacial Assault (379029)
-Description      : Spells that Freeze your enemies deal $s1% increased damage.
-
+Description      : Spells that Freeze your enemies deal $s1% increased damage.
+
 Spells that Shatter your enemies deal $s2% increased damage.
 
 Name             : Shatter (id=1246769) [Spell Family (3), Passive] 
@@ -15495,8 +15502,8 @@ Effects          :
                    Modified By: Heart of Ice (1247799 effect#1), Polished Focus (1261082 effect#3)
 #5 (id=1252026)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
-Description      : Damage from Frostbolt and Flurry applies Freezing to their targets. Stacks up to $1221389u times.
-
+Description      : Damage from Frostbolt and Flurry applies Freezing to their targets. Stacks up to $1221389u times.
+
 Damage from Ice Lance shatters your enemies, consuming $s4 $Lstack:stacks; of Freezing and dealing $1246949s1 Frost damage for each stack removed.
 
 Name             : Improved Shatter (id=1246811) [Spell Family (3), Passive] 
@@ -15531,9 +15538,9 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #2 (id=1248734)  : Apply Aura (6) | Dummy (4)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
-Description      : While in combat, Frost crystallizes around you, generating an Icicle every ${$t1}.1 sec. Upon generating $s2 Icicles, $?s431044[Frostfire Bolt][Frostbolt] upgrades to Glacial Spike for its next cast.
-
-$@spellicon199786 $@spellname199786
+Description      : While in combat, Frost crystallizes around you, generating an Icicle every ${$t1}.1 sec. Upon generating $s2 Icicles, $?s431044[Frostfire Bolt][Frostbolt] upgrades to Glacial Spike for its next cast.
+
+$@spellicon199786 $@spellname199786
 $@spelldesc199786
 
 Name             : Shatter (id=1246949) [Spell Family (3)] 
@@ -15789,8 +15796,8 @@ Attributes       : Passive (6), Not In Spellbook (143)
 Effects          :
 #1 (id=1250224)  : Apply Aura (6) | Proc Trigger Spell (42): Comet Storm!
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1247778 | Target: Self (1)
-Description      : Casting Ray of Frost replaces your Ray of Frost with Comet Storm, calling down a series of 7 icy comets on and around the target, that deals up to ${7*$153596s1} Frost damage to all enemies within $153596A1 yds of its impacts.
-
+Description      : Casting Ray of Frost replaces your Ray of Frost with Comet Storm, calling down a series of 7 icy comets on and around the target, that deals up to ${7*$153596s1} Frost damage to all enemies within $153596A1 yds of its impacts.
+
 |CFFffffffEach Comet Shatters $1246769s5 $Lstack:stacks; of Freezing.|R
 
 Name             : Comet Storm! (id=1247778) [Spell Family (3)] 
@@ -15916,12 +15923,12 @@ Effects          :
                    Base Value: 15 | Scaled Value: 15 | Target: Self (1)
                    Affected Spells: Blizzard (190356), Blizzard (190357), Freezing Winds (1247554), Blizzard (1248829)
                    Family Flags: 7
-Description      : Your $?a137020[Fire]?a137019[Frost][Frost and Fire] spells deal $?a137020[$s1]?a137019[$s2][$s1]% increased critical strike damage.
-
-$?a137020[Shatter damage increased by $s3%.
-
-Blizzard damage increased by $s6%.]?a137019[Pyroblast damage increased by $s4%.
-
+Description      : Your $?a137020[Fire]?a137019[Frost][Frost and Fire] spells deal $?a137020[$s1]?a137019[$s2][$s1]% increased critical strike damage.
+
+$?a137020[Shatter damage increased by $s3%.
+
+Blizzard damage increased by $s6%.]?a137019[Pyroblast damage increased by $s4%.
+
 Flamestrike damage increased by $s5%.][Ice Lance and Pyroblast  have their damage increased by $s3%.]
 
 Name             : Blast Radius (id=1248016) [Spell Family (3), Passive, Hidden] 
@@ -15950,10 +15957,10 @@ Effects          :
                    Base Value: 20 | Scaled Value: 20 | Target: Self (1)
                    Affected Spells: Comet Storm (153595), Comet Storm (153596), Comet Storm (228601), Comet Storm (438609)
                    Family Flags: 120
-Description      : $?a137020[Comet Storm damage increased by $s2%.
-
-Meteor damage increased by $s1%.]?a137019[Meteor damage increased by $s3%.
-
+Description      : $?a137020[Comet Storm damage increased by $s2%.
+
+Meteor damage increased by $s1%.]?a137019[Meteor damage increased by $s3%.
+
 Comet Storm damage increased by $s4%.][The damage of Meteor and Comet Storm is increased.]
 
 Name             : Frostbite (id=1248825) [Spell Family (3), Passive] 
@@ -15971,8 +15978,8 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 #2 (id=1254357)  : Apply Aura (6) | Dummy (4)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
-Description      : When $?s431044[Frostfire Bolt][Frostbolt] critically strikes, it applies $s1 additional $Lstack:stacks; of Freezing.
-
+Description      : When $?s431044[Frostfire Bolt][Frostbolt] critically strikes, it applies $s1 additional $Lstack:stacks; of Freezing.
+
 Each stack of Freezing that you Shatter deals $1246949s2 damage to nearby enemies. Damage reduced beyond $s2 targets.
 
 Name             : Blizzard (id=1248829) [Spell Family (3)] 
@@ -15999,8 +16006,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Radius: 12 yards | Target: At Enemy (53)
 #2 (id=1252009)  : Create Area Trigger (179)
                    Base Value: 50 | Scaled Value: 50 | Misc Value: 4658 | Radius: 0 - 12 yards | Target: at Area (87) -> at Enemy in Area (16)
-Description      : Ice shards pelt the target area, dealing ${$190357m1*8} Frost damage over $d and reducing movement speed by $12486s1% for $12486d.
-
+Description      : Ice shards pelt the target area, dealing ${$190357m1*8} Frost damage over $d and reducing movement speed by $12486s1% for $12486d.
+
 |cFFFFFFFFThis spell is cast at your target.|r
 
 Name             : Frost Conditioning (id=1250315) [Spell Family (3), Passive, Hidden] 
@@ -16037,8 +16044,8 @@ Effects          :
                    Base Value: 8 | Scaled Value: 8 | Target: Self (1)
 #3 (id=1258982)  : Apply Aura (6) | Dummy (4)
                    Base Value: 35 | Scaled Value: 35 | Target: Self (1)
-Description      : $?a212613[Fracture][Consume] has a $s3% chance to grant $m1 $Lstack:stacks; of Voidfall.
-
+Description      : $?a212613[Fracture][Consume] has a $s3% chance to grant $m1 $Lstack:stacks; of Voidfall.
+
 Upon reaching $1256301u stacks of Voidfall, $?a212613[Soul Cleave][Reap] consumes a stack to reach into the Void and call down a meteor strike at your target's location, dealing $?a212613[$1256306s1 Shadowflame][$1256305s1 Cosmic] damage to all enemies within $1256306A yards. Damage reduced beyond $s2 targets.
 
 Name             : Path to Oblivion (id=1253399) [Spell Family (107), Passive] 
@@ -16155,8 +16162,8 @@ Effects          :
                    Base Value: 50 | Scaled Value: 50 | Misc Value: 12 | Target: Self (1)
                    Affected Spells: Mastery: Ignite (12846)
                    Family Flags: 42
-Description      : Fire Blast now spreads $s3% of your target's Ignite to $s1 $Lenemy:enemies;.
-
+Description      : Fire Blast now spreads $s3% of your target's Ignite to $s1 $Lenemy:enemies;.
+
 Flamestrike applies $s2% more Ignite.
 
 Name             : Wildfire (id=1254828) [Spell Family (3), Passive] 
@@ -16204,10 +16211,10 @@ Effects          :
 #2 (id=1261447)  : Dummy (3)
                    Base Value: 8 | Scaled Value: 8
                    Modified By: Rollin' Hot (1219035 effect#2)
-Description      : Calls down a pillar of fire on your target, burning all enemies within the area for $s1 Fire damage. Deals reduced damage beyond $s2 targets.$?a205037[
-
-Leaves behind a patch of flames that burns enemies within it for ${$205470d*$205472s1} Fire damage over $205470d.][]
-
+Description      : Calls down a pillar of fire on your target, burning all enemies within the area for $s1 Fire damage. Deals reduced damage beyond $s2 targets.$?a205037[
+
+Leaves behind a patch of flames that burns enemies within it for ${$205470d*$205472s1} Fire damage over $205470d.][]
+
 |cFFFFFFFFThis spell is cast at your target.|r
 
 Name             : Deep Impact (id=1254857) [Spell Family (3), Passive] 
@@ -16309,9 +16316,9 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
                    Modified By: Path to Oblivion (1253399 effect#1)
 Description      : $@spelldesc1253304
-Tooltip          : Building up to a meteor strike.$?a1253668[
-Haste increased by $s3%.][]$?a1256245[
-Damage taken reduced by $s2%.][]$?a1253399[
+Tooltip          : Building up to a meteor strike.$?a1253668[
+Haste increased by $s3%.][]$?a1256245[
+Damage taken reduced by $s2%.][]$?a1253399[
 Movement speed increased by $s4%.][]
 
 Name             : Voidfall Meteor (id=1256303) [Spell Family (107)] 
@@ -16426,9 +16433,9 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
                    Modified By: Path to Oblivion (1253399 effect#1)
 Description      : $@spelldesc1253304
-Tooltip          : Haste increased by $s3%.$?a1256245[
-Damage taken reduced by $s2%.][]
-$?a1253399[
+Tooltip          : Haste increased by $s3%.$?a1256245[
+Damage taken reduced by $s2%.][]
+$?a1253399[
 Movement speed increased by $s4%.][]
 
 Name             : World Killer (id=1256616) [Spell Family (107)] 
@@ -16634,8 +16641,8 @@ Effects          :
 #2 (id=1265426)  : Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Effect 3 (23)
                    Base Value: 1000 | Scaled Value: 1000 | Misc Value: 23 | Misc Value 2: 5673 (Label) | Target: Self (1)
                    Affected Spells (Label): Fired Up (1257343)
-Description      : Combustion significantly increases your chance of gaining Fired Up, reducing each time you gain Fired Up.
-
+Description      : Combustion significantly increases your chance of gaining Fired Up, reducing each time you gain Fired Up.
+
 Additionally Fired Up now extends Combustion's duration by ${$s2/1000}.1 sec.
 
 Name             : Fired Up (id=1257349) [Spell Family (3), Passive] 
@@ -16658,8 +16665,8 @@ Effects          :
 #2 (id=1283564)  : Apply Aura (6) | Modify Damage Done% (79)
                    Base Value: 5 | Scaled Value: 5 | Misc Value: 0x4 | Target: Self (1)
                    Affected School(s): Fire
-Description      : Gaining Fired Up reduces the cooldown of Fire Blast by ${$s1/1000}.1 sec.
-
+Description      : Gaining Fired Up reduces the cooldown of Fire Blast by ${$s1/1000}.1 sec.
+
 All Fire damage dealt is increased by $s2%.
 
 Name             : Fired Up (id=1257350) [Spell Family (3)] 
@@ -16696,8 +16703,8 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 #2 (id=1318920)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
-Description      : Each time your Phoenix casts a spell, gain $s1 stack of Mana Cascade.
-
+Description      : Each time your Phoenix casts a spell, gain $s1 stack of Mana Cascade.
+
 Exceptional spells grant $s2 additional $Lstack:stacks;.
 
 Name             : Spellfire Salvo (id=1260616) [Spell Family (3), Passive, Hidden] 
@@ -16719,8 +16726,8 @@ Effects          :
 #3 (id=1270122)  : Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Direct Amount (0)
                    Base Value: 15 | Scaled Value: 15 | Misc Value 2: 4137 (Label) | Target: Self (1)
                    Affected Spells (Label): Meteorite (449569)
-Description      : $?c1[Arcane Salvo can stack $s1 additional times][Fire Blast's cooldown is reduced by ${-$s2/1000}.1 sec].
-
+Description      : $?c1[Arcane Salvo can stack $s1 additional times][Fire Blast's cooldown is reduced by ${-$s2/1000}.1 sec].
+
 Meteorite damage increased by $s3%.
 
 Name             : Pyrocosm (id=1260673) [Spell Family (3), Passive, Hidden] 
@@ -16745,8 +16752,8 @@ Effects          :
                    Base Value: 500 | Scaled Value: 500 | Target: Self (1)
 #5 (id=1289181)  : Apply Aura (6) | Dummy (4)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
-Description      : $?c1[Each wave of Arcane Missiles][Damage from Fireball] has a $?c1[$s1][$s2]% chance to summon a Meteorite.
-
+Description      : $?c1[Each wave of Arcane Missiles][Damage from Fireball] has a $?c1[$s1][$s2]% chance to summon a Meteorite.
+
 When a Meteorite lands, $?c1[you have a $s5% chance to gain Clearcasting][the cooldown of Fire Blast is reduced by ${$s4/1000}.1 sec].
 
 Name             : Infused Splinters (id=1261080) [Spell Family (3), Passive, Hidden] 
@@ -16769,9 +16776,9 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 #4 (id=1270702)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
-Description      : Direct damage from $?c1[Arcane][Frost] Splinters has a $?c1[$s1][$s2]% chance to $?c1[grant $s3 $Lstack:stacks; Arcane Salvo][apply $s4 $Lstack:stacks; of Freezing].$?c1[
-
-$@spellicon1242974 $@spellname1242974
+Description      : Direct damage from $?c1[Arcane][Frost] Splinters has a $?c1[$s1][$s2]% chance to $?c1[grant $s3 $Lstack:stacks; Arcane Salvo][apply $s4 $Lstack:stacks; of Freezing].$?c1[
+
+$@spellicon1242974 $@spellname1242974
 $@spellaura1242974][]
 
 Name             : Polished Focus (id=1261082) [Spell Family (3), Passive, Hidden] 
@@ -16799,10 +16806,10 @@ Effects          :
                    Base Value: 20 | Scaled Value: 20 | Target: Self (1)
                    Affected Spells: Shatter (1246949), Winter's End (1280757)
                    Family Flags: 35
-Description      : $?c1[Casting Arcane Barrage while at $s1 or more Arcane Salvo stacks refunds $s2 Arcane Salvo $Lstack:stacks;.
-
-Arcane Barrage damage increased by $s4%.][Ice Lance Shatters $s3 additional $Lstack:stacks; of Freezing.
-
+Description      : $?c1[Casting Arcane Barrage while at $s1 or more Arcane Salvo stacks refunds $s2 Arcane Salvo $Lstack:stacks;.
+
+Arcane Barrage damage increased by $s4%.][Ice Lance Shatters $s3 additional $Lstack:stacks; of Freezing.
+
 Shatter damage increased by $s5%.]
 
 Name             : Attuned Familiar (id=1261106) [Spell Family (3), Passive, Hidden] 
@@ -16890,8 +16897,8 @@ Effects          :
                    Base Value: 15 | Scaled Value: 15 | Target: Self (1)
 #2 (id=1273344)  : Apply Aura (6) | Modify All Haste% (193)
                    Base Value: 2 | Scaled Value: 2 | Target: Self (1)
-Description      : $?c2[Comet Storm and Glacial Spike now apply Ignite][Meteor and Pyroblast now apply Ignite].
-
+Description      : $?c2[Comet Storm and Glacial Spike now apply Ignite][Meteor and Pyroblast now apply Ignite].
+
 Haste increased by $s2%.
 
 Name             : Glacial Spike (id=1262860) [Spell Family (3)] 
@@ -16977,7 +16984,7 @@ Effects          :
 #3 (id=1273398)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Enemy (6)
 Description      : $@spelldesc12846
-Tooltip          : Deals $w1 Fire damage every $t1 sec.$?$w3>0[
+Tooltip          : Deals $w1 Fire damage every $t1 sec.$?$w3>0[
 Movement speed reduced by $w3%.][]
 
 Name             : Hand of Frost (id=1262935) [Spell Family (3), Passive] 
@@ -17023,8 +17030,8 @@ Effects          :
 #4 (id=1318948)  : Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Effect 1 (3)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 3 | Misc Value 2: 5786 (Label) | Target: Self (1)
                    Affected Spells (Label): Hand of Frost (1263263)
-Description      : Each stack of Freezing you Shatter increases your chance to summon a Hand of Frost by an additional ${$s1/10}.1%.
-
+Description      : Each stack of Freezing you Shatter increases your chance to summon a Hand of Frost by an additional ${$s1/10}.1%.
+
 Damage from Hand of Frost increases your spell damage by ${$s2/10}.1% for $1263263d. Multiple applications may overlap.
 
 Name             : Hand of Frost (id=1263249) [Spell Family (3), Passive] 
@@ -17048,8 +17055,8 @@ Effects          :
                    Base Value: 25 | Scaled Value: 25 | Misc Value: 22 | Target: Self (1)
                    Affected Spells: Ray of Frost (205021)
                    Family Flags: 56
-Description      : Ray of Frost summons $s1 Hands of Frost over its duration.
-
+Description      : Ray of Frost summons $s1 Hands of Frost over its duration.
+
 Ray of Frost gains an additional charge and its damage is increased by $s3%.
 
 Name             : Hand of Frost (id=1263263) [Spell Family (3)] 
@@ -17380,9 +17387,9 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1283196)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : After casting $?s212653[Shimmer][Blink], it is replaced with Reflection for $389714d.
-
-$@spellicon389713 $@spellname389713
+Description      : After casting $?s212653[Shimmer][Blink], it is replaced with Reflection for $389714d.
+
+$@spellicon389713 $@spellname389713
 $@spelldesc389713
 
 Name             : Mana Confluence (id=1270845) [Spell Family (3), Passive, Hidden] 
@@ -17716,7 +17723,7 @@ Effects          :
                    Base Value: 10 | Scaled Value: 10 | PvP Coefficient: 0.33 | Target: Self (1)
 #4 (id=1298109)  : Apply Aura (6) | Modify Guardian Damage Done% (531)
                    Base Value: 10 | Scaled Value: 10 | PvP Coefficient: 0.33 | Target: Self (1)
-Description      : Damage done increased by $s1%.
+Description      : Damage done increased by $s1%.
 
 
 Name             : Cauterize (id=1286444) [Spell Family (3)] 
@@ -17750,9 +17757,9 @@ Effects          :
 #1 (id=1318277)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
                    Modified By: Prismatic Bolt (1295946 effect#2)
-Description      : Arcane Barrage has a $s1% chance per stack of Arcane Salvo consumed to replace your next Arcane Blast with Prismatic Bolt.
-
-$@spellicon1295924 $@spellname1295924
+Description      : Arcane Barrage has a $s1% chance per stack of Arcane Salvo consumed to replace your next Arcane Blast with Prismatic Bolt.
+
+$@spellicon1295924 $@spellname1295924
 $@spelldesc1295924
 
 Name             : Prismatic Bolt (id=1295924) [Spell Family (3)] 
@@ -17783,8 +17790,8 @@ Effects          :
 #4 (id=1324187)  : Dummy (3)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
                    Modified By: Rollin' Hot (1219035 effect#2)
-Description      : Devastates the target with overwhelming energy, dealing $s1 Arcane damage to them and $1295939s2 Arcane damage to other nearby enemies. Damage reduced beyond $s4 targets.
-
+Description      : Devastates the target with overwhelming energy, dealing $s1 Arcane damage to them and $1295939s2 Arcane damage to other nearby enemies. Damage reduced beyond $s4 targets.
+
 |cFFFFFFFFGenerates $s3 Arcane $lCharge:Charges;.|r
 
 Name             : Prismatic Bolt (id=1295939) [Spell Family (3)] 
@@ -17849,8 +17856,8 @@ Effects          :
                    Base Value: 15 | Scaled Value: 15 | Target: Self (1)
                    Affected Spells: Arcane Missiles (7268)
                    Family Flags: 21
-Description      : Prismatic Bolt has a $s1% chance to grant Clearcasting.
-
+Description      : Prismatic Bolt has a $s1% chance to grant Clearcasting.
+
 Arcane Missiles damage increased by $s2%.
 
 Name             : Prismatic Bolt (id=1295946) [Spell Family (3), Passive] 
@@ -17872,8 +17879,8 @@ Effects          :
 #2 (id=1318344)  : Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Effect 1 (3)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 3 | Misc Value 2: 6631 (Label) | Target: Self (1)
                    Affected Spells (Label): Prismatic Bolt (1295923)
-Description      : Increases the chance to gain Prismatic Bolt by $s2% per stack of Arcane Salvo consumed.
-
+Description      : Increases the chance to gain Prismatic Bolt by $s2% per stack of Arcane Salvo consumed.
+
 Arcane Barrage damage increased by $s1%.
 
 Name             : Arcane Pulse (id=1295977) [Spell Family (3)] 
@@ -18088,8 +18095,8 @@ Effects          :
 #2 (id=1338878)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc1309497
-Tooltip          : $w1 refracted damage is being dealt every $1309786t1 sec.
-
+Tooltip          : $w1 refracted damage is being dealt every $1309786t1 sec.
+
 Damage Remaining: $w2
 
 Name             : Amplified Refraction (id=1309793) [Spell Family (3)] 

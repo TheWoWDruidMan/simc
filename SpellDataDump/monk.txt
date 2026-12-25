@@ -1,4 +1,4 @@
-SimulationCraft 1210-01 for World of Warcraft 12.1.7.71263 Live
+SimulationCraft 1210-01 for World of Warcraft 12.1.7.71586 Live
 Name             : Dual Wield (desc=Passive) (id=674) [Passive] 
 Class            : Frost Death Knight, Warrior, Hunter, Rogue, Monk, Demon Hunter
 School           : Physical
@@ -185,7 +185,7 @@ Effects          :
 #8 (id=1316515)  : Apply Aura (6) | Modify Damage Taken% (87)
                    Base Value: 25 | Scaled Value: 25 | PvP Coefficient: 0 | Misc Value: 0x7f | Target: Self (1)
                    Affected School(s): All
-Description      : Reduces the damage your pet takes from area of effect attacks by an additional $s1%.
+Description      : Reduces the damage your pet takes from area of effect attacks by an additional $s1%.
 Reduces the range at which enemies detect your pet.
 
 Name             : Kindred Spirits (id=88680) [Spell Family (9), Passive, Hidden] 
@@ -229,22 +229,22 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Targeted Enemy (6)
 #4 (id=368223)   : Dummy (3)
                    Base Value: 5 | Scaled Value: 5 | Target: Targeted Enemy (6)
-Description      : Strike with the palm of your hand, dealing $s1 Physical damage.$?a137384[
-
-Tiger Palm has an $137384m1% chance to make your next Blackout Kick cost no Chi.][]$?a137023[
-
-Reduces the remaining cooldown on your Brews by $s3 sec.][]$?a137025[
-
+Description      : Strike with the palm of your hand, dealing $s1 Physical damage.$?a137384[
+
+Tiger Palm has an $137384m1% chance to make your next Blackout Kick cost no Chi.][]$?a137023[
+
+Reduces the remaining cooldown on your Brews by $s3 sec.][]$?a137025[
+
 |cFFFFFFFFGenerates $s2 Chi.][]
-Variables        : $stnc=$?a103985[${1.05*(1+$@versadmg)}][${1.0*(1+$@versadmg)}]
-$dwm=$?a108561|a115697[${1}][${0.857143}]
-$offm=$?a108561|a115697[${0}][${1}]
-
-$offlow=$?s121278[${$mwb/2/$mws}][${$owb/2/$ows}]
-$offhigh=$?s121278[${$MWB/2/$mws}][${$OWB/2/$ows}]
-
-$low=${$<stnc>*($<dwm>*(($mwb)/($MWS)+$<offm>*$<offlow>)+$AP/3.5-1)}
-$high=${$<stnc>*($<dwm>*(($MWB)/($MWS)+$<offm>*$<offhigh>)+$AP/3.5+1)}
+Variables        : $stnc=$?a103985[${1.05*(1+$@versadmg)}][${1.0*(1+$@versadmg)}]
+$dwm=$?a108561|a115697[${1}][${0.857143}]
+$offm=$?a108561|a115697[${0}][${1}]
+
+$offlow=$?s121278[${$mwb/2/$mws}][${$owb/2/$ows}]
+$offhigh=$?s121278[${$MWB/2/$mws}][${$OWB/2/$ows}]
+
+$low=${$<stnc>*($<dwm>*(($mwb)/($MWS)+$<offm>*$<offlow>)+$AP/3.5-1)}
+$high=${$<stnc>*($<dwm>*(($MWB)/($MWS)+$<offm>*$<offhigh>)+$AP/3.5+1)}
 
 
 Name             : Blackout Kick (id=100784) [Spell Family (53)] 
@@ -276,15 +276,15 @@ Effects          :
 #3 (id=728117)   : Dummy (3)
                    Base Value: 1000 | Scaled Value: 1000
                    Modified By: Weapons of Order (310454 effect#8), Zenith (1249625 effect#3)
-Description      : Kick with a blast of Chi energy, dealing $?s137025[${$s1*$<CAP>/$AP}][$s1] Physical damage.$?s261917[
-
-Reduces the cooldown of Rising Sun Kick and Fists of Fury by ${$m3/1000}.1 sec when used.][]$?s387638[
-
-Strikes up to $387638s1 additional$ltarget;targets.][]$?s387625[
-
-$@spelldesc387624][]$?s387046[
-
-Critical hits grant an additional $387046m2 $Lstack:stacks; of Elusive Brawler.][]
+Description      : Kick with a blast of Chi energy, dealing $?s137025[${$s1*$<CAP>/$AP}][$s1] Physical damage.$?s261917[
+
+Reduces the cooldown of Rising Sun Kick and Fists of Fury by ${$m3/1000}.1 sec when used.][]$?s387638[
+
+Strikes up to $387638s1 additional$ltarget;targets.][]$?s387625[
+
+$@spelldesc387624][]$?s387046[
+
+Critical hits grant an additional $387046m2 $Lstack:stacks; of Elusive Brawler.][]
 
 Variables        : $CAP=$?$OWB==0[${$AP*0.98}][${($AP+$OAP)*2/3}]--2H, DW
 
@@ -321,8 +321,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 2156 | Target: Self (1)
 #8 (id=254019)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 388 | Target: Self (1)
-Description      : Soar forward through the air at high speed for $d.
- 
+Description      : Soar forward through the air at high speed for $d.
+ 
 If used again while active, you will land, reducing the movement speed of enemies within $123586A1 yds by $123586s2% for $123586d.
 
 Name             : Spinning Crane Kick (id=101546) [Spell Family (53)] 
@@ -353,8 +353,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #3 (id=328541)   : Apply Aura (6) | Dummy (4)
                    Base Value: 15 | Scaled Value: 15 | Target: Self (1)
-Description      : Spin while kicking in the air, dealing $?s137025[${4*$107270s1*$<CAP>/$AP}][${4*$107270s1}] Physical damage over $d to all enemies within $107270A1 yds. Deals reduced damage beyond $s1 targets.$?a220357[
-
+Description      : Spin while kicking in the air, dealing $?s137025[${4*$107270s1*$<CAP>/$AP}][${4*$107270s1}] Physical damage over $d to all enemies within $107270A1 yds. Deals reduced damage beyond $s1 targets.$?a220357[
+
 Spinning Crane Kick's damage is increased by $220358s1% for each unique target you've struck in the last $220358d with Tiger Palm, Blackout Kick, or Rising Sun Kick. Stacks up to $228287i times.][]
 Tooltip          : Attacking nearby enemies for Physical damage every $101546t1 sec.
 Variables        : $CAP=$?$OWB==0[${$AP*0.98}][${($AP+$OAP)*2/3}]--2H, DW
@@ -376,7 +376,8 @@ Family Flags     : 9
 Attributes       : Not Shapeshifted (16), No Threat (42), Allow Client Targeting (133), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=110144)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 54569 | Misc Value 2: 3234 | Target: at Self (18)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 54569 | Summon Properties ID: 3234 | Control Type: Guardian (1) | Slot: None (0) | Target: at Self (18)
+                   Summon Flags: Join Summoners Spawn Group (9), Don't Snap Sessile To Ground (20), Despawn When Teleporting Out Of Range (26)
 #2 (id=255742)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : Split your body and spirit, leaving your spirit behind for $d. Use Transcendence: Transfer to swap locations with your spirit.
@@ -413,8 +414,8 @@ Effects          :
 #1 (id=117946)   : School Damage (2): physical
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | AP Coefficient: 0.1 | Radius: 0 - 8 yards | Target: Source (22) -> Enemy in Area (15)
 Description      : $@spelldesc101546
-Tooltip          : Attacking all nearby enemies for Physical damage every $101546t1 sec.
-
+Tooltip          : Attacking all nearby enemies for Physical damage every $101546t1 sec.
+
 Movement speed reduced by $s2%.
 
 Name             : Rising Sun Kick (id=107428) [Spell Family (53)] 
@@ -440,8 +441,8 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Initiates Combat (Enab
 Effects          :
 #1 (id=118198)   : Trigger Spell (64): Rising Sun Kick
                    Base Value: 1 | Scaled Value: 1 | Trigger Spell: 185099 | Target: Targeted Enemy (6)
-Description      : Kick upwards, dealing $?s137025[${$185099s1*$<CAP>/$AP}][$185099s1] Physical damage$?s128595[, and reducing the effectiveness of healing on the target for $115804d][].$?a388847[
-
+Description      : Kick upwards, dealing $?s137025[${$185099s1*$<CAP>/$AP}][$185099s1] Physical damage$?s128595[, and reducing the effectiveness of healing on the target for $115804d][].$?a388847[
+
 Applies Renewing Mist for $388847s1 seconds to an ally within $388847r yds][]
 Variables        : $CAP=$?$OWB==0[${$AP*0.98}][${($AP+$OAP)*2/3}]--2H, DW
 
@@ -516,15 +517,15 @@ Effects          :
 #6 (id=480070)   : Dummy (3)
                    Base Value: 60 | Scaled Value: 60 | Target: Self (1)
 Description      : Pummels all targets in front of you, dealing ${5*$117418s1} Physical damage to your primary target and ${5*$117418s1*$s6/100} damage to all other enemies over $113656d. Deals reduced damage beyond $s1 targets. Can be channeled while moving.
-Variables        : $stnc=$?a103985[${1.05*(1+$@versadmg)}][${1.0*(1+$@versadmg)}]
-$dwm=$?a108561|a115697[${1}][${0.857143}]
-$offm=$?a108561|a115697[${0}][${1}]
-
-$offlow=$?s121278[${$mwb/2/$mws}][${$owb/2/$ows}]
-$offhigh=$?s121278[${$MWB/2/$mws}][${$OWB/2/$ows}]
-
-$low=${$<stnc>*($<dwm>*(($mwb)/($MWS)+$<offm>*$<offlow>)+$AP/3.5-1)}
-$high=${$<stnc>*($<dwm>*(($MWB)/($MWS)+$<offm>*$<offhigh>)+$AP/3.5+1)}
+Variables        : $stnc=$?a103985[${1.05*(1+$@versadmg)}][${1.0*(1+$@versadmg)}]
+$dwm=$?a108561|a115697[${1}][${0.857143}]
+$offm=$?a108561|a115697[${0}][${1}]
+
+$offlow=$?s121278[${$mwb/2/$mws}][${$owb/2/$ows}]
+$offhigh=$?s121278[${$MWB/2/$mws}][${$OWB/2/$ows}]
+
+$low=${$<stnc>*($<dwm>*(($mwb)/($MWS)+$<offm>*$<offlow>)+$AP/3.5-1)}
+$high=${$<stnc>*($<dwm>*(($MWB)/($MWS)+$<offm>*$<offhigh>)+$AP/3.5+1)}
 
 
 Name             : Mystic Touch (id=113746) [Spell Family (53)] 
@@ -597,15 +598,15 @@ Effects          :
 #1 (id=128686)   : Apply Aura (6) | Periodic Trigger Spell (23): Unknown(0) every 0.2 seconds
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 Description      : Land yourself, dealing $123586m1 damage to all enemies within $123586A1 yards, and slowing them by $123586s2% for $123586d.
-Variables        : $stnc=$?a103985[${1.05*(1+$@versadmg)}][${1.0*(1+$@versadmg)}]
-$dwm=$?a108561|a115697[${1}][${0.857143}]
-$offm=$?a108561|a115697[${0}][${1}]
-
-$offlow=$?s121278[${$mwb/2/$mws}][${$owb/2/$ows}]
-$offhigh=$?s121278[${$MWB/2/$mws}][${$OWB/2/$ows}]
-
-$low=${$<stnc>*($<dwm>*(($mwb)/($MWS)+$<offm>*$<offlow>)+$AP/3.5-1)}
-$high=${$<stnc>*($<dwm>*(($MWB)/($MWS)+$<offm>*$<offhigh>)+$AP/3.5+1)}
+Variables        : $stnc=$?a103985[${1.05*(1+$@versadmg)}][${1.0*(1+$@versadmg)}]
+$dwm=$?a108561|a115697[${1}][${0.857143}]
+$offm=$?a108561|a115697[${0}][${1}]
+
+$offlow=$?s121278[${$mwb/2/$mws}][${$owb/2/$ows}]
+$offhigh=$?s121278[${$MWB/2/$mws}][${$OWB/2/$ows}]
+
+$low=${$<stnc>*($<dwm>*(($mwb)/($MWS)+$<offm>*$<offlow>)+$AP/3.5-1)}
+$high=${$<stnc>*($<dwm>*(($MWB)/($MWS)+$<offm>*$<offhigh>)+$AP/3.5+1)}
 
 
 Name             : Stagger (id=115069) [Spell Family (53), Passive] 
@@ -633,8 +634,8 @@ Effects          :
                    Base Value: 1000 | Scaled Value: 1000
 #5 (id=140824)   : Apply Aura (6) | Dummy (4)
                    Base Value: 58 | Scaled Value: 58 | Misc Value: 23 | Misc Value 2: 2 | Target: Self (1)
-Description      : You shrug off attacks, delaying a portion of Physical damage based on your Agility, instead taking it over $124273d. Affects magical attacks at $s5% effectiveness.$?s383714[
-
+Description      : You shrug off attacks, delaying a portion of Physical damage based on your Agility, instead taking it over $124273d. Affects magical attacks at $s5% effectiveness.$?s383714[
+
 $@spelldesc383714][]
 
 Name             : Paralysis (id=115078) [Spell Family (53)] 
@@ -735,10 +736,10 @@ Effects          :
 #2 (id=290332)   : Dummy (3)
                    Base Value: 4 | Scaled Value: 4 | Target: Targeted Ally (21)
                    Modified By: Lotus Infusion (458431 effect#1)
-Description      : Surrounds the target with healing mists, restoring $119611o1 health over $119611d.
-
-If Renewing Mist heals a target past maximum health, it will travel to another injured ally within $119607A2 yds.$?a231606[
-
+Description      : Surrounds the target with healing mists, restoring $119611o1 health over $119611d.
+
+If Renewing Mist heals a target past maximum health, it will travel to another injured ally within $119607A2 yds.$?a231606[
+
 Each time Renewing Mist heals, it has a $s2% chance to increase the healing of your next Vivify by $197206s1%.][]
 
 Name             : Celerity (id=115173) [Spell Family (53), Passive] 
@@ -796,8 +797,8 @@ Effects          :
                    Modified By: Elusive Mists (388681 effect#3)
 #5 (id=1339348)  : Apply Aura (6) | Replace Animation (Set) (312)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 1408 | Target: Self (1)
-Description      : Heals the target for $o1 over $d. While channeling, Enveloping Mist$?s227344[, Surging Mist,][]$?s124081[, Zen Pulse,][] and Vivify may be cast instantly on the target.$?a440008[
-
+Description      : Heals the target for $o1 over $d. While channeling, Enveloping Mist$?s227344[, Surging Mist,][]$?s124081[, Zen Pulse,][] and Vivify may be cast instantly on the target.$?a440008[
+
 Follows the target of your Enveloping Mist and Vivify.][]
 Tooltip          : $?$w1>0[Healing for $w1 every $t1 sec. ][]$?$w2<0[Damage taken reduced by $w2%. ][]$?$w3>0[You may cast Vivify, Enveloping Mist and Sheilun's Gift. ][]$?$w4<0[Damage taken reduced by $w4%. ][]
 
@@ -822,8 +823,8 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), Initiates Combat (Enab
 Effects          :
 #1 (id=128879)   : School Damage (2): fire | Attributes: Add Target (Dest) Combat Reach to AOE (11), Area Effects Use Target Radius (17)
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | AP Coefficient: 1 | PvP Coefficient: 1.35 | Radius: 12 yards | Target: Enemies in Cone to Targeted Enemy (104)
-Description      : Breathe fire on targets in front of you, causing $s1 Fire damage. Deals reduced damage to secondary targets.
-
+Description      : Breathe fire on targets in front of you, causing $s1 Fire damage. Deals reduced damage to secondary targets.
+
 Targets affected by Keg Smash will also burn, taking $123725o1 Fire damage and dealing $123725s2% reduced damage to you for $123725d.
 
 Name             : Fortifying Brew (id=115203) [Spell Family (53)] 
@@ -848,7 +849,7 @@ Effects          :
                    Base Value: -20 | Scaled Value: -20 | PvP Coefficient: 1.5 | Target: Self (1)
                    Modified By: Ironshell Brew (388814 effect#2)
 Description      : $@spelldesc120954
-Variables        : $health=$?s322960[${$115203s1}][${$115203s1}]
+Variables        : $health=$?s322960[${$115203s1}][${$115203s1}]
 $damage=$?c1[${$115203s2*-1}][${$115203s2*-1}]
 
 Name             : Mana Tea (id=115294) [Spell Family (53)] 
@@ -873,8 +874,8 @@ Effects          :
                    Modified By: Energizing Brew (422031 effect#2)
 #2 (id=1095450)  : Apply Aura (6) | Decrease Movement Speed% (33)
                    Base Value: -40 | Scaled Value: -40 | Target: Self (1)
-Description      : Consumes 1 stack of Mana Tea per $t1 sec to restore $s1 Mana.
-
+Description      : Consumes 1 stack of Mana Tea per $t1 sec to restore $s1 Mana.
+
 Can be cast while moving, but movement speed is reduced by $s2% while channeling.
 Tooltip          : Restoring $s1 Mana every $t1 sec.
 
@@ -895,8 +896,8 @@ Attributes       : Allow Class Ability Procs (416)
 Effects          :
 #1 (id=129069)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : A swig of strong brew allows you to Stagger substantially more damage for $215479d. 
-
+Description      : A swig of strong brew allows you to Stagger substantially more damage for $215479d. 
+
 Shares charges with Purifying Brew.
 
 Name             : Revival (id=115310) [Spell Family (53)] 
@@ -930,8 +931,8 @@ Effects          :
                    Base Value: 3 | Scaled Value: 3 | Radius: 0 - 40 yards | Target: Source (22) -> Raid in Area (56)
 #5 (id=1045034)  : Dummy (3)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
-Description      : Heals all party and raid members within $A1 yds for $s1 and clears them of $s4 harmful Magic, all Poison, and all Disease effects.
-
+Description      : Heals all party and raid members within $A1 yds for $s1 and clears them of $s4 harmful Magic, all Poison, and all Disease effects.
+
 Healing reduced beyond $s5 targets.
 
 Name             : Summon Jade Serpent Statue (id=115313) [Spell Family (53)] 
@@ -951,7 +952,8 @@ Attributes       : No Aura Cancel (31), No AutoCast (AI) (49), No Aura Icon (60)
 Aura Interrupt   : Change Specialization (38), Change Talent (46), Change Glyph (47)
 Effects          :
 #1 (id=129077)   : Summon Guardian (28)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 60849 | Misc Value 2: 3216 | Target: at Area (87)
+                   Base Value: 1 | Scaled Value: 1 | Summon NPC ID: 60849 | Summon Properties ID: 3216 | Control Type: Guardian (1) | Slot: Unknown(-1) | Target: at Area (87)
+                   Summon Flags: Use Summoner Faction (12)
 Description      : Summons a Jade Serpent Statue at the target location. When you channel Soothing Mist, the statue will also begin to channel Soothing Mist on your target, healing for $198533o1 over $198533d.
 
 Name             : Summon Black Ox Statue (id=115315) [Spell Family (53)] 
@@ -971,11 +973,12 @@ Attributes       : Is Ability (4), Not Shapeshifted (16), No AutoCast (AI) (49),
 Aura Interrupt   : Change Specialization (38), Change Talent (46), Change Glyph (47)
 Effects          :
 #1 (id=129080)   : Summon Guardian (28)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 61146 | Misc Value 2: 3223 | Target: at Area (87)
+                   Base Value: 1 | Scaled Value: 1 | Summon NPC ID: 61146 | Summon Properties ID: 3223 | Control Type: Guardian (1) | Slot: Unknown(-1) | Target: at Area (87)
+                   Summon Flags: Join Summoners Spawn Group (9), Use Summoner Faction (12)
 #2 (id=129081)   : None (0)
                    Base Value: 30 | Scaled Value: 30
-Description      : Summons a Black Ox Statue at the target location for $d, pulsing threat to all enemies within $163178A1 yards.
-
+Description      : Summons a Black Ox Statue at the target location for $d, pulsing threat to all enemies within $163178A1 yards.
+
 You may cast Provoke on the statue to taunt all enemies near the statue.
 
 Name             : Ascension (id=115396) [Spell Family (53), Passive] 
@@ -1055,8 +1058,8 @@ Attributes       : Not Shapeshifted (16), No Redirection (35), No Reflection (39
 Effects          :
 #1 (id=129419)   : Dummy (3)
                    Base Value: 1 | Scaled Value: 1 | Target: Current Target (25)
-Description      : Taunts the target to attack you, and increases the threat you generate against them by $116189s2% for $116189d$?s328670[ Causes them to move toward you at $116189m3% increased speed.][.]$?s115315[
-
+Description      : Taunts the target to attack you, and increases the threat you generate against them by $116189s2% for $116189d$?s328670[ Causes them to move toward you at $116189m3% increased speed.][.]$?s115315[
+
 This ability can be targeted on your Statue of the Black Ox, causing the same effect on all enemies within  $118635A1 yards of the statue.][]
 
 Name             : Mastery: Combo Strikes (id=115636) [Spell Family (53), Passive] 
@@ -1134,9 +1137,9 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
 #3 (id=1095446)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1000 | Scaled Value: 1000 | Target: Self (1)
-Description      : For every ${$c*$s1} Mana you spend, you gain 1 stack of Mana Tea, with a chance equal to your critical strike chance to generate 1 extra stack.
-
-$@spellicon115294$@spellname115294:
+Description      : For every ${$c*$s1} Mana you spend, you gain 1 stack of Mana Tea, with a chance equal to your critical strike chance to generate 1 extra stack.
+
+$@spellicon115294$@spellname115294:
 $@spelldesc115294
 
 Name             : Afterlife (id=116092) [Spell Family (53), Passive] 
@@ -1154,8 +1157,8 @@ Attributes       : Passive (6), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=130763)   : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 4 | Target: Self (1)
-Description      : When you kill an enemy, you summon a Healing Sphere, healing you for $125355s1 when you walk through it.$?s322719[
-
+Description      : When you kill an enemy, you summon a Healing Sphere, healing you for $125355s1 when you walk through it.$?s322719[
+
 When you kill an enemy with Blackout Kick, you have a $322719m1% chance to summon a Chi Sphere, granting 1 Chi when you walk through it.][]
 
 Name             : Disable (id=116095) [Spell Family (53)] 
@@ -1231,10 +1234,10 @@ Effects          :
 #1 (id=131760)   : Apply Aura (6) | Dummy (4)
                    Base Value: 12 | Scaled Value: 12 | Misc Value: 8 | Target: Self (1)
                    Modified By: Mistweaver Monk (1258138 effect#10)
-Description      : Tiger Palm causes your next Blackout Kick to strike an additional time dealing $228649s1 Physical damage, stacking up to $202090u.
-
-Blackout Kick has a $s1% chance to reset the remaining cooldown on Rising Sun Kick.
-
+Description      : Tiger Palm causes your next Blackout Kick to strike an additional time dealing $228649s1 Physical damage, stacking up to $202090u.
+
+Blackout Kick has a $s1% chance to reset the remaining cooldown on Rising Sun Kick.
+
 $?a210802[Each additional Blackout Kick restores ${$210803m1/100}.2% mana.][]
 
 Name             : Vivify (id=116670) [Spell Family (53)] 
@@ -1305,23 +1308,23 @@ Effects          :
                    Base Value: 25 | Scaled Value: 25 | Target: Self (1)
 #8 (id=1121715)  : Apply Aura (6) | Dummy (4) | Attributes: Suppress Points Stacking (6)
                    Base Value: 16 | Scaled Value: 16 | Target: Self (1)
-Description      : Receive a jolt of energy, empowering your next $?a197895[$u spells][spell] cast:
-
-$@spellname124682: Immediately heals for $274062s1 and is instant cast.
-$@spellname115151: Duration increased by ${$s3/1000} sec.
-$@spellname107428: Cooldown reduced by ${$s1/-1000} sec.
-$?s353936[
-$@spellname117952: Knockback applied immediately.
+Description      : Receive a jolt of energy, empowering your next $?a197895[$u spells][spell] cast:
+
+$@spellname124682: Immediately heals for $274062s1 and is instant cast.
+$@spellname115151: Duration increased by ${$s3/1000} sec.
+$@spellname107428: Cooldown reduced by ${$s1/-1000} sec.
+$?s353936[
+$@spellname117952: Knockback applied immediately.
 $@spellname109132: Refund a charge and heal yourself for $407058s1.][]
-Tooltip          : Your next ability is empowered:
-
-- Enveloping Mist immediately heals for $274062s1 and is instant cast.
-- Renewing Mist's duration is increased by ${$w3/1000} sec.
-- Rising Sun Kick's cooldown reduced by ${$w1/1000} sec.
-$?s353936[
-- $@spellname117952: Knockback applied immediately.
+Tooltip          : Your next ability is empowered:
+
+- Enveloping Mist immediately heals for $274062s1 and is instant cast.
+- Renewing Mist's duration is increased by ${$w3/1000} sec.
+- Rising Sun Kick's cooldown reduced by ${$w1/1000} sec.
+$?s353936[
+- $@spellname117952: Knockback applied immediately.
 - $@spellname109132: Refund a charge and heal yourself for $407058s1.][]
-Variables        : $shield=${($SP*11)*(1+$@versadmg)}
+Variables        : $shield=${($SP*11)*(1+$@versadmg)}
 $newshield=${$MHP*$116680s8/100*(1+$@versadmg)}
 
 Name             : Spear Hand Strike (id=116705) [Spell Family (53)] 
@@ -1486,15 +1489,15 @@ Effects          :
                    Base Value: 2 | Scaled Value: 2
 Description      : Summons a whirling tornado around you, causing ${(1+$d/$t1)*$148187s1} Physical damage over $d to all enemies within $107270A1 yards. Deals reduced damage beyond $s1 targets.
 Tooltip          : Dealing physical damage to nearby enemies every $116847t1 sec.
-Variables        : $stnc=$?a103985[${1.05*(1+$@versadmg)}][${1.0*(1+$@versadmg)}]
-$dwm=$?a108561|a115697[${1}][${0.857143}]
-$offm=$?a108561|a115697[${0}][${1}]
-
-$offlow=$?s121278[${$mwb/2/$mws}][${$owb/2/$ows}]
-$offhigh=$?s121278[${$MWB/2/$mws}][${$OWB/2/$ows}]
-
-$low=${$<stnc>*($<dwm>*(($mwb)/($MWS)+$<offm>*$<offlow>)+$AP/3.5-1)}
-$high=${$<stnc>*($<dwm>*(($MWB)/($MWS)+$<offm>*$<offhigh>)+$AP/3.5+1)}
+Variables        : $stnc=$?a103985[${1.05*(1+$@versadmg)}][${1.0*(1+$@versadmg)}]
+$dwm=$?a108561|a115697[${1}][${0.857143}]
+$offm=$?a108561|a115697[${0}][${1}]
+
+$offlow=$?s121278[${$mwb/2/$mws}][${$owb/2/$ows}]
+$offhigh=$?s121278[${$MWB/2/$mws}][${$OWB/2/$ows}]
+
+$low=${$<stnc>*($<dwm>*(($mwb)/($MWS)+$<offm>*$<offlow>)+$AP/3.5-1)}
+$high=${$<stnc>*($<dwm>*(($MWB)/($MWS)+$<offm>*$<offhigh>)+$AP/3.5+1)}
 
 
 Name             : Life Cocoon (id=116849) [Spell Family (53)] 
@@ -1527,11 +1530,11 @@ Effects          :
                    Base Value: 50 | Scaled Value: 50 | Misc Value: 127 | Target: Targeted Ally (21)
 #3 (id=798098)   : Dummy (3)
                    Base Value: 48 | Scaled Value: 48
-Description      : Encases the target in a cocoon of Chi energy for $d, absorbing $<newshield> damage and increasing all healing over time received by $m2%.$?a388548[
-
+Description      : Encases the target in a cocoon of Chi energy for $d, absorbing $<newshield> damage and increasing all healing over time received by $m2%.$?a388548[
+
 Applies Renewing Mist and Enveloping Mist to the target.][]
 Tooltip          : Absorbing $w1 damage$?$w2!=0[ and healing from heal over time effects are increased by $w2%][].
-Variables        : $shield=${($SP*11)*(1+$@versadmg)}
+Variables        : $shield=${($SP*11)*(1+$@versadmg)}
 $newshield=${$MHP*$s3/100*(1+$@versadmg)}
 
 Name             : Fists of Fury (id=117418) [Spell Family (53)] 
@@ -1575,8 +1578,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 1 | Target: Self (1)
 #3 (id=287196)   : Apply Aura (6) | Proc Trigger Spell (42): Elusive Brawler
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 195630 | Target: Self (1)
-Description      : Each time you are hit by a melee attack, or hit with Blackout Kick, you gain stacking ${$s1}.1% increased Dodge chance until your next successful Dodge.
-
+Description      : Each time you are hit by a melee attack, or hit with Blackout Kick, you gain stacking ${$s1}.1% increased Dodge chance until your next successful Dodge.
+
 Also increases your attack power by ${$s2}.1%.
 
 Name             : Mastery: Gust of Mists (id=117907) [Spell Family (53), Passive] 
@@ -1630,8 +1633,8 @@ Effects          :
                    Base Value: 200 | Scaled Value: 200 | Target: Self (1)
 Description      : Channel Jade lightning, causing $o1 Nature damage over $117952d to the target$?a154436[, generating 1 Chi each time it deals damage,][] and sometimes knocking back melee attackers.
 Tooltip          : Taking $w1 damage every $t1 sec.
-Variables        : $dmgMult=$?s113656[${12}][${1.0}]
-$healMult=$?s115070[${1.2}][${1.0}]
+Variables        : $dmgMult=$?s113656[${12}][${1.0}]
+$healMult=$?s115070[${1.2}][${1.0}]
 $damage=${4*($m1*$<dmgMult>)}
 
 Name             : Crackling Jade Lightning (id=117959) [Spell Family (53), Passive, Hidden] 
@@ -1806,10 +1809,10 @@ Effects          :
                    Family Flags: 48, 102
                    Modified By: Lotus Infusion (458431 effect#1)
 Description      : $@spelldesc115151
-Tooltip          : Restores $w1 health every $t1 sec.$?a448392[
-
-Healing received from $@auracaster increased by $457013s1% for the first $457013d.][]$?e1[
-
+Tooltip          : Restores $w1 health every $t1 sec.$?a448392[
+
+Healing received from $@auracaster increased by $457013s1% for the first $457013d.][]$?e1[
+
 Healing received from $@auracaster increased by $w2%.][]
 
 Name             : Energy Usage (id=119650) [Hidden] 
@@ -1932,10 +1935,10 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 0x7f | Misc Value 2: -10 | Target: Self (1)
                    Affected School(s): All
 Description      : Turns your skin to stone for $120954d$?a388917[, increasing your current and maximum health by $<health>%][]$?s322960[, increasing the effectiveness of Stagger by $322960s1%][]$?a388917[, reducing all damage you take by $<damage>%][]$?a451029&$c2[, and Staggering $451029s1% of incoming damage][].
-Tooltip          : $?$w1>0[Health increased by $<health>%, damage taken reduced by $<damage>%.][]$?$w6>0[
-Effectiveness of Stagger increased by $115203s1%.][]$?a451029&$c2[
+Tooltip          : $?$w1>0[Health increased by $<health>%, damage taken reduced by $<damage>%.][]$?$w6>0[
+Effectiveness of Stagger increased by $115203s1%.][]$?a451029&$c2[
 Staggering $451029s1% of incoming damage.][]
-Variables        : $health=$?s322960[${$115203s1}][${$115203s1}]
+Variables        : $health=$?s322960[${$115203s1}][${$115203s1}]
 $damage=$?c1[${$115203s2*-1}][${$115203s2*-1}]
 
 Name             : Touch of Death Notification Driver (desc=Passive) (id=121128) [Spell Family (53), Passive, Hidden] 
@@ -1994,20 +1997,20 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
 #8 (id=1276353)  : Dummy (3)
                    Base Value: 50 | Scaled Value: 50 | Target: Self (1)
-Description      : Smash a keg of brew, dealing ${$s2*(1+$s8/100)} Physical damage to your primary target and $s2 Physical damage to all other enemies within $A2 yds, and reducing their movement speed by $m3% for $d. Deals reduced damage beyond $s7 targets.$?a322120[
-
+Description      : Smash a keg of brew, dealing ${$s2*(1+$s8/100)} Physical damage to your primary target and $s2 Physical damage to all other enemies within $A2 yds, and reducing their movement speed by $m3% for $d. Deals reduced damage beyond $s7 targets.$?a322120[
+
 Grants Shuffle for $s6 sec and reduces the remaining cooldown on your Brews by $s4 sec.][]
-Tooltip          : $?$w3!=0[Movement speed reduced by $w3%.
+Tooltip          : $?$w3!=0[Movement speed reduced by $w3%.
 ][]Drenched in brew, vulnerable to Breath of Fire.
-Variables        : $stnc=$?a103985[${1.05*(1+$@versadmg)}][${1.0*(1+$@versadmg)}]
-$dwm=$?a108561|a115697[${1}][${0.857143}]
-$offm=$?a108561|a115697[${0}][${1}]
-
-$offlow=$?s121278[${$mwb/2/$mws}][${$owb/2/$ows}]
-$offhigh=$?s121278[${$MWB/2/$mws}][${$OWB/2/$ows}]
-
-$low=${$<stnc>*($<dwm>*(($mwb)/($MWS)+$<offm>*$<offlow>)+$AP/3.5-1)}
-$high=${$<stnc>*($<dwm>*(($MWB)/($MWS)+$<offm>*$<offhigh>)+$AP/3.5+1)}
+Variables        : $stnc=$?a103985[${1.05*(1+$@versadmg)}][${1.0*(1+$@versadmg)}]
+$dwm=$?a108561|a115697[${1}][${0.857143}]
+$offm=$?a108561|a115697[${0}][${1}]
+
+$offlow=$?s121278[${$mwb/2/$mws}][${$owb/2/$ows}]
+$offhigh=$?s121278[${$MWB/2/$mws}][${$OWB/2/$ows}]
+
+$low=${$<stnc>*($<dwm>*(($mwb)/($MWS)+$<offm>*$<offlow>)+$AP/3.5-1)}
+$high=${$<stnc>*($<dwm>*(($MWB)/($MWS)+$<offm>*$<offhigh>)+$AP/3.5+1)}
 
 
 Name             : Keg Smash (id=121255) [Spell Family (53)] 
@@ -2053,11 +2056,11 @@ Effects          :
                    Base Value: 30 | Scaled Value: 30 | Target: Self (1)
 #3 (id=1340361)  : Apply Aura (6) | Modify Total Stat% (137)
                    Base Value: 5 | Scaled Value: 5 | Stat: Sta | Target: Self (1)
-Description      : While out of combat, your Chi balances to $s1 instead of depleting to empty.
-
-Your stamina is increased by $s3% and every $t1 sec, your next Tiger Palm also casts Expel Harm.
-
-$@spellicon451968 $@spellname451968
+Description      : While out of combat, your Chi balances to $s1 instead of depleting to empty.
+
+Your stamina is increased by $s3% and every $t1 sec, your next Tiger Palm also casts Expel Harm.
+
+$@spellicon451968 $@spellname451968
 $@spelldesc451968
 
 Name             : Healing Elixir (id=122280) [Spell Family (53), Passive, Hidden] 
@@ -2078,8 +2081,8 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 #3 (id=1106589)  : Apply Aura (6) | Dummy (4)
                    Base Value: 2 | Scaled Value: 2 | Target: Self (1)
-Description      : You consume a healing elixir when you drop below $s1% health or generate excess healing elixirs, instantly healing you for $428439s1% of your maximum health.
-
+Description      : You consume a healing elixir when you drop below $s1% health or generate excess healing elixirs, instantly healing you for $428439s1% of your maximum health.
+
 You generate $s2 healing elixir every $t2 sec, stacking up to $s3 times.
 
 Name             : Touch of Karma (id=122470) [Spell Family (53)] 
@@ -2160,15 +2163,15 @@ Effects          :
                    Base Value: -70 | Scaled Value: -70 | AP Coefficient: 0.14742 | PvP Coefficient: 0.714286 | Radius: 0 - 8 yards | Mechanic: Snare | Target: Source (22) -> Enemy in Area (15)
 Description      : $@spelldesc101545
 Tooltip          : Movement speed reduced by $m2%.
-Variables        : $stnc=$?a103985[${1.05*(1+$@versadmg)}][${1.0*(1+$@versadmg)}]
-$dwm=$?a108561|a115697[${1}][${0.857143}]
-$offm=$?a108561|a115697[${0}][${1}]
-
-$offlow=$?s121278[${$mwb/2/$mws}][${$owb/2/$ows}]
-$offhigh=$?s121278[${$MWB/2/$mws}][${$OWB/2/$ows}]
-
-$low=${$<stnc>*($<dwm>*(($mwb)/($MWS)+$<offm>*$<offlow>)+$AP/3.5-1)}
-$high=${$<stnc>*($<dwm>*(($MWB)/($MWS)+$<offm>*$<offhigh>)+$AP/3.5+1)}
+Variables        : $stnc=$?a103985[${1.05*(1+$@versadmg)}][${1.0*(1+$@versadmg)}]
+$dwm=$?a108561|a115697[${1}][${0.857143}]
+$offm=$?a108561|a115697[${0}][${1}]
+
+$offlow=$?s121278[${$mwb/2/$mws}][${$owb/2/$ows}]
+$offhigh=$?s121278[${$MWB/2/$mws}][${$OWB/2/$ows}]
+
+$low=${$<stnc>*($<dwm>*(($mwb)/($MWS)+$<offm>*$<offlow>)+$AP/3.5-1)}
+$high=${$<stnc>*($<dwm>*(($MWB)/($MWS)+$<offm>*$<offhigh>)+$AP/3.5+1)}
 
 
 Name             : Breath of Fire (id=123725) [Spell Family (53)] 
@@ -2231,7 +2234,8 @@ Family Flags     : 3
 Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), No Aura Icon (60), Do Not Reset Combat Timers (81), Can Proc From Procs (122), No 'Summon + Dest from Client' Targeting Pathing Requirement (277), Reset cooldown upon ending an encounter (333), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=156549)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 63508 | Misc Value 2: 3262 | Radius: 0 - 3 yards | Target: at Target (63) -> Random in Area (86)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 63508 | Summon Properties ID: 3262 | Control Type: Pet (2) | Slot: Unknown(-1) | Radius: 0 - 3 yards | Target: at Target (63) -> Random in Area (86)
+                   Summon Flags: Help When Summoned (1), Join Summoners Spawn Group (9), Save Pet Autocasts (14)
 #2 (id=832829)   : Apply Aura (6) | Periodic Dummy (226): every 4 seconds
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #3 (id=1164752)  : Apply Aura (6) | Apply Percent Modifier w/ Label (218): Spell Effect 1 (3)
@@ -2245,8 +2249,8 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | Misc Value: 22 | Target: Self (1)
                    Affected Spells: Tiger Palm (100780), Blackout Kick (100784), Spinning Crane Kick (107270), Fists of Fury (113656), Breath of Fire (115181), Fists of Fury (117418), Crackling Jade Lightning (117952), Keg Smash (121253), Flying Serpent Kick (123586), Zen Pulse (124081), Chi Wave (132467), Chi Burst (148135), Rushing Jade Wind (148187), Whirling Dragon Punch (158221), Rising Sun Kick (185099), Special Delivery (196733), Blackout Kick (205523), Stomp (227291), Blackout Kick (228649), Sunrise Technique (275673), Glory of the Dawn (288636), Exploding Keg (325153), Faeline Stomp (327264), Spinning Crane Kick (330903), Keg Smash (330911), Tiger Palm (331433), Chi Explosion (337342), Faeline Stomp (345727), Jadefire Stomp (388201), Jadefire Stomp (388207), Zen Pulse (388609), Exploding Keg (388867), Glory of the Dawn (392959), Chi Explosion (393056), Thunderfist (393566), Strike of the Windlord (395519), Strike of the Windlord (395521), Press the Advantage (418360), Celestial Conduit (443038), Courage of the White Tiger (443088), Strength of the Black Ox (443127), Flight of the Red Crane (443611), Flurry Strike (450617), Flurry Strike (451250), Whirling Dragon Punch (451767), Dual Threat (451839), Flurry of Xuen (452130), Courage of the White Tiger (457917), Rushing Wind Kick (468179), Glyph of Tiger Palm (468605), Slicing Winds (1217411), Stomp (1242373), Jadefire Stomp (1248815), Spinning Crane Kick (1250999), Empty the Cellar (1262765), Celestial Flames (1263667), Harmonic Surge (1271011), Zenith Stomp (1272696)
                    Family Flags: 103
-Description      : Summons an effigy of Xuen, the White Tiger for $d. Xuen attacks your primary target, and strikes 3 enemies within $123996A1 yards every $123999t1 sec with Tiger Lightning for $123996s1 Nature damage.$?s323999[
-
+Description      : Summons an effigy of Xuen, the White Tiger for $d. Xuen attacks your primary target, and strikes 3 enemies within $123996A1 yards every $123999t1 sec with Tiger Lightning for $123996s1 Nature damage.$?s323999[
+
 Every $323999s1 sec, Xuen strikes your enemies with Empowered Tiger Lightning dealing $323999s2% of the damage you have dealt to those targets in the last $323999s1 sec.][]
 
 Name             : Chi Burst (id=123986) [Spell Family (53)] 
@@ -2275,14 +2279,14 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 1315 | Target: at Self (18)
 #3 (id=739870)   : Dummy (3)
                    Base Value: 2 | Scaled Value: 2 | Target: Self (1)
-Description      : Hurls a torrent of Chi energy up to $460485s1 yds forward, dealing $148135s1 Nature damage to all enemies, and $130654s1 healing to the Monk and all allies in its path. Healing and damage reduced beyond $s1 targets.
-$?c1[
-
+Description      : Hurls a torrent of Chi energy up to $460485s1 yds forward, dealing $148135s1 Nature damage to all enemies, and $130654s1 healing to the Monk and all allies in its path. Healing and damage reduced beyond $s1 targets.
+$?c1[
+
 Casting Chi Burst does not prevent avoiding attacks.][]
-Variables        : $dmgMult=$?a103985[${1.1}][${1.0}]
-$healMult=$?a115070[${1.2}][${1.0}]
-$damage=${$148135m1+$<dmgMult>*$AP*2.75*(1+$@versadmg)}
-$healing=${$130654m1+$<healMult>*$AP*4.125*(1+$@versadmg)}
+Variables        : $dmgMult=$?a103985[${1.1}][${1.0}]
+$healMult=$?a115070[${1.2}][${1.0}]
+$damage=${$148135m1+$<dmgMult>*$AP*2.75*(1+$@versadmg)}
+$healing=${$130654m1+$<healMult>*$AP*4.125*(1+$@versadmg)}
 
 
 Name             : Crackling Tiger Lightning (id=123996) [Spell Family (53)] 
@@ -2408,8 +2412,8 @@ Effects          :
 #3 (id=344130)   : Apply Aura (6) | Modify All Haste% (193)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc124255
-Tooltip          : $w1 damage is being staggered every $124255t1 sec.
-
+Tooltip          : $w1 damage is being staggered every $124255t1 sec.
+
 Stagger Remaining: $w2
 
 Name             : Moderate Stagger (id=124274) [Spell Family (53)] 
@@ -2431,8 +2435,8 @@ Effects          :
 #3 (id=344131)   : Apply Aura (6) | Modify All Haste% (193)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc124255
-Tooltip          : $w1 damage is being staggered every $124255t1 sec.
-
+Tooltip          : $w1 damage is being staggered every $124255t1 sec.
+
 Stagger Remaining: $w2
 
 Name             : Light Stagger (id=124275) [Spell Family (53)] 
@@ -2454,8 +2458,8 @@ Effects          :
 #3 (id=344132)   : Apply Aura (6) | Modify All Haste% (193)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc124255
-Tooltip          : $w1 damage is being staggered every $124255t1 sec.
-
+Tooltip          : $w1 damage is being staggered every $124255t1 sec.
+
 Stagger Remaining: $w2
 
 Name             : Touch of Karma (id=124280) [Spell Family (53)] 
@@ -2493,9 +2497,9 @@ Effects          :
                    Base Value: 35 | Scaled Value: 35 | Misc Value: 15 | Target: Self (1)
 #2 (id=1026541)  : Apply Aura (6) | Dummy (4)
                    Base Value: 100 | Scaled Value: 100 | Target: Self (1)
-Description      : When you take damage, you have a chance to summon a Healing Sphere.
-
-$@spellicon224863$@spellname224863:
+Description      : When you take damage, you have a chance to summon a Healing Sphere.
+
+$@spellicon224863$@spellname224863:
 $@spelldesc224863
 
 Name             : Gift of the Ox (id=124503) [Spell Family (53)] 
@@ -2579,10 +2583,10 @@ Effects          :
                    Modified By: Mist Wrap (197900 effect#1)
 #3 (id=874900)   : Direct Heal (10)
                    Base Value: 0 | Scaled Value: 0 | SP Coefficient: 8.6112 | Radius: 0 - 60 yards | Target: at Targeted Ally (132) -> At Ally in Area (31)
-Description      : Wraps the target in healing mists, healing for $o1 over $d, and increasing healing received from your other spells by $m2%. $?a388847[
-
+Description      : Wraps the target in healing mists, healing for $o1 over $d, and increasing healing received from your other spells by $m2%. $?a388847[
+
 Applies Renewing Mist for $388847s1 seconds to an ally within $388847r yds.][]
-Tooltip          : Heals $w1 every $t1 sec.
+Tooltip          : Heals $w1 every $t1 sec.
 Healing received from the Monk increased by $m2%.
 
 Name             : Glyph of Rising Tiger Kick (desc=Mistweaver, Windwalker) (id=125151) [Spell Family (53), Passive, Hidden] 
@@ -2628,7 +2632,7 @@ Effects          :
 #1 (id=158688)   : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 Description      : $@spelldesc122470
-Tooltip          : All damage taken is absorbed.
+Tooltip          : All damage taken is absorbed.
 $122470s4% of damage absorbed is redirected to the victim afflicted by Touch of Karma.
 
 Name             : Healing Sphere (id=125355) [Spell Family (53)] 
@@ -2789,11 +2793,11 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=164151)   : Apply Aura (6) | Dummy (4)
                    Base Value: 20 | Scaled Value: 20 | Misc Value: 4 | Target: Self (1)
-Description      : Your Blackout Kick now also deals an additional $m1% damage over $128531d if behind the target or heals you for $m1% of the damage done if in front of the target.
-
-Additionally, your Rising Sun Kick now also causes Mortal Wounds to the primary target.
-
-|Tinterface\icons\ability_criticalstrike.blp:24|t |cFFFFFFFFMortal Wounds|r
+Description      : Your Blackout Kick now also deals an additional $m1% damage over $128531d if behind the target or heals you for $m1% of the damage done if in front of the target.
+
+Additionally, your Rising Sun Kick now also causes Mortal Wounds to the primary target.
+
+|Tinterface\icons\ability_criticalstrike.blp:24|t |cFFFFFFFFMortal Wounds|r
 Grievously wounds the target, reducing the effectiveness of any healing received for $115804d.
 
 Name             : Ironskin Brew Charge (id=128939) [Spell Family (53)] 
@@ -2939,7 +2943,8 @@ Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), Do Not Reset Co
 Aura Interrupt   : Change Specialization (38)
 Effects          :
 #1 (id=171856)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 73967 | Misc Value 2: 3353 | Target: At Enemy (53)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 73967 | Summon Properties ID: 3353 | Control Type: Pet (2) | Slot: Unknown(-1) | Target: At Enemy (53)
+                   Summon Flags: Help When Summoned (1), Join Summoners Spawn Group (9), Save Pet Autocasts (14)
 #2 (id=811201)   : Apply Aura (6) | Dummy (4)
                    Base Value: 40 | Scaled Value: 40 | Target: Self (1)
 #3 (id=813932)   : Apply Aura (6) | Absorb Damage (69)
@@ -2960,8 +2965,8 @@ Effects          :
 #8 (id=1283944)  : Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Effect 2 (12)
                    Base Value: -120 | Scaled Value: -120 | Misc Value: 12 | Misc Value 2: 5097 (Label) | Target: Self (1)
                    Affected Spells (Label): Flurry Strikes (450615)
-Description      : Summons an effigy of Niuzao, the Black Ox for $d that attacks your primary target and Stomps when you cast Blackout Kick, damaging all nearby enemies.
-
+Description      : Summons an effigy of Niuzao, the Black Ox for $d that attacks your primary target and Stomps when you cast Blackout Kick, damaging all nearby enemies.
+
 While active, $s2% of damage delayed by Stagger is instead Staggered by Niuzao, and Niuzao is healed for $s5% of your purified Stagger.
 Tooltip          : Niuzao is staggering $s2% of the Monk's Stagger damage.
 
@@ -3010,7 +3015,7 @@ Effects          :
 #11 (id=1312900) : Apply Aura (6) | Modify Healing Taken% from Caster (504)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 Description      : $@spelldesc134732
-Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
+Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
 Damage taken increased by $w2.][]
 
 Name             : Monk (id=137022) [Spell Family (53), Passive, Hidden] 
@@ -3374,18 +3379,18 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
 #2 (id=288846)   : Directional Knockback (144)
                    Base Value: 100 | Scaled Value: 100 | Target: Self (1) -> at Self (18)
-Description      : Performs a devastating whirling upward strike, dealing ${3*$158221s1} damage to all nearby enemies and an additional $451767s1 damage to the first target struck. Damage reduced beyond $s1 targets.
-
+Description      : Performs a devastating whirling upward strike, dealing ${3*$158221s1} damage to all nearby enemies and an additional $451767s1 damage to the first target struck. Damage reduced beyond $s1 targets.
+
 Only usable while both Fists of Fury and Rising Sun Kick are on cooldown.
-Variables        : $stnc=$?a103985[${1.05*(1+$@versadmg)}][${1.0*(1+$@versadmg)}]
-$dwm=$?a108561|a115697[${1}][${0.857143}]
-$offm=$?a108561|a115697[${0}][${1}]
-
-$offlow=$?s121278[${$mwb/2/$mws}][${$owb/2/$ows}]
-$offhigh=$?s121278[${$MWB/2/$mws}][${$OWB/2/$ows}]
-
-$low=${$<stnc>*($<dwm>*(($mwb)/($MWS)+$<offm>*$<offlow>)+$AP/3.5-1)}
-$high=${$<stnc>*($<dwm>*(($MWB)/($MWS)+$<offm>*$<offhigh>)+$AP/3.5+1)}
+Variables        : $stnc=$?a103985[${1.05*(1+$@versadmg)}][${1.0*(1+$@versadmg)}]
+$dwm=$?a108561|a115697[${1}][${0.857143}]
+$offm=$?a108561|a115697[${0}][${1}]
+
+$offlow=$?s121278[${$mwb/2/$mws}][${$owb/2/$ows}]
+$offhigh=$?s121278[${$MWB/2/$mws}][${$OWB/2/$ows}]
+
+$low=${$<stnc>*($<dwm>*(($mwb)/($MWS)+$<offm>*$<offlow>)+$AP/3.5-1)}
+$high=${$<stnc>*($<dwm>*(($MWB)/($MWS)+$<offm>*$<offhigh>)+$AP/3.5+1)}
 
 
 Name             : Roll Speed Controls (id=157361) [Spell Family (53), Passive, Hidden] 
@@ -3553,8 +3558,8 @@ Effects          :
                    Base Value: 2 | Scaled Value: 2 | Target: Self (1)
 #6 (id=1160788)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
-Description      : Renewing Mist now has ${$s5+$m1} charges and reduces the remaining cooldown of Rising Sun Kick by ${$s3/1000}.1 sec.
-
+Description      : Renewing Mist now has ${$s5+$m1} charges and reduces the remaining cooldown of Rising Sun Kick by ${$s3/1000}.1 sec.
+
 Rising Sun Kick now reduces the remaining cooldown of Renewing Mist by ${$s4/1000}.1 sec.
 
 Name             : Gift of the Ox (id=178173) [Spell Family (53)] 
@@ -3593,7 +3598,7 @@ Effects          :
 #5 (id=256845)   : Apply Aura (6) | Modify Expertise% (240)
                    Base Value: 12 | Scaled Value: 12 | Target: Self (1)
 Description      : $@spelldesc134732
-Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
+Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
 Damage taken increased by $w2.][]
 
 Name             : Eluding Movements (id=184906) [Spell Family (53), Passive] 
@@ -3726,7 +3731,8 @@ Triggered By     : Crosswinds (195651)
 Attributes       : Ignore Line of Sight (66), Haste Affects Duration (273), Melee Haste Affects Periodic (278), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=287191)   : Summon Guardian (28)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 99625 | Misc Value 2: 3687 | Radius: 15 yards | Target: at Radius (73)
+                   Base Value: 1 | Scaled Value: 1 | Summon NPC ID: 99625 | Summon Properties ID: 3687 | Control Type: Guardian (1) | Slot: None (0) | Radius: 15 yards | Target: at Radius (73)
+                   Summon Flags: Help When Summoned (1), Join Summoners Spawn Group (9), Despawn When Expired (11), Guardian Acts Like Pet (19)
 Description      : $@spelldesc195650
 
 Name             : Crosswinds (id=196061) [Spell Family (53)] 
@@ -3766,15 +3772,15 @@ Effects          :
 #1 (id=288829)   : Apply Aura (6) | Proc Trigger Spell (42): Special Delivery
                    Base Value: 3 | Scaled Value: 3 | Trigger Spell: 196734 | Target: Self (1)
 Description      : Drinking from your Brews has a $h% chance to toss a keg high into the air that lands nearby after $s1 sec, dealing $196733s1 Physical damage to all enemies within $196733A1 yards and reducing their movement speed by $196733m2% for $196733d.
-Variables        : $stnc=$?a103985[${1.05*(1+$@versadmg)}][${1.0*(1+$@versadmg)}]
-$dwm=$?a108561|a115697[${1}][${0.857143}]
-$offm=$?a108561|a115697[${0}][${1}]
-
-$offlow=$?s121278[${$mwb/2/$mws}][${$owb/2/$ows}]
-$offhigh=$?s121278[${$MWB/2/$mws}][${$OWB/2/$ows}]
-
-$low=${$<stnc>*($<dwm>*(($mwb)/($MWS)+$<offm>*$<offlow>)+$AP/3.5-1)}
-$high=${$<stnc>*($<dwm>*(($MWB)/($MWS)+$<offm>*$<offhigh>)+$AP/3.5+1)}
+Variables        : $stnc=$?a103985[${1.05*(1+$@versadmg)}][${1.0*(1+$@versadmg)}]
+$dwm=$?a108561|a115697[${1}][${0.857143}]
+$offm=$?a108561|a115697[${0}][${1}]
+
+$offlow=$?s121278[${$mwb/2/$mws}][${$owb/2/$ows}]
+$offhigh=$?s121278[${$MWB/2/$mws}][${$OWB/2/$ows}]
+
+$low=${$<stnc>*($<dwm>*(($mwb)/($MWS)+$<offm>*$<offlow>)+$AP/3.5-1)}
+$high=${$<stnc>*($<dwm>*(($MWB)/($MWS)+$<offm>*$<offhigh>)+$AP/3.5+1)}
 
 
 Name             : Special Delivery (id=196732) [Spell Family (53)] 
@@ -3814,7 +3820,7 @@ Effects          :
 #3 (id=335941)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Radius: 0 - 8 yards | Target: at Area (87) -> at Enemy in Area (16)
 Description      : $@spelldesc196730
-Tooltip          : $?$w2!=0[Movement speed reduced by $w2%.
+Tooltip          : $?$w2!=0[Movement speed reduced by $w2%.
 ][]Drenched in brew, vulnerable to Breath of Fire.
 
 Name             : Special Delivery (id=196734) [Spell Family (53)] 
@@ -3856,10 +3862,10 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 228563 | Target: Self (1)
 #6 (id=1022294)  : Apply Aura (6) | Dummy (4)
                    Base Value: 3 | Scaled Value: 3 | Target: Self (1)
-Description      : Blackout Kick also empowers your next ability:
-
-$@spellicon100780 Tiger Palm: Damage increased by $228563s1%.
-
+Description      : Blackout Kick also empowers your next ability:
+
+$@spellicon100780 Tiger Palm: Damage increased by $228563s1%.
+
 $@spellicon121253 Keg Smash: Reduces the remaining cooldown on your Brews by $s3 additional sec.
 
 Name             : High Tolerance (id=196737) [Spell Family (53), Passive] 
@@ -3883,8 +3889,8 @@ Effects          :
                    Family Flags: 34
 #3 (id=344134)   : Apply Aura (6) | Dummy (4)
                    Base Value: 4000 | Scaled Value: 4000 | Target: Self (1)
-Description      : Stagger is $s1% more effective at delaying damage.
-
+Description      : Stagger is $s1% more effective at delaying damage.
+
 Purifying Brew refunds ${$s3/1000}.1 sec of its cooldown if cast at $@spellname1260619.
 
 Name             : Hit Combo (id=196740) [Spell Family (53), Passive] 
@@ -4005,8 +4011,8 @@ Effects          :
                    Base Value: 20 | Scaled Value: 20 | Misc Value 2: 8 | Target: Self (1)
 #3 (id=1097150)  : Apply Aura (6) | Dummy (4)
                    Base Value: 20 | Scaled Value: 20 | Misc Value 2: 8 | Target: Self (1)
-Description      : $?s399491[Sheilun's Gift][Vivify] has a $s2% chance to cause your next Rising Sun Kick or Enveloping Mist to generate $s1 stack of Mana Tea.
-
+Description      : $?s399491[Sheilun's Gift][Vivify] has a $s2% chance to cause your next Rising Sun Kick or Enveloping Mist to generate $s1 stack of Mana Tea.
+
 Enveloping Mist and Rising Sun Kick have a $s3% chance to cause your next $?s399491[Sheilun's Gift][Vivify] to generate $s1 stack of Mana Tea.
 
 Name             : Lifecycles (id=197916) [Spell Family (53)] 
@@ -4205,9 +4211,9 @@ Attributes       : Passive (6), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=298653)   : Apply Aura (6) | Dummy (4)
                    Base Value: 80 | Scaled Value: 80 | Target: Self (1)
-Description      : Enveloping Mist transforms $s1% of its remaining periodic healing into a Dome of Mist when dispelled.
-
-$@spellicon205655 $@spellname205655
+Description      : Enveloping Mist transforms $s1% of its remaining periodic healing into a Dome of Mist when dispelled.
+
+$@spellicon205655 $@spellname205655
 Absorbs damage. All healing received by the Monk increased by $205655m2%. Lasts $205655d.
 
 Name             : Sheilun's Gift (desc=Artifact) (id=205406) [Spell Family (53)] 
@@ -4251,15 +4257,15 @@ Effects          :
 #2 (id=814935)   : Dummy (3)
                    Base Value: 3 | Scaled Value: 3
 Description      : Strike with a blast of Chi energy, dealing $s1 Physical damage$?s117906[ and granting Shuffle for $s2 sec][].
-Variables        : $stnc=$?a103985[${1.05*(1+$@versadmg)}][${1.0*(1+$@versadmg)}]
-$dwm=$?a108561|a115697[${1}][${0.857143}]
-$offm=$?a108561|a115697[${0}][${1}]
-
-$offlow=$?s121278[${$mwb/2/$mws}][${$owb/2/$ows}]
-$offhigh=$?s121278[${$MWB/2/$mws}][${$OWB/2/$ows}]
-
-$low=${$<stnc>*($<dwm>*(($mwb)/($MWS)+$<offm>*$<offlow>)+$AP/3.5-1)}
-$high=${$<stnc>*($<dwm>*(($MWB)/($MWS)+$<offm>*$<offhigh>)+$AP/3.5+1)}
+Variables        : $stnc=$?a103985[${1.05*(1+$@versadmg)}][${1.0*(1+$@versadmg)}]
+$dwm=$?a108561|a115697[${1}][${0.857143}]
+$offm=$?a108561|a115697[${0}][${1}]
+
+$offlow=$?s121278[${$mwb/2/$mws}][${$owb/2/$ows}]
+$offhigh=$?s121278[${$MWB/2/$mws}][${$OWB/2/$ows}]
+
+$low=${$<stnc>*($<dwm>*(($mwb)/($MWS)+$<offm>*$<offlow>)+$AP/3.5-1)}
+$high=${$<stnc>*($<dwm>*(($MWB)/($MWS)+$<offm>*$<offhigh>)+$AP/3.5+1)}
 
 
 Name             : Dome of Mist (id=205655) [Spell Family (53)] 
@@ -4281,8 +4287,8 @@ Effects          :
                    Affected Spells: Soothing Mist (115175), Revival (115310), Vivify (116670), Renewing Mist (119611), Enveloping Mist (124682), Chi Burst (130654), Chi Wave (132463), Gust of Mists (191894), Zen Pulse (198487), Soothing Mist (198533), Surging Mist (227344), Overflowing Mists (273354), Enveloping Mist (274062), Strength of Spirit (274774), Rising Mist (274912), Burst of Life (278564), Revival (297850), Weapons of Order (311123), Expel Harm (322101), Enveloping Breath (325209), Gust of Mists (328748), Yu'lon's Whisper (337268), Tear of Morning (337993), Soothing Breath (343737), Gust of Mists (343819), Faeline Stomp (345727), Enveloping Breath (358560), Tear of Morning (387995), Ancient Teachings (388024), Ancient Teachings (388025), Yu'lon's Whisper (388044), Jadefire Stomp (388207), Overflowing Mists (388514), Restoral (388615), Zen Pulse (388668), Way of the Crane (389325), Way of the Crane (389328), Burst of Life (399230), Sheilun's Gift (399491), Thunderous Focus Tea (407058), Invigorating Mists (425804), Celestial Conduit (443039), Renewing Mist (448430), Mantra of Purity (451452), Expel Harm (451968), Insurance! (1215544), Insurance! (1215545), Renewing Mist (1238851), Awakening Spirit (1263631), Silent Sanctuary (1266720), Rushing Wind Kick (1269159), Harmonic Surge (1271045)
                    Family Flags: 48, 102
 Description      : $@spelldesc202577
-Tooltip          : Absorbing $w1 damage.
-
+Tooltip          : Absorbing $w1 damage.
+
 Healing received from the Monk increased by $w2%.
 
 Name             : Petrichor Lagniappe (id=206902) [Spell Family (53), Passive] 
@@ -4415,8 +4421,8 @@ Effects          :
                    Affected Spells: Enveloping Mist (124682), Surging Mist (227344), Enveloping Breath (325209), Enveloping Breath (358560)
                    Family Flags: 25, 79
                    Modified By: Elusive Mists (388681 effect#2)
-Description      : Heals the target for $o1 over $d.
-
+Description      : Heals the target for $o1 over $d.
+
 While channeling, Effuse and Enveloping Mist are instant cast, and will heal the soothed target without breaking the Soothing Mist channel.
 Tooltip          : Healing for $w1 every $t.
 
@@ -4479,8 +4485,8 @@ Effects          :
 #1 (id=314484)   : School Damage (2): physical
                    Base Value: 100 | Scaled Value: 100 | Radius: 0 - 8 yards | Target: Source (22) -> Enemy in Area (15)
 Description      : $@spelldesc101546
-Tooltip          : Attacking all nearby enemies for Physical damage every $212142t1 sec.
-
+Tooltip          : Attacking all nearby enemies for Physical damage every $212142t1 sec.
+
 Movement speed reduced by $s2%.
 
 Name             : Spinning Crane Kick (id=212142) [Spell Family (53)] 
@@ -4496,15 +4502,15 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 212141 | Target: Self (1)
 Description      : Spins while kicking in the air, dealing damage over $d to enemies within $212141A1 yds.
 Tooltip          : Attacking all nearby enemies for Physical damage every $t1 sec.
-Variables        : $stnc=$?a103985[${1.05*(1+$@versadmg)}][${1.0*(1+$@versadmg)}]
-$dwm=$?a108561|a115697[${1}][${0.857143}]
-$offm=$?a108561|a115697[${0}][${1}]
-
-$offlow=$?s121278[${$mwb/2/$mws}][${$owb/2/$ows}]
-$offhigh=$?s121278[${$MWB/2/$mws}][${$OWB/2/$ows}]
-
-$low=${$<stnc>*($<dwm>*(($mwb)/($MWS)+$<offm>*$<offlow>)+$AP/3.5-1)}
-$high=${$<stnc>*($<dwm>*(($MWB)/($MWS)+$<offm>*$<offhigh>)+$AP/3.5+1)}
+Variables        : $stnc=$?a103985[${1.05*(1+$@versadmg)}][${1.0*(1+$@versadmg)}]
+$dwm=$?a108561|a115697[${1}][${0.857143}]
+$offm=$?a108561|a115697[${0}][${1}]
+
+$offlow=$?s121278[${$mwb/2/$mws}][${$owb/2/$ows}]
+$offhigh=$?s121278[${$MWB/2/$mws}][${$OWB/2/$ows}]
+
+$low=${$<stnc>*($<dwm>*(($mwb)/($MWS)+$<offm>*$<offlow>)+$AP/3.5-1)}
+$high=${$<stnc>*($<dwm>*(($MWB)/($MWS)+$<offm>*$<offhigh>)+$AP/3.5+1)}
 
 
 Name             : Sal'salabim's Strength (id=212935) [Spell Family (53), Passive] 
@@ -4992,8 +4998,8 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=328546)   : Apply Aura (6) | Dummy (4)
                    Base Value: 10 | Scaled Value: 10 | Misc Value: 2763 | Target: Self (1)
-Description      : Spinning Crane Kick's damage is increased by $220358s1% for each unique target you've struck in the last $220358d with Tiger Palm, Blackout Kick, or Rising Sun Kick. 
-
+Description      : Spinning Crane Kick's damage is increased by $220358s1% for each unique target you've struck in the last $220358d with Tiger Palm, Blackout Kick, or Rising Sun Kick. 
+
 Stacks up to $228287i times and only applies to the primary target of each effect.
 
 Name             : Cyclone Strikes (id=220358) [Spell Family (53), Hidden] 
@@ -5243,15 +5249,15 @@ Effects          :
 #1 (id=344387)   : School Damage (2): physical
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | AP Coefficient: 0.847 | PvP Coefficient: 1.3 | Chain Multiplier: 1 | Chain Targets: 1 | Target: Targeted Enemy (6)
 Description      : Kick with a blast of Chi energy, dealing $s1 Physical damage.
-Variables        : $stnc=$?a103985[${1.05*(1+$@versadmg)}][${1.0*(1+$@versadmg)}]
-$dwm=$?a108561|a115697[${1}][${0.857143}]
-$offm=$?a108561|a115697[${0}][${1}]
-
-$offlow=$?s121278[${$mwb/2/$mws}][${$owb/2/$ows}]
-$offhigh=$?s121278[${$MWB/2/$mws}][${$OWB/2/$ows}]
-
-$low=${$<stnc>*($<dwm>*(($mwb)/($MWS)+$<offm>*$<offlow>)+$AP/3.5-1)}
-$high=${$<stnc>*($<dwm>*(($MWB)/($MWS)+$<offm>*$<offhigh>)+$AP/3.5+1)}
+Variables        : $stnc=$?a103985[${1.05*(1+$@versadmg)}][${1.0*(1+$@versadmg)}]
+$dwm=$?a108561|a115697[${1}][${0.857143}]
+$offm=$?a108561|a115697[${0}][${1}]
+
+$offlow=$?s121278[${$mwb/2/$mws}][${$owb/2/$ows}]
+$offhigh=$?s121278[${$MWB/2/$mws}][${$OWB/2/$ows}]
+
+$low=${$<stnc>*($<dwm>*(($mwb)/($MWS)+$<offm>*$<offlow>)+$AP/3.5-1)}
+$high=${$<stnc>*($<dwm>*(($MWB)/($MWS)+$<offm>*$<offhigh>)+$AP/3.5+1)}
 
 
 Name             : PvP Rules Enabled for Dummy (id=228695) [Hidden] 
@@ -5266,7 +5272,7 @@ Effects          :
 #1 (id=344495)   : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
 Description      : $@spelldesc134732
-Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
+Tooltip          : Reduces healing received from critical heals by $w1%.$?$w2>0[
 Damage taken increased by $w2.][]
 
 Name             : Improved Vivify (id=231602) [Spell Family (53), Passive, Hidden] 
@@ -5347,7 +5353,7 @@ Effects          :
                    Affected Spells: Crackling Jade Lightning (117952)
                    Family Flags: 32
 Description      : $@spelldesc235053
-Tooltip          : Damage of next Crackling Jade Lightning increased by $s1%.
+Tooltip          : Damage of next Crackling Jade Lightning increased by $s1%.
 Energy cost of next Crackling Jade Lightning reduced by $s2%.
 
 Name             : Anvil & Stave (id=235300) [Spell Family (53), Passive] 
@@ -5522,10 +5528,10 @@ Attributes       : Passive (6), Include In Advanced Combat Log (72), Not In Aren
 Effects          :
 #1 (id=463907)   : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Gain one of the following talents based on your specialization:
-
-|cFFFFFFFFBrewmaster:|r High Tolerance
-|cFFFFFFFFMistweaver:|r Mist Wrap
+Description      : Gain one of the following talents based on your specialization:
+
+|cFFFFFFFFBrewmaster:|r High Tolerance
+|cFFFFFFFFMistweaver:|r Mist Wrap
 |cFFFFFFFFWindwalker:|r Eye of the Tiger
 
 Name             : Soul of the Grandmaster (id=247559) [Spell Family (53), Passive] 
@@ -5852,8 +5858,8 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
 #2 (id=1242669)  : Apply Aura (6) | Dummy (4)
                    Base Value: 500 | Scaled Value: 500 | Target: Self (1)
-Description      : Vivify heals all allies with your Renewing Mist active for $425804s1.
-
+Description      : Vivify heals all allies with your Renewing Mist active for $425804s1.
+
 Sheilun's Gift's healing is increased by $s2% on its primary target.
 
 Name             : Strength of Spirit (id=274771) [Spell Family (53), Hidden] 
@@ -6380,7 +6386,8 @@ Effects          :
 #2 (id=749812)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 287055
 #3 (id=749813)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 63508 | Misc Value 2: 4580 | Target: At Enemy (53)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 63508 | Summon Properties ID: 4580 | Control Type: Guardian (1) | Slot: Unknown(-1) | Target: At Enemy (53)
+                   Summon Flags: Help When Summoned (1), Join Summoners Spawn Group (9), Save Pet Autocasts (14), Guardian Acts Like Pet (19)
 Description      : $@spelldesc287062
 Tooltip          : Haste increased by $w1.
 
@@ -6421,8 +6428,8 @@ Effects          :
                    Base Value: 100 | Scaled Value: 100 | Target: Targeted Ally (21)
 #3 (id=750966)   : Energize Power (30)
                    Base Value: 2 | Scaled Value: 2 | Resource: chi | Target: Self (1)
-Description      : Heals a friendly target for $m1% of their maximum health, and causes $m2% of the amount healed to instantly be dealt to the nearest enemy as Nature damage within 5 yards. 
-
+Description      : Heals a friendly target for $m1% of their maximum health, and causes $m2% of the amount healed to instantly be dealt to the nearest enemy as Nature damage within 5 yards. 
+
 |cFFFFFFFFGenerates $s3 Chi.
 
 Name             : Secret Infusion (id=287830) [Spell Family (53), Hidden] 
@@ -6740,10 +6747,10 @@ Effects          :
 #2 (id=810237)   : Dummy (3)
                    Base Value: 10 | Scaled Value: 10 | Target: Self (1)
                    Modified By: Mistweaver Monk (1258138 effect#15)
-Description      : Expel negative chi from your body, healing for $s1 and dealing $s2% of the amount healed as Nature damage to an enemy within $115129A1 yards.$?s322102[
-
-Draws in the positive chi of all your Healing Spheres to increase the healing of Expel Harm.][]$?s342928[
-
+Description      : Expel negative chi from your body, healing for $s1 and dealing $s2% of the amount healed as Nature damage to an enemy within $115129A1 yards.$?s322102[
+
+Draws in the positive chi of all your Healing Spheres to increase the healing of Expel Harm.][]$?s342928[
+
 |cFFFFFFFFGenerates ${$s3+$342928s2} Chi.][]
 
 Name             : Expel Harm (desc=Rank 2) (id=322102) [Spell Family (53), Passive] 
@@ -6786,14 +6793,14 @@ Effects          :
                    Base Value: 35 | Scaled Value: 35 | Target: Targeted Enemy (6)
 #4 (id=1190553)  : Dummy (3)
                    Base Value: 100 | Scaled Value: 100
-Description      : You exploit the enemy target's weakest point, instantly dealing damage equal to $s4% of your maximum health to $?s322113[creatures if they have less health than you.][them.
-
-Only usable on creatures that have less health than you]$?s322113[ Deals damage equal to $s3% of your maximum health against players and stronger creatures under $s2% health.][.]$?s325095[
-
-Reduces delayed Stagger damage by $325095s1% of damage dealt.]?s325215[
-
-Spawns $325215s1 Chi Spheres, granting 1 Chi when you walk through them.]?s344360[
-
+Description      : You exploit the enemy target's weakest point, instantly dealing damage equal to $s4% of your maximum health to $?s322113[creatures if they have less health than you.][them.
+
+Only usable on creatures that have less health than you]$?s322113[ Deals damage equal to $s3% of your maximum health against players and stronger creatures under $s2% health.][.]$?s325095[
+
+Reduces delayed Stagger damage by $325095s1% of damage dealt.]?s325215[
+
+Spawns $325215s1 Chi Spheres, granting 1 Chi when you walk through them.]?s344360[
+
 Increases the Monk's Physical damage by $344361s1% for $344361d.][]
 
 Name             : Touch of Death (id=322111) [Spell Family (53)] 
@@ -6847,7 +6854,8 @@ Family Flags     : 3
 Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), No Aura Icon (60), Do Not Reset Combat Timers (81), No 'Summon + Dest from Client' Targeting Pathing Requirement (277), Reset cooldown upon ending an encounter (333), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=810260)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 165374 | Misc Value 2: 5055 | Radius: 3 yards | Target: Left of Self (50)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 165374 | Summon Properties ID: 5055 | Control Type: Guardian (1) | Slot: Unknown(-1) | Radius: 3 yards | Target: Left of Self (50)
+                   Summon Flags: Help When Summoned (1), Despawn On Summoner Death (3), Join Summoners Spawn Group (9), Despawn When Expired (11), Save Pet Autocasts (14), Despawn On Summoner Logout (17), Guardian Acts Like Pet (19)
 #2 (id=867517)   : Apply Aura (6) | Dummy (4)
                    Base Value: 2 | Scaled Value: 2 | Target: Self (1)
 #3 (id=869762)   : Apply Aura (6) | Periodic Dummy (226): every 1 seconds
@@ -6874,8 +6882,8 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | Misc Value: 22 | Target: Self (1)
                    Affected Spells: Soothing Mist (115175), Revival (115310), Vivify (116670), Renewing Mist (119611), Enveloping Mist (124682), Chi Burst (130654), Chi Wave (132463), Gust of Mists (191894), Zen Pulse (198487), Soothing Mist (198533), Surging Mist (227344), Overflowing Mists (273354), Enveloping Mist (274062), Strength of Spirit (274774), Rising Mist (274912), Burst of Life (278564), Revival (297850), Weapons of Order (311123), Expel Harm (322101), Enveloping Breath (325209), Gust of Mists (328748), Yu'lon's Whisper (337268), Tear of Morning (337993), Soothing Breath (343737), Gust of Mists (343819), Faeline Stomp (345727), Enveloping Breath (358560), Tear of Morning (387995), Yu'lon's Whisper (388044), Jadefire Stomp (388207), Overflowing Mists (388514), Restoral (388615), Zen Pulse (388668), Burst of Life (399230), Sheilun's Gift (399491), Thunderous Focus Tea (407058), Invigorating Mists (425804), Celestial Conduit (443039), Renewing Mist (448430), Mantra of Purity (451452), Expel Harm (451968), Insurance! (1215544), Insurance! (1215545), Renewing Mist (1238851), Awakening Spirit (1263631), Silent Sanctuary (1266720), Rushing Wind Kick (1269159), Harmonic Surge (1271045)
                    Family Flags: 48
-Description      : Summons an effigy of Yu'lon, the Jade Serpent for $d. Yu'lon will heal injured allies with Soothing Breath, healing the target and up to $s2 allies for $343737o1 over $343737d. 
-
+Description      : Summons an effigy of Yu'lon, the Jade Serpent for $d. Yu'lon will heal injured allies with Soothing Breath, healing the target and up to $s2 allies for $343737o1 over $343737d. 
+
 Enveloping Mist costs $s4% less mana while Yu'lon is active.
 
 Name             : Ironskin Brew (id=322119) [Spell Family (53)] 
@@ -6924,10 +6932,10 @@ Effects          :
 #1 (id=810265)   : Apply Aura (6) | Dummy (4)
                    Base Value: 100 | Scaled Value: 100 | Target: Self (1)
                    Modified By: Fortifying Brew (120954 effect#5), High Tolerance (196737 effect#2), Shuffle (215479 effect#1), Ironskin Brew (322119 effect#1)
-Description      : Niuzao's teachings allow you to shuffle during combat, increasing the effectiveness of your |CFFffffffStagger|R by $s1%.
-
-Shuffle is granted by attacking enemies with your Keg Smash, Blackout Kick, and Spinning Crane Kick.
-
+Description      : Niuzao's teachings allow you to shuffle during combat, increasing the effectiveness of your |CFFffffffStagger|R by $s1%.
+
+Shuffle is granted by attacking enemies with your Keg Smash, Blackout Kick, and Spinning Crane Kick.
+
 $@spellicon115069 $@spellname115069: $@spelldesc115069 
 
 Name             : Celestial Brew (id=322507) [Spell Family (53)] 
@@ -6955,7 +6963,7 @@ Effects          :
                    Affected Spells: Vivify (116670), Healing Sphere (163212), Expel Harm (322101), Expel Harm (451968), Niuzao's Resolve (1241109)
                    Family Flags: 17, 26, 42, 95
 Description      : A swig of strong brew that coalesces purified chi escaping your body into a celestial guard, absorbing $s1 damage.
-Tooltip          : Absorbs $w1 damage.$?$w2>0[
+Tooltip          : Absorbs $w1 damage.$?$w2>0[
 Your self-healing increased by $w2%.][]
 
 Name             : Spinning Crane Kick (desc=Rank 2) (id=322700) [Spell Family (53), Passive] 
@@ -6983,7 +6991,7 @@ Attributes       : Passive (6), Only In Spellbook Until Learned (240), Cooldown 
 Effects          :
 #1 (id=811160)   : Apply Aura (6) | Dummy (4)
                    Base Value: 50 | Scaled Value: 50 | Target: Self (1)
-Description      : When you kill an enemy with $?s152174[Chi Explosion][Blackout Kick], you have a $m1% chance to summon a Chi Sphere, granting 1 Chi when you walk through it.
+Description      : When you kill an enemy with $?s152174[Chi Explosion][Blackout Kick], you have a $m1% chance to summon a Chi Sphere, granting 1 Chi when you walk through it.
 
 
 Name             : Spinning Crane Kick (id=322729) [Spell Family (53)] 
@@ -7009,10 +7017,10 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #3 (id=811182)   : Apply Aura (6) | Dummy (4)
                    Base Value: 15 | Scaled Value: 15 | Target: Self (1)
-Description      : Spin while kicking in the air, dealing $?s137025[${4*$107270s1*$<CAP>/$AP}][${4*$107270s1}] Physical damage over $d to enemies within $107270A1 yds. $?s322700[
-
-Dealing damage with Spinning Crane Kick grants Shuffle for $322700s1 sec, and your Healing Spheres travel towards you.][] $?c3[
-
+Description      : Spin while kicking in the air, dealing $?s137025[${4*$107270s1*$<CAP>/$AP}][${4*$107270s1}] Physical damage over $d to enemies within $107270A1 yds. $?s322700[
+
+Dealing damage with Spinning Crane Kick grants Shuffle for $322700s1 sec, and your Healing Spheres travel towards you.][] $?c3[
+
 Spinning Crane Kick's damage is increased by $220358s1% for each unique target you've struck in the last $220358d with Tiger Palm, Blackout Kick, or Rising Sun Kick.][]
 Tooltip          : Attacking all nearby enemies for Physical damage every $101546t1 sec.
 Variables        : $CAP=$?$OWB==0[${$AP*0.98}][${($AP+$OAP)*2/3}]--2H, DW
@@ -7048,8 +7056,8 @@ Effects          :
 #3 (id=1033891)  : Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Effect 5 (33)
                    Base Value: 50 | Scaled Value: 50 | Misc Value: 33 | Misc Value 2: 2355 (Label) | Target: Self (1)
                    Affected Spells (Label): Fortifying Brew (120954)
-Description      : Fortifying Brew increases |CFFffffffStagger|R effectiveness by $s1% while active.
-
+Description      : Fortifying Brew increases |CFFffffffStagger|R effectiveness by $s1% while active.
+
 Combines with other Fortifying Brew effects.
 
 Name             : Empowered Tiger Lightning (id=323999) [Spell Family (53), Passive, Hidden] 
@@ -7162,8 +7170,8 @@ Effects          :
                    Base Value: -99 | Scaled Value: -99 | Radius: 8 yards | Target: at Enemy in Area (16)
 #4 (id=1024392)  : Apply Aura (6) | Proc Trigger Spell (42): Exploding Keg
                    Base Value: 0 | Scaled Value: 0 | AP Coefficient: 0.2 | Trigger Spell: 388867 | Target: Self (1)
-Description      : Hurls a flaming keg at the target location, dealing $s1 Fire damage to nearby enemies, causing your attacks against them to deal $388867s1 additional Fire damage, and causing their melee attacks to deal $s2% reduced damage for the next $d.
-
+Description      : Hurls a flaming keg at the target location, dealing $s1 Fire damage to nearby enemies, causing your attacks against them to deal $388867s1 additional Fire damage, and causing their melee attacks to deal $s2% reduced damage for the next $d.
+
 Resets the cooldown of Keg Smash.
 Tooltip          : Misses melee attacks.
 
@@ -7182,10 +7190,10 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Trigger Spell: 325190 | Target: Self (1)
 #2 (id=815307)   : Dummy (3)
                    Base Value: 5 | Scaled Value: 5
-Description      : Drinking from Brews has a $h% chance to coat the Monk with Celestial Flames for $325190d.
-
-While Celestial Flames is active, Spinning Crane Kick applies Breath of Fire and Breath of Fire reduces the damage affected enemies deal to you by an additional $s2%.
-
+Description      : Drinking from Brews has a $h% chance to coat the Monk with Celestial Flames for $325190d.
+
+While Celestial Flames is active, Spinning Crane Kick applies Breath of Fire and Breath of Fire reduces the damage affected enemies deal to you by an additional $s2%.
+
 
 
 Name             : Celestial Flames (id=325190) [Spell Family (53)] 
@@ -7207,7 +7215,7 @@ Effects          :
                    Affected Spells: Breath of Fire (123725)
                    Family Flags: 125
 Description      : $@spelldesc325177
-Tooltip          : Breath of Fire reduces damage taken by an additional $325177s2%.
+Tooltip          : Breath of Fire reduces damage taken by an additional $325177s2%.
 Spinning Crane Kick ignites targets with Breath of Fire.
 
 Name             : Invoke Chi-Ji, the Red Crane (id=325197) [Spell Family (53)] 
@@ -7229,7 +7237,8 @@ Family Flags     : 3
 Attributes       : Not Shapeshifted (16), No AutoCast (AI) (49), No Aura Icon (60), Do Not Reset Combat Timers (81), No Aura Log (202), No 'Summon + Dest from Client' Targeting Pathing Requirement (277), Do Not Log Aura Refresh (291), Reset cooldown upon ending an encounter (333), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=815332)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 166949 | Misc Value 2: 3733 | Radius: 3 yards | Target: Left of Self (50)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 166949 | Summon Properties ID: 3733 | Control Type: Guardian (1) | Slot: Unknown(-1) | Radius: 3 yards | Target: Left of Self (50)
+                   Summon Flags: Help When Summoned (1), Join Summoners Spawn Group (9), Save Pet Autocasts (14)
 #2 (id=872141)   : Apply Aura (6) | Dummy (4)
                    Base Value: 3 | Scaled Value: 3 | Target: Self (1)
 #3 (id=1241902)  : Apply Aura (6) | Add Percent Modifier (108): Spell Resource Cost 1 (14)
@@ -7254,8 +7263,8 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | Misc Value: 22 | Target: Self (1)
                    Affected Spells: Soothing Mist (115175), Revival (115310), Vivify (116670), Renewing Mist (119611), Enveloping Mist (124682), Chi Burst (130654), Chi Wave (132463), Gust of Mists (191894), Zen Pulse (198487), Soothing Mist (198533), Surging Mist (227344), Overflowing Mists (273354), Enveloping Mist (274062), Strength of Spirit (274774), Rising Mist (274912), Burst of Life (278564), Revival (297850), Weapons of Order (311123), Expel Harm (322101), Enveloping Breath (325209), Gust of Mists (328748), Yu'lon's Whisper (337268), Tear of Morning (337993), Soothing Breath (343737), Gust of Mists (343819), Faeline Stomp (345727), Enveloping Breath (358560), Tear of Morning (387995), Yu'lon's Whisper (388044), Jadefire Stomp (388207), Overflowing Mists (388514), Restoral (388615), Zen Pulse (388668), Burst of Life (399230), Sheilun's Gift (399491), Thunderous Focus Tea (407058), Invigorating Mists (425804), Celestial Conduit (443039), Renewing Mist (448430), Mantra of Purity (451452), Expel Harm (451968), Insurance! (1215544), Insurance! (1215545), Renewing Mist (1238851), Awakening Spirit (1263631), Silent Sanctuary (1266720), Rushing Wind Kick (1269159), Harmonic Surge (1271045)
                    Family Flags: 48
-Description      : Summon an effigy of Chi-Ji for $d that kicks up $s2 Gust of Mists when you Blackout Kick, Rising Sun Kick, or Spinning Crane Kick, healing up to $343818s3 allies for ${$343819s1*$s6/100}.
-
+Description      : Summon an effigy of Chi-Ji for $d that kicks up $s2 Gust of Mists when you Blackout Kick, Rising Sun Kick, or Spinning Crane Kick, healing up to $343818s3 allies for ${$343819s1*$s6/100}.
+
 Chi-Ji's presence makes you immune to movement impairing effects, makes Enveloping Mist instant cast, and reduces the mana cost of Enveloping Mist by $s3%.
 
 Name             : Dance of Chi-Ji (id=325201) [Spell Family (53), Passive, Hidden] 
@@ -7320,7 +7329,7 @@ Effects          :
                    Affected Spells: Soothing Mist (115175), Revival (115310), Vivify (116670), Renewing Mist (119611), Enveloping Mist (124682), Chi Burst (130654), Chi Wave (132463), Gust of Mists (191894), Zen Pulse (198487), Soothing Mist (198533), Surging Mist (227344), Overflowing Mists (273354), Enveloping Mist (274062), Strength of Spirit (274774), Rising Mist (274912), Burst of Life (278564), Revival (297850), Weapons of Order (311123), Expel Harm (322101), Enveloping Breath (325209), Gust of Mists (328748), Yu'lon's Whisper (337268), Tear of Morning (337993), Soothing Breath (343737), Gust of Mists (343819), Faeline Stomp (345727), Enveloping Breath (358560), Tear of Morning (387995), Ancient Teachings (388024), Ancient Teachings (388025), Yu'lon's Whisper (388044), Jadefire Stomp (388207), Overflowing Mists (388514), Restoral (388615), Zen Pulse (388668), Way of the Crane (389325), Way of the Crane (389328), Burst of Life (399230), Sheilun's Gift (399491), Thunderous Focus Tea (407058), Invigorating Mists (425804), Celestial Conduit (443039), Renewing Mist (448430), Mantra of Purity (451452), Expel Harm (451968), Insurance! (1215544), Insurance! (1215545), Renewing Mist (1238851), Awakening Spirit (1263631), Silent Sanctuary (1266720), Rushing Wind Kick (1269159), Harmonic Surge (1271045)
                    Family Flags: 48, 102
 Description      : $@spelldesc343655
-Tooltip          : Heals $w1 every $t1 sec.
+Tooltip          : Heals $w1 every $t1 sec.
 Healing received from the Monk increased by $m3%.
 
 Name             : Invoke Chi-Ji, the Red Crane (id=325211) [Spell Family (53)] 
@@ -7381,8 +7390,8 @@ Effects          :
                    Base Value: 35 | Scaled Value: 35
 #3 (id=820462)   : Dummy (3)
                    Base Value: 1 | Scaled Value: 1
-Description      : Hurl a brew created from the bones of your enemies at the ground, coating all targets struck for $d.  Your abilities have a $h% chance to affect the target a second time at $s1% effectiveness as Shadow damage or healing.
-
+Description      : Hurl a brew created from the bones of your enemies at the ground, coating all targets struck for $d.  Your abilities have a $h% chance to affect the target a second time at $s1% effectiveness as Shadow damage or healing.
+
 $?s137024[Gust of Mists heals targets with your Bonedust Brew active for an additional $328748s1.]?s137023[Tiger Palm and Keg Smash reduces the cooldown of your brews by an additional $s3 sec when striking enemies with your Bonedust Brew active.]?s137025[Spinning Crane Kick refunds 1 Chi when striking enemies with your Bonedust Brew active.][]
 Tooltip          : The Monk's abilities have a $h% chance to affect the target a second time at $s1% effectiveness as Shadow damage or healing.
 
@@ -7436,13 +7445,14 @@ Effects          :
 #1 (id=818073)   : Apply Aura (6) | Periodic Dummy (226): every 1 seconds
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #2 (id=818083)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 168020 | Misc Value 2: 4716 | Radius: 0 - 3 yards | Target: at Self (18) -> Left in Area (81)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 168020 | Summon Properties ID: 4716 | Control Type: Guardian (1) | Slot: None (0) | Radius: 0 - 3 yards | Target: at Self (18) -> Left in Area (81)
+                   Summon Flags: Despawn On Summoner Death (3), Only Visible To Summoner (4), Despawn When Expired (11), Despawn On Summoner Logout (17)
 #3 (id=818307)   : Apply Aura (6) | Dummy (4)
                    Base Value: 2 | Scaled Value: 2 | Target: Self (1)
 #4 (id=868041)   : Apply Aura (6) | Dummy (4)
                    Base Value: 6 | Scaled Value: 6 | Target: Self (1)
-Description      : Opens a mystic portal for $d. Every ${$t1*3} sec, it summons a spirit of your order's fallen Ox, Crane, or Tiger adepts for $s4 sec.
-
+Description      : Opens a mystic portal for $d. Every ${$t1*3} sec, it summons a spirit of your order's fallen Ox, Crane, or Tiger adepts for $s4 sec.
+
 Fallen $?$C1[Ox]?$C2[Crane][Tiger] adepts assist for an additional $s3 sec, and will also $?$C1[attack your enemies with Breath of Fire]?$C2[heal with Enveloping Mist][assault with Fists of Fury].
 Tooltip          : Summoning Ox, Crane, and Tiger adepts through the mirror.
 
@@ -7459,7 +7469,8 @@ Labels           : 16: Class Spells
 Attributes       : Do Not Display Range (126), Not In Spellbook Until Learned (269), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=818301)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 168033 | Misc Value 2: 4907 | Radius: 0 - 8 yards | Target: at Area (87) -> Random in Area (86)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 168033 | Summon Properties ID: 4907 | Control Type: Guardian (1) | Slot: None (0) | Radius: 0 - 8 yards | Target: at Area (87) -> Random in Area (86)
+                   Summon Flags: Help When Summoned (1), Join Summoners Spawn Group (9), Despawn When Expired (11), Guardian Acts Like Pet (19), Unit Clutter (22)
 #2 (id=905418)   : Trigger Spell w/ Value (142): Windwalking
                    Base Value: 5 | Scaled Value: 5 | Trigger Spell: 364944 | Target: Self (1)
 Description      : $@spelldesc326860
@@ -7477,7 +7488,8 @@ Labels           : 16: Class Spells
 Attributes       : Do Not Display Range (126), Not In Spellbook Until Learned (269), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=818302)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 168073 | Misc Value 2: 4907 | Target: at Area (87)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 168073 | Summon Properties ID: 4907 | Control Type: Guardian (1) | Slot: None (0) | Target: at Area (87)
+                   Summon Flags: Help When Summoned (1), Join Summoners Spawn Group (9), Despawn When Expired (11), Guardian Acts Like Pet (19), Unit Clutter (22)
 Description      : $@spelldesc326860
 
 Name             : Fallen Order (id=327006) [Spell Family (53)] 
@@ -7493,7 +7505,8 @@ Labels           : 16: Class Spells
 Attributes       : Do Not Display Range (126), Not In Spellbook Until Learned (269), Allow Class Ability Procs (416)
 Effects          :
 #1 (id=818303)   : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 168074 | Misc Value 2: 5020 | Target: at Area (87)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 168074 | Summon Properties ID: 5020 | Control Type: Guardian (1) | Slot: None (0) | Target: at Area (87)
+                   Summon Flags: Join Summoners Spawn Group (9), Despawn When Expired (11), Guardian Acts Like Pet (19), Despawn When Teleporting Out Of Range (26)
 Description      : $@spelldesc326860
 
 Name             : Faeline Stomp (desc=Night Fae) (id=327104) [Spell Family (53)] 
@@ -7524,8 +7537,8 @@ Effects          :
                    Base Value: 6 | Scaled Value: 6 | Target: Self (1)
 #3 (id=874755)   : Apply Aura (6) | Dummy (4)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
-Description      : Strike the ground fiercely to expose a faeline for $d, dealing $345727s1 Nature damage to up to 5 enemies, and restores $345727s2 health to up to 5 allies within $345727a1 yds caught in the faeline. $?a137024[Up to 5 allies]?a137025[Up to 5 enemies][Stagger is $s3% more effective for $347480d against enemies] caught in the faeline$?a137023[]?a137024[ are healed with an Essence Font bolt][ suffer an additional $327264s1 damage].
-
+Description      : Strike the ground fiercely to expose a faeline for $d, dealing $345727s1 Nature damage to up to 5 enemies, and restores $345727s2 health to up to 5 allies within $345727a1 yds caught in the faeline. $?a137024[Up to 5 allies]?a137025[Up to 5 enemies][Stagger is $s3% more effective for $347480d against enemies] caught in the faeline$?a137023[]?a137024[ are healed with an Essence Font bolt][ suffer an additional $327264s1 damage].
+
 Your abilities have a $s2% chance of resetting the cooldown of Faeline Stomp while fighting on a faeline.
 Tooltip          : Fighting on a faeline has a $s2% chance of resetting the cooldown of Faeline Stomp.
 
@@ -7650,7 +7663,7 @@ Attributes       : Do Not Display (Spellbook, Aura Icon, Combat Log) (7)
 Effects          :
 #1 (id=822670)   : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Radius: 15 yards | Target: Front of Self (47) -> at any in Area (8)
-Description      : $@spelldesc327104
+Description      : $@spelldesc327104
 
 
 Name             : Faeline Stomp (id=329578) [Spell Family (53)] 
@@ -7699,8 +7712,8 @@ Effects          :
 #1 (id=824799)   : School Damage (2): physical
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | AP Coefficient: 0.1 | Radius: 0 - 8 yards | Target: Source (22) -> Enemy in Area (15)
 Description      : $@spelldesc101546
-Tooltip          : Attacking all nearby enemies for Physical damage every $101546t1 sec.
-
+Tooltip          : Attacking all nearby enemies for Physical damage every $101546t1 sec.
+
 Movement speed reduced by $s2%.
 
 Name             : Keg Smash (id=330911) [Spell Family (53)] 
@@ -7728,17 +7741,17 @@ Effects          :
 #3 (id=824809)   : Apply Aura (6) | Decrease Movement Speed% (33)
                    Base Value: -20 | Scaled Value: -20 | Radius: 0 - 8 yards | Mechanic: Snare | Target: At Enemy (53) -> at Enemy in Area (16)
 Description      : $@spelldesc121253
-Tooltip          : $?$w3!=0[Movement speed reduced by $w3%.
+Tooltip          : $?$w3!=0[Movement speed reduced by $w3%.
 ][]
-Variables        : $stnc=$?a103985[${1.05*(1+$@versadmg)}][${1.0*(1+$@versadmg)}]
-$dwm=$?a108561|a115697[${1}][${0.857143}]
-$offm=$?a108561|a115697[${0}][${1}]
-
-$offlow=$?s121278[${$mwb/2/$mws}][${$owb/2/$ows}]
-$offhigh=$?s121278[${$MWB/2/$mws}][${$OWB/2/$ows}]
-
-$low=${$<stnc>*($<dwm>*(($mwb)/($MWS)+$<offm>*$<offlow>)+$AP/3.5-1)}
-$high=${$<stnc>*($<dwm>*(($MWB)/($MWS)+$<offm>*$<offhigh>)+$AP/3.5+1)}
+Variables        : $stnc=$?a103985[${1.05*(1+$@versadmg)}][${1.0*(1+$@versadmg)}]
+$dwm=$?a108561|a115697[${1}][${0.857143}]
+$offm=$?a108561|a115697[${0}][${1}]
+
+$offlow=$?s121278[${$mwb/2/$mws}][${$owb/2/$ows}]
+$offhigh=$?s121278[${$MWB/2/$mws}][${$OWB/2/$ows}]
+
+$low=${$<stnc>*($<dwm>*(($mwb)/($MWS)+$<offm>*$<offlow>)+$AP/3.5-1)}
+$high=${$<stnc>*($<dwm>*(($MWB)/($MWS)+$<offm>*$<offhigh>)+$AP/3.5+1)}
 
 
 Name             : Tiger Palm (id=331433) [Spell Family (53)] 
@@ -7939,7 +7952,7 @@ Effects          :
                    Affected Spells: Crackling Jade Lightning (117952)
                    Family Flags: 32
 Description      : $@spelldesc235053
-Tooltip          : Damage of next Crackling Jade Lightning increased by $s1%.
+Tooltip          : Damage of next Crackling Jade Lightning increased by $s1%.
 Energy cost of next Crackling Jade Lightning reduced by $s2%.
 
 Name             : Last Emperor's Capacitor (id=337292) [Spell Family (53), Passive] 
@@ -8014,8 +8027,8 @@ Effects          :
                    Base Value: 25 | Scaled Value: 25 | Misc Value: 5 | Target: Self (1)
 #3 (id=835300)   : Apply Aura (6) | Dummy (4)
                    Base Value: 30 | Scaled Value: 30 | Misc Value: 5 | Target: Self (1)
-Description      : Tiger Palm now has a ${$m1+5} yard range and dashes you to the target when used.
-
+Description      : Tiger Palm now has a ${$m1+5} yard range and dashes you to the target when used.
+
 Tiger Palm also applies an effect which increases your critical strike chance by $344021m1% for $344021d on the target. This effect cannot be applied more than once every $337341d per target.
 
 Name             : Keefer's Skyreach (id=337340) [Spell Family (53)] 
@@ -8069,8 +8082,8 @@ Attributes       : Passive (6), No Aura Cancel (31), No Threat (42), Not an Acti
 Effects          :
 #1 (id=835312)   : Apply Aura (6) | Dummy (4)
                    Base Value: 20 | Scaled Value: 20 | Trigger Spell: 337476 | Target: Self (1)
-Description      : Healing with Enveloping Mists or Vivify while channeling Soothing Mists increases their healing done by $337476m1% and reduces their mana cost by $337476m2%. Stacks up to $337476u times.
-
+Description      : Healing with Enveloping Mists or Vivify while channeling Soothing Mists increases their healing done by $337476m1% and reduces their mana cost by $337476m2%. Stacks up to $337476u times.
+
 When your Soothing Mists channel ends, this effect is cancelled.
 
 Name             : Tear of Morning (id=337473) [Spell Family (53), Passive] 
@@ -8086,8 +8099,8 @@ Effects          :
                    Base Value: 20 | Scaled Value: 20 | Target: Self (1)
 #3 (id=874897)   : Apply Aura (6) | Dummy (4)
                    Base Value: 10 | Scaled Value: 10 | Target: Self (1)
-Description      : Casting Vivify or Enveloping Mist on a target with Renewing Mist has a $s3% chance to spread the Renewing Mist to another target.
-
+Description      : Casting Vivify or Enveloping Mist on a target with Renewing Mist has a $s3% chance to spread the Renewing Mist to another target.
+
 Your Vivify healing through Renewing Mist is increased by $s1% and your Enveloping Mist also heals allies with Renewing Mist for $s2% of its healing.
 
 Name             : Clouded Focus (id=337476) [Spell Family (53)] 
@@ -8133,8 +8146,8 @@ Effects          :
                    Base Value: 5000 | Scaled Value: 5000 | Misc Value: 5 | Target: Self (1)
 #3 (id=835534)   : Apply Aura (6) | Dummy (4)
                    Base Value: 50 | Scaled Value: 50 | Misc Value: 5 | Target: Self (1)
-Description      : Rising Sun Kick critical strikes reduce the cooldown of Fists of Fury by ${$m2/1000}.1 sec.
-
+Description      : Rising Sun Kick critical strikes reduce the cooldown of Fists of Fury by ${$m2/1000}.1 sec.
+
 When Fists of Fury ends, the critical strike chance of Rising Sun Kick is increased by $337482m1% for $337482d.
 
 Name             : Pressure Point (id=337482) [Spell Family (53)] 
@@ -8166,8 +8179,8 @@ Effects          :
                    Base Value: 40 | Scaled Value: 40 | Trigger Spell: 337571 | Target: Self (1)
 #2 (id=835674)   : Apply Aura (6) | Dummy (4)
                    Base Value: 30 | Scaled Value: 30 | Target: Self (1)
-Description      : Whenever you deal damage to a target with Fists of Fury, you gain a stack of Chi Energy up to a maximum of $m2 stacks.
-
+Description      : Whenever you deal damage to a target with Fists of Fury, you gain a stack of Chi Energy up to a maximum of $m2 stacks.
+
 Using Spinning Crane Kick will cause the energy to detonate in a Chi Explosion, dealing $337342s1 damage to all enemies within $337342A1 yards. The damage is increased by $337571m1% for each stack of Chi Energy.
 
 Name             : Face Palm (id=337569) [Spell Family (53), Passive] 
@@ -8212,8 +8225,8 @@ Effects          :
 #1 (id=835673)   : Apply Aura (6) | Dummy (4)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
 Description      : $@spelldesc337483
-Tooltip          : Increases the damage done by your next Chi Explosion by $s1%.
-
+Tooltip          : Increases the damage done by your next Chi Explosion by $s1%.
+
 Chi Explosion is triggered whenever you use Spinning Crane Kick.
 
 Name             : Tear of Morning (id=337993) [Spell Family (53)] 
@@ -8344,7 +8357,7 @@ Effects          :
                    Affected Spells: Vivify (116670)
                    Family Flags: 26
 Description      : $@spelldesc343250
-Tooltip          : Transcendence: Transfer has no cooldown.
+Tooltip          : Transcendence: Transfer has no cooldown.
 Vivify's healing is increased by $w3% and you're refunded $m2% of the cost when cast on yourself.
 
 Name             : Escape from Reality (id=343250) [Spell Family (53), Passive] 
@@ -8357,8 +8370,8 @@ Attributes       : Passive (6), No Aura Cancel (31), No Threat (42), Not an Acti
 Effects          :
 #1 (id=844894)   : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 1365 | Target: Self (1)
-Description      : After you use Transcendence: Transfer, you can use Transcendence: Transfer again within $343249d, ignoring its cooldown.
-
+Description      : After you use Transcendence: Transfer, you can use Transcendence: Transfer again within $343249d, ignoring its cooldown.
+
 During this time, if you cast Vivify on yourself, its healing is increased by $343249m3% and $343249m2% of its cost is refunded.
 
 Name             : Escape from Reality (id=343539) 
@@ -8403,12 +8416,12 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
 #4 (id=1241905)  : Apply Aura (6) | Dummy (4)
                    Base Value: 4 | Scaled Value: 4 | Target: Self (1)
-Description      : When activated, Yu'lon and Chi-Ji apply Chi Cocoons to $406139s3 targets within $406139r yds, absorbing $<newshield> damage for $406139d.
-
-Chi-Ji grants $s4 stacks of Teachings of the Monastery when invoked.
-
+Description      : When activated, Yu'lon and Chi-Ji apply Chi Cocoons to $406139s3 targets within $406139r yds, absorbing $<newshield> damage for $406139d.
+
+Chi-Ji grants $s4 stacks of Teachings of the Monastery when invoked.
+
 Yu'lon reduces the cast speed of Enveloping Mist by $322118s6%.
-Variables        : $shield=${($SP*11)*(1+$@versadmg)}
+Variables        : $shield=${($SP*11)*(1+$@versadmg)}
 $newshield=${$MHP*$406139s2/100*(1+$@versadmg)}
 
 Name             : Spinning Crane Kick (desc=Rank 2) (id=343730) [Spell Family (53), Passive] 
@@ -8484,8 +8497,8 @@ Effects          :
 #6 (id=1257146)  : Apply Aura (6) | Resist Forced Movement% (485)
                    Base Value: -100 | Scaled Value: -100 | Target: Self (1)
 Description      : $@spelldesc325197
-Tooltip          : Blackout Kick, Rising Sun Kick, or Spinning Crane Kick cause Chi-ji to heal the $s3 nearest allies with $325197s2 Gust of Mists for $343819s1.
-
+Tooltip          : Blackout Kick, Rising Sun Kick, or Spinning Crane Kick cause Chi-ji to heal the $s3 nearest allies with $325197s2 Gust of Mists for $343819s1.
+
 Immune to movement-impairing effects.
 
 Name             : Gust of Mists (id=343819) [Spell Family (53)] 
@@ -8916,7 +8929,7 @@ Effects          :
                    Affected Spells: Soothing Mist (115175), Revival (115310), Vivify (116670), Renewing Mist (119611), Enveloping Mist (124682), Chi Burst (130654), Chi Wave (132463), Gust of Mists (191894), Zen Pulse (198487), Soothing Mist (198533), Surging Mist (227344), Overflowing Mists (273354), Enveloping Mist (274062), Strength of Spirit (274774), Rising Mist (274912), Burst of Life (278564), Revival (297850), Weapons of Order (311123), Expel Harm (322101), Enveloping Breath (325209), Gust of Mists (328748), Yu'lon's Whisper (337268), Tear of Morning (337993), Soothing Breath (343737), Gust of Mists (343819), Faeline Stomp (345727), Enveloping Breath (358560), Tear of Morning (387995), Ancient Teachings (388024), Ancient Teachings (388025), Yu'lon's Whisper (388044), Jadefire Stomp (388207), Overflowing Mists (388514), Restoral (388615), Zen Pulse (388668), Way of the Crane (389325), Way of the Crane (389328), Burst of Life (399230), Sheilun's Gift (399491), Thunderous Focus Tea (407058), Invigorating Mists (425804), Celestial Conduit (443039), Renewing Mist (448430), Mantra of Purity (451452), Expel Harm (451968), Insurance! (1215544), Insurance! (1215545), Renewing Mist (1238851), Awakening Spirit (1263631), Silent Sanctuary (1266720), Rushing Wind Kick (1269159), Harmonic Surge (1271045)
                    Family Flags: 48, 102
 Description      : $@spelldesc343655
-Tooltip          : Heals $w1 every $t1 sec.
+Tooltip          : Heals $w1 every $t1 sec.
 Healing received from the Monk increased by $m3%.
 
 Name             : Keefer's Skyreach (id=358759) [Spell Family (53), Hidden] 
@@ -9235,7 +9248,7 @@ Attributes       : Can't Crit (93), Ignore Caster Healing Modifiers (312), Alway
 Effects          :
 #1 (id=910062)   : Direct Heal (10)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Heals for $s1.
+Description      : Heals for $s1.
 
 
 Name             : Keg of the Heavens (id=366794) [Spell Family (53)] 
@@ -9253,7 +9266,7 @@ Aura Interrupt   : Leave World (19), Enter World (22)
 Effects          :
 #1 (id=910063)   : Apply Aura (6) | Unknown(145)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Increase maximum health by $s1.
+Description      : Increase maximum health by $s1.
 
 Tooltip          : Increases maximum health by $w1.
 
@@ -9751,7 +9764,7 @@ Attributes       : Passive (6), Do Not Log (8), No Aura Icon (60), Do Not Displa
 Effects          :
 #1 (id=1021868)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
-Description      : Your damaging abilities have $@switch<$s1>[a][an increased] chance to invoke Niuzao, causing him to charge to your target's location and Stomp, dealing $1242373s1 Physical damage to your target and reduced damage to secondary targets.
+Description      : Your damaging abilities have $@switch<$s1>[a][an increased] chance to invoke Niuzao, causing him to charge to your target's location and Stomp, dealing $1242373s1 Physical damage to your target and reduced damage to secondary targets.
 
 Variables        : $chance=$?${$s1>1}[an increased ][a ]
 
@@ -9886,8 +9899,8 @@ Effects          :
                    Base Value: 20 | Scaled Value: 20 | Target: Self (1)
                    Affected Spells: Sheilun's Gift (399491)
                    Family Flags: 114
-Description      : Your $?s399491[Sheilun's Gift][Invigorating Mist] healing is increased by $?s399491[$s3%][$s1%] and your Enveloping Mist also heals allies with Renewing Mist for $s2% of its healing.
-
+Description      : Your $?s399491[Sheilun's Gift][Invigorating Mist] healing is increased by $?s399491[$s3%][$s1%] and your Enveloping Mist also heals allies with Renewing Mist for $s2% of its healing.
+
 The duration of Enveloping Mist is increased by ${$322118s5/1000} sec while you have a celestial summoned.
 
 Name             : Tear of Morning (id=387994) [Spell Family (53)] 
@@ -9981,7 +9994,7 @@ Effects          :
 #2 (id=1070189)  : Apply Aura (6) | Dummy (4)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
 Description      : Your Tiger Palm, Blackout Kick, Rising Sun Kick, $?a1268807[Jadefire Stomp, ][]and Crackling Jade Lightning heal up to $s2 injured allies within $388024A1 yds for $s1% of the damage done, split evenly among them.
-Variables        : $pvp=$?a134735[${2.2}][${1}]}
+Variables        : $pvp=$?a134735[${2.2}][${1}]}
 $healing=[${$s1*$<pvp>}]
 
 Name             : Ancient Teachings (id=388024) [Spell Family (53)] 
@@ -10035,10 +10048,10 @@ Effects          :
                    Base Value: 270 | Scaled Value: 270 | PvP Coefficient: 0.516 | Misc Value: 3 | Misc Value 2: 2577 (Label) | Target: Self (1)
                    Affected Spells (Label): Ancient Teachings (388023)
 Description      : $@spelldesc467293
-Tooltip          : Ancient Teachings transfers an additional $w2% damage to healing.
-
+Tooltip          : Ancient Teachings transfers an additional $w2% damage to healing.
+
 Stamina increased by $w1%.
-Variables        : $pvp=$?a134735[${2.2}][${1}]}
+Variables        : $pvp=$?a134735[${2.2}][${1}]}
 $healing=[${$388023s1*$<pvp>}]
 
 Name             : Jade Bond (id=388031) [Spell Family (53), Passive] 
@@ -10140,8 +10153,8 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
 #4 (id=1152252)  : Dummy (3)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
-Description      : Strike the ground fiercely to expose a path of jade for $d$?a137025[ that increases your movement speed by $451943s1% while inside][], dealing $388207s1 Nature damage to $?a451573[$s1 enemy][up to $s1 enemies] within $388207a1 yds caught in the path.$?a137024[]?a137025[ Up to 5 enemies caught in the path][Stagger is $s3% more effective for $347480d against enemies caught in the path.]$?a137023[]?a137024[][ suffer an additional $388201s1 damage.]$?a137024[
-
+Description      : Strike the ground fiercely to expose a path of jade for $d$?a137025[ that increases your movement speed by $451943s1% while inside][], dealing $388207s1 Nature damage to $?a451573[$s1 enemy][up to $s1 enemies] within $388207a1 yds caught in the path.$?a137024[]?a137025[ Up to 5 enemies caught in the path][Stagger is $s3% more effective for $347480d against enemies caught in the path.]$?a137023[]?a137024[][ suffer an additional $388201s1 damage.]$?a137024[
+
 Your abilities have a $s2% chance of resetting the cooldown of Jadefire Stomp while fighting within the path.][]
 Tooltip          : $?c2[Fighting within jadefire has a $s2% chance of resetting the cooldown of Jadefire Stomp.]c3[A Jadefire Stomp is active.]
 
@@ -10168,7 +10181,7 @@ Attributes       : Do Not Display (Spellbook, Aura Icon, Combat Log) (7)
 Effects          :
 #1 (id=1023720)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 | Radius: 15 yards | Target: Front of Self (47) -> at any in Area (8)
-Description      : $@spelldesc388193
+Description      : $@spelldesc388193
 
 
 Name             : Jadefire Stomp (id=388197) [Spell Family (53)] 
@@ -10361,9 +10374,9 @@ Effects          :
                    Base Value: 4 | Scaled Value: 4 | Trigger Spell: 388496 | Target: Self (1)
 #2 (id=1034116)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1.25 | Scaled Value: 1.25 | Target: Self (1)
-Description      : After using Thunder Focus Tea, your next spell gives $s1% of a stat. Only one stat increase may be active at once:
-$@spellname124682: Critical strike
-$@spellname115151: Haste
+Description      : After using Thunder Focus Tea, your next spell gives $s1% of a stat. Only one stat increase may be active at once:
+$@spellname124682: Critical strike
+$@spellname115151: Haste
 $@spellname107428: Versatility
 
 Name             : Secret Infusion (id=388496) [Spell Family (53), Hidden] 
@@ -10659,10 +10672,10 @@ Effects          :
                    Base Value: 100 | Scaled Value: 100
 #5 (id=1170152)  : Dummy (3)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
-Description      : Heals all party and raid members within $A1 yds for $s1 and clears them of all harmful Poison and Disease effects. 
-
-Castable while stunned.
-
+Description      : Heals all party and raid members within $A1 yds for $s1 and clears them of all harmful Poison and Disease effects. 
+
+Castable while stunned.
+
 Healing reduced beyond $s5 targets.
 
 Name             : Calming Presence (id=388664) [Spell Family (53), Passive, Hidden] 
@@ -10832,7 +10845,7 @@ Effects          :
                    Base Value: 10 | Scaled Value: 10 | Target: Self (1)
                    Affected Spells: Spinning Crane Kick (101546), Spinning Crane Kick (107270), Spinning Crane Kick (322729)
                    Family Flags: 8, 63
-Description      : Rising Sun Kick deals $s1% increased damage. Spinning Crane Kick deals $s2% additional damage.
+Description      : Rising Sun Kick deals $s1% increased damage. Spinning Crane Kick deals $s2% additional damage.
 
 
 Name             : Grace of the Crane (id=388811) [Passive, Hidden] 
@@ -10870,11 +10883,11 @@ Attributes       : Passive (6), Can Proc From Procs (122), Not In Spellbook (143
 Effects          :
 #1 (id=1024731)  : Apply Aura (6) | Proc Trigger Spell (42): Vivacious Vivification
                    Base Value: 15 | Scaled Value: 15 | Trigger Spell: 392883 | Target: Self (1)
-Description      : After casting $?a137023[Keg Smash][Rising Sun Kick], your next $?s399491[Sheilun's Gift][Vivify] becomes instant cast.$?c1[
-
-This effect also reduces the energy cost of Vivify by $392883s3%.]?c3[
-
-This effect also reduces the energy cost of Vivify by $392883s3%.][]
+Description      : After casting $?a137023[Keg Smash][Rising Sun Kick], your next $?s399491[Sheilun's Gift][Vivify] becomes instant cast.$?c1[
+
+This effect also reduces the energy cost of Vivify by $392883s3%.]?c3[
+
+This effect also reduces the energy cost of Vivify by $392883s3%.][]
 
 
 Name             : Expeditious Fortification (id=388813) [Spell Family (53), Passive, Hidden] 
@@ -11044,10 +11057,10 @@ Effects          :
 #2 (id=1035061)  : Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Effect 2 (12)
                    Base Value: -20 | Scaled Value: -20 | Misc Value: 12 | Misc Value 2: 2355 (Label) | Target: Self (1)
                    Affected Spells (Label): Fortifying Brew (120954)
-Description      : Turns your skin to stone for $120954d, increasing your current and maximum health by $<health>% and reducing all damage you take by $<damage>%.
-
+Description      : Turns your skin to stone for $120954d, increasing your current and maximum health by $<health>% and reducing all damage you take by $<damage>%.
+
 Combines with other Fortifying Brew effects.
-Variables        : $health=$?s322960[${$115203s1}][${$115203s1}]
+Variables        : $health=$?s322960[${$115203s1}][${$115203s1}]
 $damage=$?c1[${$115203s2*-1}][${$115203s2*-1}]
 
 Name             : Way of the Crane (id=389325) [Spell Family (53)] 
@@ -11217,8 +11230,8 @@ Effects          :
                    Base Value: -45000 | Scaled Value: -45000 | Misc Value: 11 | Target: Self (1)
                    Affected Spells: Touch of Death (322109), Touch of Death (322111)
                    Family Flags: 40
-Description      : The cooldown of Touch of Death is reduced by ${$s2/-1000} sec.
-
+Description      : The cooldown of Touch of Death is reduced by ${$s2/-1000} sec.
+
 Touch of Death deals an additional $s1% damage.
 
 Name             : Drinking Horn Cover (id=391370) [Spell Family (53), Passive, Hidden] 
@@ -11290,10 +11303,10 @@ Effects          :
                    Affected Spells: Vivify (116670)
                    Family Flags: 26
 Description      : Your next $?s399491[Sheilun's Gift][Vivify] is instant and heals $s2% more.
-Tooltip          : Your next $?s399491[Sheilun's Gift][Vivify] is instant cast.$?c1[
-
-The cost of Vivify is reduced by $s3%.]?c3[
-
+Tooltip          : Your next $?s399491[Sheilun's Gift][Vivify] is instant cast.$?c1[
+
+The cost of Vivify is reduced by $s3%.]?c3[
+
 The cost of Vivify is reduced by $s4%.][]
 
 Name             : Vigorous Expulsion (id=392900) [Spell Family (53), Passive] 
@@ -11488,8 +11501,8 @@ Attributes       : Passive (6), Can Proc From Procs (122), Not In Spellbook (143
 Effects          :
 #1 (id=1031605)  : Apply Aura (6) | Dummy (4)
                    Base Value: 4 | Scaled Value: 4 | Target: Self (1)
-Description      : Strike of the Windlord and Whirling Dragon Punch grant you $s1 stacks of Thunderfist and an additional stack for each additional enemy struck. 
-
+Description      : Strike of the Windlord and Whirling Dragon Punch grant you $s1 stacks of Thunderfist and an additional stack for each additional enemy struck. 
+
 Thunderfist discharges upon melee strikes, dealing $393566s1 Nature damage.
 
 Name             : Xuen's Bond (id=392986) [Spell Family (53), Passive, Hidden] 
@@ -11526,8 +11539,8 @@ Effects          :
                    Base Value: 25 | Scaled Value: 25 | Misc Value: 5 | Target: Self (1)
 #3 (id=1031616)  : Apply Aura (6) | Dummy (4)
                    Base Value: 30 | Scaled Value: 30 | Misc Value: 5 | Target: Self (1)
-Description      : Tiger Palm now has a ${$m1+5} yard range and dashes you to the target when used.
-
+Description      : Tiger Palm now has a ${$m1+5} yard range and dashes you to the target when used.
+
 Tiger Palm also applies an effect which increases your critical strike chance by $344021m1% for $344021d on the target. This effect cannot be applied more than once every $337341d per target.
 
 Name             : Xuen's Battlegear (id=392993) [Spell Family (53), Passive] 
@@ -11553,10 +11566,10 @@ Effects          :
                    Base Value: 500 | Scaled Value: 500 | PvP Coefficient: 0.5 | Misc Value: 5 | Target: Self (1)
 #5 (id=1310868)  : Apply Aura (6) | Dummy (4)
                    Base Value: 2500 | Scaled Value: 2500 | PvP Coefficient: 0.5 | Misc Value: 5 | Target: Self (1)
-Description      : Rising Sun Kick critical strikes reduce the cooldown of Fists of Fury by ${$m2/1000} sec.
-
-Spinning Crane Kick reduces the cooldown of Fists of Fury by ${$s4/1000}.1 sec for each unique target struck, up to ${$s5/1000}.1 sec.
-
+Description      : Rising Sun Kick critical strikes reduce the cooldown of Fists of Fury by ${$m2/1000} sec.
+
+Spinning Crane Kick reduces the cooldown of Fists of Fury by ${$s4/1000}.1 sec for each unique target struck, up to ${$s5/1000}.1 sec.
+
 The critical strike chance of Rising Sun Kick is increased by $s1%.
 
 Name             : Path of Jade (id=392994) [Spell Family (53), Passive, Hidden] 
@@ -11596,7 +11609,7 @@ Effects          :
                    Affected Spells: Crackling Jade Lightning (117952)
                    Family Flags: 32
 Description      : $@spelldesc235053
-Tooltip          : Damage of next Crackling Jade Lightning increased by $s1%.
+Tooltip          : Damage of next Crackling Jade Lightning increased by $s1%.
 Energy cost of next Crackling Jade Lightning reduced by $s2%.
 
 Name             : Skytouch (id=393047) [Spell Family (53)] 
@@ -11693,8 +11706,8 @@ Effects          :
 #1 (id=1031744)  : Apply Aura (6) | Dummy (4)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
 Description      : $@spelldesc337483
-Tooltip          : Increases the damage done by your next Chi Explosion by $s1%.
-
+Tooltip          : Increases the damage done by your next Chi Explosion by $s1%.
+
 Chi Explosion is triggered whenever you use Spinning Crane Kick.
 
 Name             : Xuen's Bond (id=393058) [Spell Family (53), Hidden] 
@@ -12074,14 +12087,15 @@ Family Flags     : 3
 Attributes       : No AutoCast (AI) (49), Do Not Reset Combat Timers (81), Can Proc From Procs (122), No 'Summon + Dest from Client' Targeting Pathing Requirement (277), Reset cooldown upon ending an encounter (333), Do Not Log Absorb (348), Ignore Caster Absorb Modifiers (370), Hide Damage Absorb UI (380), Allow Class Ability Procs (416), Important Spell (491)
 Effects          :
 #1 (id=1035629)  : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 180743 | Misc Value 2: 4958 | Target: Self (1)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 180743 | Summon Properties ID: 4958 | Control Type: Guardian (1) | Slot: Unknown(-1) | Target: Self (1)
+                   Summon Flags: Help When Summoned (1), Join Summoners Spawn Group (9), Save Pet Autocasts (14), Guardian Acts Like Pet (19)
 #2 (id=1035630)  : Apply Aura (6) | Dummy (4)
                    Base Value: 40 | Scaled Value: 40 | Target: Self (1)
 #3 (id=1035631)  : Apply Aura (6) | Absorb Damage (69)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 0x1 | Target: Self (1)
                    Affected School(s): Physical
-Description      : Summons an effigy of Niuzao, the Black Ox for $d. Niuzao attacks your primary target, and frequently Stomps, damaging all nearby enemies$?s322740[ for $227291s1 plus $322740s1% of Stagger damage recently purified.][.]
-
+Description      : Summons an effigy of Niuzao, the Black Ox for $d. Niuzao attacks your primary target, and frequently Stomps, damaging all nearby enemies$?s322740[ for $227291s1 plus $322740s1% of Stagger damage recently purified.][.]
+
 While active, $s2% of damage delayed by Stagger is instead Staggered by Niuzao.
 Tooltip          : Niuzao is staggering $s2% of the Monk's Stagger damage.
 
@@ -12230,7 +12244,8 @@ Effects          :
 #1 (id=1037158)  : Apply Aura (6) | Modify Critical Strike% (290)
                    Base Value: 3 | Scaled Value: 3 | Target: Self (1)
 #2 (id=1037159)  : Summon Guardian (28)
-                   Base Value: 0 | Scaled Value: 0 | Misc Value: 63508 | Misc Value 2: 4580 | Target: At Enemy (53)
+                   Base Value: 0 | Scaled Value: 0 | Summon NPC ID: 63508 | Summon Properties ID: 4580 | Control Type: Guardian (1) | Slot: Unknown(-1) | Target: At Enemy (53)
+                   Summon Flags: Help When Summoned (1), Join Summoners Spawn Group (9), Save Pet Autocasts (14), Guardian Acts Like Pet (19)
 #3 (id=1037168)  : Apply Aura (6) | Periodic Dummy (226): every 4 seconds
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #4 (id=1160470)  : Apply Aura (6) | Modify Mastery% (318)
@@ -12323,8 +12338,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Targeted Ally (21)
 #5 (id=1284187)  : Dummy (3)
                    Base Value: 5 | Scaled Value: 5
-Description      : Draws in all nearby clouds of mist, healing the friendly target $?a471761[][and up to ${$s2-1} nearby allies ]for $s1 and an additional ${$s1*$s5/100} per cloud absorbed.
-
+Description      : Draws in all nearby clouds of mist, healing the friendly target $?a471761[][and up to ${$s2-1} nearby allies ]for $s1 and an additional ${$s1*$s5/100} per cloud absorbed.
+
 A cloud of mist is generated every $?a400053[$400053s2][$s3] sec while in combat.
 
 Name             : Sheilun's Gift (id=399494) [Spell Family (53), Passive, Hidden] 
@@ -12432,9 +12447,9 @@ Aura Interrupt   : Change Specialization (38)
 Effects          :
 #1 (id=1045829)  : Apply Aura (6) | Dummy (4)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Blackout Kick has a chance to summon a Healing Sphere.
-
-$@spellicon224863$@spellname224863:
+Description      : Blackout Kick has a chance to summon a Healing Sphere.
+
+$@spellicon224863$@spellname224863:
 $@spelldesc224863
 
 Name             : Legacy of Wisdom (id=404408) [Spell Family (53), Passive] 
@@ -12570,7 +12585,7 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5
 Description      : Encases the target in a cocoon of Chi energy for $d, absorbing $<newshield> damage.
 Tooltip          : Absorbing $w1 damage.
-Variables        : $shield=${($SP*11)*(1+$@versadmg)}
+Variables        : $shield=${($SP*11)*(1+$@versadmg)}
 $newshield=${$MHP*$s2/100*(1+$@versadmg)}
 
 Name             : Thunderous Focus Tea (id=407058) [Spell Family (53)] 
@@ -12792,8 +12807,8 @@ Effects          :
                    Base Value: 50 | Scaled Value: 50 | Target: Self (1)
 #4 (id=1090895)  : Apply Aura (6) | Apply Percent Modifier w/ Label (218): Spell Periodic Amount (22)
                    Base Value: -50 | Scaled Value: -50 | Misc Value: 22 | Misc Value 2: 2759 (Label) | Target: Self (1)
-Description      : Your main hand auto attacks reduce the cooldown on your Brews by ${$s2/1000}.2 sec and block your target's chi, dealing $418360s1 additional Nature damage.
-
+Description      : Your main hand auto attacks reduce the cooldown on your Brews by ${$s2/1000}.2 sec and block your target's chi, dealing $418360s1 additional Nature damage.
+
 After $418361u attacks, the next casts Tiger Palm at $418361s2% effectiveness.
 
 Name             : Press the Advantage (id=418360) [Spell Family (53)] 
@@ -12959,9 +12974,9 @@ Effects          :
                    Base Value: 4 | Scaled Value: 4 | PvP Coefficient: 0.5 | Target: Self (1)
                    Affected Spells: Rising Sun Kick (107428), Fists of Fury (117418), Whirling Dragon Punch (152175), Whirling Dragon Punch (158221), Rising Sun Kick (185099), Glory of the Dawn (392959), Strike of the Windlord (392983), Strike of the Windlord (395519), Strike of the Windlord (395521), Whirling Dragon Punch (451767), Rushing Wind Kick (467307), Rushing Wind Kick (468179)
                    Family Flags: 20, 39, 118, 122
-Description      : Blackout Reinforcement empowered Blackout Kicks reduce the cooldown of Fists of Fury, Rising Sun Kick, Strike of the Windlord, and Whirling Dragon Punch by ${$s1}.1 sec. 
+Description      : Blackout Reinforcement empowered Blackout Kicks reduce the cooldown of Fists of Fury, Rising Sun Kick, Strike of the Windlord, and Whirling Dragon Punch by ${$s1}.1 sec. 
 Damage of Fists of Fury, Rising Sun Kick, Strike of the Windlord, and Whirling Dragon Punch increased by $s2%.
-Tooltip          : Blackout Reinforcement empowered Blackout Kicks reduce the cooldown of Fists of Fury, Rising Sun Kick, Strike of the Windlord, and Whirling Dragon Punch by $s1 sec.
+Tooltip          : Blackout Reinforcement empowered Blackout Kicks reduce the cooldown of Fists of Fury, Rising Sun Kick, Strike of the Windlord, and Whirling Dragon Punch by $s1 sec.
 Damage of Fists of Fury, Rising Sun Kick, Strike of the Windlord, and Whirling Dragon Punch increased by $w2%.
 
 Name             : Chi Harmony (id=423439) [Spell Family (53)] 
@@ -13021,7 +13036,7 @@ Effects          :
                    Affected Spells: Blackout Kick (100784), Blackout Kick (205523), Blackout Kick (228649)
                    Family Flags: 4
 Description      : $@spelldesc422891
-Tooltip          : Blackout Kick damage increased by $w1%.
+Tooltip          : Blackout Kick damage increased by $w1%.
 $?a422892[Cooldown of Fists of Fury, Rising Sun Kick, Strike of the Windlord, and Whirling Dragon Punch reduced by $422892s1 sec.][]
 
 Name             : Charred Dreams (id=425298) [Spell Family (53)] 
@@ -13088,7 +13103,7 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Misc Value 2: -11 | Target: Self (1)
 Description      : $@spelldesc422887
 Tooltip          : The next $w1 damage you Stagger will be prevented instead.
-Variables        : $absorb=${($AP*45.36)*(1+$@versadmg)}
+Variables        : $absorb=${($AP*45.36)*(1+$@versadmg)}
 
 
 Name             : Healing Elixir (id=427296) [Spell Family (53)] 
@@ -13363,8 +13378,8 @@ Effects          :
                    Base Value: 10 | Scaled Value: 10 | Target: Self (1)
                    Affected Spells: Tiger Palm (100780), Tiger Palm (331433), Glyph of Tiger Palm (468605)
                    Family Flags: 10
-Description      : Teachings of the Monastery has a $s1% chance to refund a charge when consumed. 
-
+Description      : Teachings of the Monastery has a $s1% chance to refund a charge when consumed. 
+
 The damage of Tiger Palm is increased by $s2%.
 
 Name             : Restore Balance (id=442719) [Spell Family (53), Passive] 
@@ -13483,14 +13498,14 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
 #8 (id=1160721)  : Apply Aura (6) | Mechanic Immunity (77)
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 26 | Target: Self (1)
-Description      : $?c2[The August Celestials empower you, causing you to radiate ${$443039s1*$s7} healing onto up to $s3 injured allies and ${$443038s1*$s7} Nature damage onto enemies within $s6 yds over $d, reduced beyond $s3 targets.][The August Celestials empower you, causing you to radiate ${$443038s1*$s7} Nature damage onto enemies and ${$443039s1*$s7} healing onto up to $s3 injured allies within $443038A2 yds over $d, reduced beyond $s3 targets.]
-
-You may move while channeling, but casting other healing or damaging spells cancels this effect.
+Description      : $?c2[The August Celestials empower you, causing you to radiate ${$443039s1*$s7} healing onto up to $s3 injured allies and ${$443038s1*$s7} Nature damage onto enemies within $s6 yds over $d, reduced beyond $s3 targets.][The August Celestials empower you, causing you to radiate ${$443038s1*$s7} Nature damage onto enemies and ${$443039s1*$s7} healing onto up to $s3 injured allies within $443038A2 yds over $d, reduced beyond $s3 targets.]
 
-Tooltip          : Channeling the power of the August Celestials, $?c2[healing $s3 nearby allies.]?c3[damaging nearby enemies.][]$?a443059[
-
-Damage taken reduced by $w2%.][]$?a443566[
-
+You may move while channeling, but casting other healing or damaging spells cancels this effect.
+
+Tooltip          : Channeling the power of the August Celestials, $?c2[healing $s3 nearby allies.]?c3[damaging nearby enemies.][]$?a443059[
+
+Damage taken reduced by $w2%.][]$?a443566[
+
 Movement speed increased by $w5%.][]
 
 Name             : Celestial Conduit (id=443038) [Spell Family (53)] 
@@ -13543,8 +13558,8 @@ Effects          :
 #2 (id=1138705)  : Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Effect 4 (32)
                    Base Value: 10 | Scaled Value: 10 | Misc Value: 32 | Misc Value 2: 3378 (Label) | Target: Self (1)
                    Affected Spells (Label): Celestial Conduit (443028)
-Description      : You heal for $s2% of your maximum health instantly when you activate Celestial Conduit and receive $s1% less damage for its duration. 
-
+Description      : You heal for $s2% of your maximum health instantly when you activate Celestial Conduit and receive $s1% less damage for its duration. 
+
 This effect lingers for an additional $448508d after Celestial Conduit ends.
 
 Name             : Courage of the White Tiger (id=443087) [Spell Family (53), Passive] 
@@ -13567,8 +13582,8 @@ Effects          :
 #2 (id=1138753)  : Apply Aura (6) | Dummy (4)
                    Base Value: 100 | Scaled Value: 100 | Target: Self (1)
                    Modified By: Windwalker Monk (1258122 effect#10), Mistweaver Monk (1258138 effect#23)
-Description      : $?c2[Tiger Palm, Vivify, and Sheilun's Gift have a chance to cause Xuen to claw a nearby enemy for $457917s1 Physical damage, healing a nearby ally for $s2% of the damage done.]?c3[Tiger Palm has a chance to cause Xuen to claw your target for $457917s1 Physical damage, healing a nearby ally for $s2% of the damage done.][Xuen claws your target for $457917s1 Physical damage, healing a nearby ally for $s2% of the damage done.]
-
+Description      : $?c2[Tiger Palm, Vivify, and Sheilun's Gift have a chance to cause Xuen to claw a nearby enemy for $457917s1 Physical damage, healing a nearby ally for $s2% of the damage done.]?c3[Tiger Palm has a chance to cause Xuen to claw your target for $457917s1 Physical damage, healing a nearby ally for $s2% of the damage done.][Xuen claws your target for $457917s1 Physical damage, healing a nearby ally for $s2% of the damage done.]
+
 $?c2[Invoke Yu'lon, the Jade Serpent or Invoke Chi-Ji, the Red Crane]?c3[Invoke Xuen, the White Tiger][Invoking a celestial] guarantees your next cast activates this effect.
 
 Name             : Courage of the White Tiger (id=443088) [Spell Family (53)] 
@@ -13702,8 +13717,8 @@ Attributes       : Passive (6), Can Proc From Procs (122)
 Effects          :
 #1 (id=1139104)  : Apply Aura (6) | Dummy (4)
                    Base Value: 8000 | Scaled Value: 8000 | Target: Self (1)
-Description      : $?c2[Thunder Focus Tea calls]?c3[Strike of the Windlord and Whirling Dragon Punch call][] upon Yu'lon to increase the cooldown recovery rate of $?c2[Renewing Mist, Rising Sun Kick, Life Cocoon, and Thunder Focus Tea]?c3[Fists of Fury, Strike of the Windlord, Rising Sun Kick, and Whirling Dragon Punch][] by $443421s2% for $?c2[${$s1/1000} sec]?c3[$443421d][].$?c3[ 
-
+Description      : $?c2[Thunder Focus Tea calls]?c3[Strike of the Windlord and Whirling Dragon Punch call][] upon Yu'lon to increase the cooldown recovery rate of $?c2[Renewing Mist, Rising Sun Kick, Life Cocoon, and Thunder Focus Tea]?c3[Fists of Fury, Strike of the Windlord, Rising Sun Kick, and Whirling Dragon Punch][] by $443421s2% for $?c2[${$s1/1000} sec]?c3[$443421d][].$?c3[ 
+
 The channel time of Fists of Fury is reduced by $443421s5% while Yu'lon is active.][]
 
 Name             : Heart of the Jade Serpent (id=443421) [Spell Family (53)] 
@@ -13721,7 +13736,8 @@ Labels           : 16: Class Spells
 Attributes       : No Aura Cancel (31), Do Not Display Range (126), Aura Points On Client (268), Allow Class Ability Procs (416), Nameplate Personal Buffs/Debuffs (423)
 Effects          :
 #1 (id=1139298)  : Summon Guardian (28) | Attributes: Position is facing relative (1)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 221167 | Misc Value 2: 719 | Target: at Self (18)
+                   Base Value: 1 | Scaled Value: 1 | Summon NPC ID: 221167 | Summon Properties ID: 719 | Control Type: None (0) | Slot: None (0) | Target: at Self (18)
+                   Summon Flags: Only Visible To Summoner (4)
 #2 (id=1139299)  : Apply Aura (6) | Modify Cooldown Recharge Rate% (286)
                    Base Value: 75 | Scaled Value: 75 | Target: Self (1)
                    Affected Spells: Rising Sun Kick (107428), Fists of Fury (113656), Thunder Focus Tea (116680), Life Cocoon (116849), Fists of Fury (120086), Whirling Dragon Punch (152175), Whirling Dragon Punch (158221), Rising Sun Kick (185099), Fists of Fury (232055), Glory of the Dawn (392959), Strike of the Windlord (392983), Strike of the Windlord (395519), Strike of the Windlord (395521), Whirling Dragon Punch (451767), Rushing Wind Kick (467307), Rushing Wind Kick (468179)
@@ -13748,10 +13764,10 @@ Effects          :
 #9 (id=1319821)  : Apply Aura (6) | Modify Charge Cooldown Recharge Rate% (Category) (148)
                    Base Value: 75 | Scaled Value: 75 | Misc Value: 1518 (Category) | Target: Self (1)
                    Affected Spells (Category): Rising Sun Kick (107428), Rushing Wind Kick (467307)
-Description      : $@spelldesc443294
+Description      : $@spelldesc443294
 
-Tooltip          : Yu'lon is increasing the cooldown recovery rate of $?c2[Renewing Mist, Rising Sun Kick, Life Cocoon, and Thunder Focus Tea]?c3[Fists of Fury, Strike of the Windlord, Rising Sun Kick, and Whirling Dragon Punch][] by $w2%.$?a1236382[
-
+Tooltip          : Yu'lon is increasing the cooldown recovery rate of $?c2[Renewing Mist, Rising Sun Kick, Life Cocoon, and Thunder Focus Tea]?c3[Fists of Fury, Strike of the Windlord, Rising Sun Kick, and Whirling Dragon Punch][] by $w2%.$?a1236382[
+
 Haste increased by $w8%.][]
 
 Name             : Heart of the Jade Serpent (id=443424) [Spell Family (53)] 
@@ -13771,7 +13787,7 @@ Aura Interrupt   : Change Specialization (38), Raid Encounter Start or M+ Start 
 Effects          :
 #1 (id=1139306)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
-Description      : $@spelldesc443294
+Description      : $@spelldesc443294
 
 Tooltip          : Gathering Yu'lon's energy.
 
@@ -13793,7 +13809,7 @@ Aura Interrupt   : Change Specialization (38), Raid Encounter Start or M+ Start 
 Effects          :
 #1 (id=1139468)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
-Description      : $@spelldesc443294
+Description      : $@spelldesc443294
 
 Tooltip          : Gathering Yu'lon's energy.
 
@@ -13813,7 +13829,7 @@ Effects          :
 #1 (id=1139568)  : Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Effect 5 (33)
                    Base Value: 75 | Scaled Value: 75 | Misc Value: 33 | Misc Value 2: 3378 (Label) | Target: Self (1)
                    Affected Spells (Label): Celestial Conduit (443028)
-Description      : Your movement speed is increased by $s1% during Celestial Conduit and by $443569s1% for $443569d after being assisted by any Celestial.
+Description      : Your movement speed is increased by $s1% during Celestial Conduit and by $443569s1% for $443569d after being assisted by any Celestial.
 
 
 Name             : Chi-Ji's Swiftness (id=443569) [Spell Family (53)] 
@@ -13845,18 +13861,18 @@ Attributes       : Passive (6), Extra Initial Period (169)
 Effects          :
 #1 (id=1139581)  : Apply Aura (6) | Periodic Dummy (226): every 8 seconds
                    Base Value: 2 | Scaled Value: 2 | Target: Self (1)
-Description      : You switch between alignments every $t1 sec, increasing a corresponding secondary stat by $443572s1%.
-
-|cFFFFFFFFCrane Stance|r:
-Haste
-
-|cFFFFFFFFTiger Stance|r:
-Critical Strike
-
-|cFFFFFFFFOx Stance|r:
-Versatility
-
-|cFFFFFFFFSerpent Stance|r: 
+Description      : You switch between alignments every $t1 sec, increasing a corresponding secondary stat by $443572s1%.
+
+|cFFFFFFFFCrane Stance|r:
+Haste
+
+|cFFFFFFFFTiger Stance|r:
+Critical Strike
+
+|cFFFFFFFFOx Stance|r:
+Versatility
+
+|cFFFFFFFFSerpent Stance|r: 
 Mastery
 
 Name             : Crane Stance (id=443572) [Spell Family (53)] 
@@ -13940,8 +13956,8 @@ Attributes       : Passive (6)
 Effects          :
 #1 (id=1139615)  : Apply Aura (6) | Dummy (4)
                    Base Value: 200 | Scaled Value: 200 | Target: Self (1)
-Description      : Celestial Conduit can be recast once during its duration to call upon all of the August Celestials to assist you at $s1% effectiveness.
-
+Description      : Celestial Conduit can be recast once during its duration to call upon all of the August Celestials to assist you at $s1% effectiveness.
+
 Unity Within is automatically cast when Celestial Conduit ends if not used before expiration.
 
 Name             : Unity Within (id=443591) [Spell Family (53)] 
@@ -14008,7 +14024,8 @@ Labels           : 16: Class Spells
 Attributes       : No Aura Cancel (31), Do Not Display Range (126), Aura Points On Client (268), Allow Class Ability Procs (416), Nameplate Personal Buffs/Debuffs (423)
 Effects          :
 #1 (id=1139673)  : Summon Guardian (28) | Attributes: Position is facing relative (1)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 221167 | Misc Value 2: 719 | Target: at Self (18)
+                   Base Value: 1 | Scaled Value: 1 | Summon NPC ID: 221167 | Summon Properties ID: 719 | Control Type: None (0) | Slot: None (0) | Target: at Self (18)
+                   Summon Flags: Only Visible To Summoner (4)
 #2 (id=1139674)  : Apply Aura (6) | Modify Cooldown Recharge Rate% (286)
                    Base Value: 150 | Scaled Value: 150 | Target: Self (1)
                    Affected Spells: Rising Sun Kick (107428), Fists of Fury (113656), Thunder Focus Tea (116680), Life Cocoon (116849), Fists of Fury (120086), Whirling Dragon Punch (152175), Whirling Dragon Punch (158221), Rising Sun Kick (185099), Fists of Fury (232055), Glory of the Dawn (392959), Strike of the Windlord (392983), Strike of the Windlord (395519), Strike of the Windlord (395521), Whirling Dragon Punch (451767), Rushing Wind Kick (467307), Rushing Wind Kick (468179)
@@ -14035,10 +14052,10 @@ Effects          :
 #9 (id=1319819)  : Apply Aura (6) | Modify Charge Cooldown Recharge Rate% (Category) (148)
                    Base Value: 150 | Scaled Value: 150 | Misc Value: 1518 (Category) | Target: Self (1)
                    Affected Spells (Category): Rising Sun Kick (107428), Rushing Wind Kick (467307)
-Description      : $@spelldesc443294
+Description      : $@spelldesc443294
 
-Tooltip          : Yu'lon is increasing the cooldown recovery rate of $?c2[Renewing Mist, Rising Sun Kick, Life Cocoon, and Thunder Focus Tea]?c3[Fists of Fury, Strike of the Windlord, Rising Sun Kick, and Whirling Dragon Punch][] by $w2%.$?a1236382[
-
+Tooltip          : Yu'lon is increasing the cooldown recovery rate of $?c2[Renewing Mist, Rising Sun Kick, Life Cocoon, and Thunder Focus Tea]?c3[Fists of Fury, Strike of the Windlord, Rising Sun Kick, and Whirling Dragon Punch][] by $w2%.$?a1236382[
+
 Haste increased by $w8%.][]
 
 Name             : Yu'lon's Knowledge (id=443625) [Spell Family (53), Passive] 
@@ -14075,8 +14092,8 @@ Effects          :
                    Base Value: 2 | Scaled Value: 2 | Target: Self (1)
 #2 (id=1143607)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
-Description      : Rising Sun Kick now kicks up a Gust of Mist to heal $s1 $Lally:allies; within $446264A2 yds for $191894s1. 
-
+Description      : Rising Sun Kick now kicks up a Gust of Mist to heal $s1 $Lally:allies; within $446264A2 yds for $191894s1. 
+
 Spinning Crane Kick and Blackout Kick have a chance to kick up a Gust of Mist to heal $s2 $Lally:allies; within $446264A2 yds for $191894s1. 
 
 Name             : Crane Style (id=446264) [Spell Family (53)] 
@@ -14191,8 +14208,8 @@ Effects          :
                    Family Flags: 48, 102
                    Modified By: Lotus Infusion (458431 effect#1)
 Description      : $@spelldesc115151
-Tooltip          : Restores $w1 health every $t1 sec.
-
+Tooltip          : Restores $w1 health every $t1 sec.
+
 Healing taken from $@auracaster increased by $w2%.
 
 Name             : Jade Sanctuary (id=448508) [Spell Family (53)] 
@@ -14263,8 +14280,8 @@ Effects          :
                    Affected Spells: Tiger Palm (100780), Blackout Kick (100784), Spinning Crane Kick (107270), Fists of Fury (113656), Soothing Mist (115175), Breath of Fire (115181), Fortifying Brew (115203), Mana Tea (115294), Ironskin Brew (115308), Revival (115310), Black Ox Brew (115399), Vivify (116670), Thunder Focus Tea (116680), Fists of Fury (117418), Crackling Jade Lightning (117952), Purifying Brew (119582), Renewing Mist (119611), Keg Smash (121253), Flying Serpent Kick (123586), Chi Burst (123986), Zen Pulse (124081), Enveloping Mist (124682), Chi Burst (130654), Chi Wave (132463), Chi Wave (132467), Chi Burst (148135), Rushing Jade Wind (148187), Whirling Dragon Punch (158221), Rising Sun Kick (185099), Gust of Mists (191894), Special Delivery (196733), Zen Pulse (198487), Soothing Mist (198533), Song of Chi-Ji (198898), Blackout Kick (205523), Soothing Mist (209525), Stomp (227291), Surging Mist (227344), Blackout Kick (228649), Chi Burst (261682), Overflowing Mists (273354), Enveloping Mist (274062), Strength of Spirit (274774), Rising Mist (274912), Sunrise Technique (275673), Burst of Life (278564), Glory of the Dawn (288636), Revival (297850), Weapons of Order (311123), Expel Harm (322101), Ironskin Brew (322119), Celestial Brew (322507), Exploding Keg (325153), Enveloping Breath (325209), Faeline Stomp (327264), Gust of Mists (328748), Spinning Crane Kick (330903), Keg Smash (330911), Tiger Palm (331433), Yu'lon's Whisper (337268), Chi Explosion (337342), Tear of Morning (337993), Soothing Breath (343737), Gust of Mists (343819), Faeline Stomp (345727), Enveloping Breath (358560), Tear of Morning (387995), Yu'lon's Whisper (388044), Jadefire Stomp (388201), Jadefire Stomp (388207), Overflowing Mists (388514), Zen Pulse (388609), Restoral (388615), Zen Pulse (388668), Exploding Keg (388867), Glory of the Dawn (392959), Chi Explosion (393056), Thunderfist (393566), Strike of the Windlord (395519), Strike of the Windlord (395521), Burst of Life (399230), Sheilun's Gift (399491), Thunderous Focus Tea (407058), Press the Advantage (418360), Invigorating Mists (425804), Celestial Conduit (443038), Celestial Conduit (443039), Courage of the White Tiger (443088), Strength of the Black Ox (443127), Flight of the Red Crane (443611), Renewing Mist (448430), Flurry Strike (450617), Flurry Strike (451250), Mantra of Purity (451452), Whirling Dragon Punch (451767), Dual Threat (451839), Expel Harm (451968), Flurry of Xuen (452130), Courage of the White Tiger (457917), Chi Burst (461404), Rushing Wind Kick (468179), Glyph of Tiger Palm (468605), Insurance! (1215544), Insurance! (1215545), Slicing Winds (1217411), Renewing Mist (1238851), Celestial Infusion (1241059), Stomp (1242373), Jadefire Stomp (1248815), Spinning Crane Kick (1250999), Empty the Cellar (1262765), Awakening Spirit (1263631), Celestial Flames (1263667), Silent Sanctuary (1266720), Rushing Wind Kick (1269159), Harmonic Surge (1271011), Harmonic Surge (1271045), Zenith Stomp (1272696)
                    Family Flags: 24, 26, 36, 38, 48, 53, 79, 103, 113, 114
 Description      : $@spelldesc449582
-Tooltip          : You may jump twice to dash forward a short distance.$?a474441[
-
+Tooltip          : You may jump twice to dash forward a short distance.$?a474441[
+
 Can cast while moving.][]
 
 Name             : Crackling Jade Shock (id=449891) [Spell Family (53)] 
@@ -14539,8 +14556,8 @@ Effects          :
                    Base Value: 8 | Scaled Value: 8 | Target: Self (1)
 #9 (id=1293371)  : Apply Aura (6) | Dummy (4)
                    Base Value: 20 | Scaled Value: 20 | Target: Self (1)
-Description      : Store vitality from $?a137023[$s1%][$s2%] of your damage dealt and $?a137023[$s3%][$s4%] of your $?a137023[effective ][]healing.$?a137024[ Vitality stored from overhealing is reduced.][]
-
+Description      : Store vitality from $?a137023[$s1%][$s2%] of your damage dealt and $?a137023[$s3%][$s4%] of your $?a137023[effective ][]healing.$?a137024[ Vitality stored from overhealing is reduced.][]
+
 For $450711d after casting $?a137023[Celestial Brew or Celestial Infusion][Thunder Focus Tea] your spells and abilities draw upon the stored vitality to deal $s6% additional $?a137023[damage over $450763d][healing over $450769d].
 
 Name             : Wind's Reach (id=450514) [Spell Family (53), Passive] 
@@ -14563,8 +14580,8 @@ Effects          :
 #3 (id=1150472)  : Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Duration (1)
                    Base Value: 3000 | Scaled Value: 3000 | Misc Value: 1 | Misc Value 2: 3533 (Label) | Target: Self (1)
                    Affected Spells (Label): Crashing Momentum (450342)
-Description      : The range of Disable is increased by $s1 yds.
- 
+Description      : The range of Disable is increased by $s1 yds.
+ 
 The duration of Crashing Momentum is increased by ${$s3/1000} sec and its snare now reduces movement speed by an additional $s2%.
 
 Name             : Bounding Agility (id=450520) [Spell Family (53), Passive] 
@@ -14637,10 +14654,10 @@ Effects          :
                    Base Value: 100 | Scaled Value: 100 | Target: Self (1)
 #3 (id=1293357)  : Apply Aura (6) | Dummy (4)
                    Base Value: 50 | Scaled Value: 50 | Target: Self (1)
-Description      : When Aspect of Harmony $?a450870[deals damage or heals]?a137023[deals damage][heals], it has a chance to spread to a nearby $?a450870[target]?a137023[enemy][ally]. When you directly $?a450870[attack or heal]?a137023[attack][heal] an affected target, it has a chance to intensify, withdrawing additional vitality to increase its effect by up to $450508s9%.
-
-$?a137023[Keg Smash][Vivify] no longer contributes vitality. While Aspect of Harmony is not active, $?a137023[Keg Smash][Vivify] instead draws on available vitality to deal an additional $s2% $?a137023[damage over $1292919d][healing over $1292922d].
-
+Description      : When Aspect of Harmony $?a450870[deals damage or heals]?a137023[deals damage][heals], it has a chance to spread to a nearby $?a450870[target]?a137023[enemy][ally]. When you directly $?a450870[attack or heal]?a137023[attack][heal] an affected target, it has a chance to intensify, withdrawing additional vitality to increase its effect by up to $450508s9%.
+
+$?a137023[Keg Smash][Vivify] no longer contributes vitality. While Aspect of Harmony is not active, $?a137023[Keg Smash][Vivify] instead draws on available vitality to deal an additional $s2% $?a137023[damage over $1292919d][healing over $1292922d].
+
 Vitality stored by other abilities is increased by $s3%.
 
 Name             : Aspect of Harmony (id=450531) [Spell Family (53)] 
@@ -14759,12 +14776,12 @@ Effects          :
                    Base Value: 90 | Scaled Value: 90 | Trigger Spell: 450586 | Target: Self (1)
 #5 (id=1150588)  : Apply Aura (6) | Periodic Dummy (226): every 1 seconds
                    Base Value: 35 | Scaled Value: 35 | Target: Self (1)
-Description      : You gain a bonus effect based on your current health.
-
-Above $s1% health: Movement speed increased by $450574s1%. This bonus stacks with similar effects.
-
-Between $s1% and $s2% health: Damage taken reduced by $450572s1%.
-
+Description      : You gain a bonus effect based on your current health.
+
+Above $s1% health: Movement speed increased by $450574s1%. This bonus stacks with similar effects.
+
+Between $s1% and $s2% health: Damage taken reduced by $450572s1%.
+
 Below $s2% health: Healing received increased by $450571s1%. 
 
 Name             : Flow of Chi (id=450571) [Spell Family (53)] 
@@ -15337,9 +15354,9 @@ Effects          :
                    Base Value: 35 | Scaled Value: 35 | Target: Self (1)
                    Affected Spells: Keg Smash (121253)
                    Family Flags: 57
-Description      : Auto attack critical strikes generate double the amount of Flurry Charges.
-
-$?c3[Fists of Fury damage increased by $s2%.][
+Description      : Auto attack critical strikes generate double the amount of Flurry Charges.
+
+$?c3[Fists of Fury damage increased by $s2%.][
 Keg Smash damage increased by $s3%.]
 
 Name             : Efficient Training (id=450989) [Spell Family (53), Passive] 
@@ -15376,7 +15393,7 @@ Effects          :
                    Base Value: -25000 | Scaled Value: -25000 | Misc Value: 11 | Target: Self (1)
                    Affected Spells: Invoke Xuen, the White Tiger (123904), Invoke Niuzao, the Black Ox (132578), Invoke Yu'lon, the Jade Serpent (322118), Invoke Chi-Ji, the Red Crane (325197), Invoke Niuzao, the Black Ox (395267)
                    Family Flags: 3
-Description      : Energy spenders deal an additional $s1% damage.
+Description      : Energy spenders deal an additional $s1% damage.
 The cooldown of $?c1[Invoke Niuzao, the Black Ox is reduced by ${$s6/-1000} sec][Zenith is reduced by ${$s4/-1000} sec].
 
 Name             : Martial Precision (id=450990) [Spell Family (53), Passive] 
@@ -15408,8 +15425,8 @@ Attributes       : Passive (6), Can Proc From Procs (122), Not In Spellbook (143
 Effects          :
 #1 (id=1151273)  : Apply Aura (6) | Proc Trigger Spell (42): Whirling Steel
                    Base Value: 50 | Scaled Value: 50 | Trigger Spell: 451214 | Target: Self (1)
-Description      : When your health drops below $s1%, summon Whirling Steel, increasing your parry chance and avoidance by $451214s1% for $451214d.
-
+Description      : When your health drops below $s1%, summon Whirling Steel, increasing your parry chance and avoidance by $451214s1% for $451214d.
+
 This effect can not occur more than once every $proccooldown sec.
 
 Name             : Predictive Training (id=450992) [Spell Family (53), Passive] 
@@ -15748,7 +15765,7 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Misc Value 2: -11 | Target: Self (1)
 Description      : $@spelldesc451036
 Tooltip          : The next $w1 damage you Stagger will be prevented instead.
-Variables        : $absorb=${($AP*45.36)*(1+$@versadmg)}
+Variables        : $absorb=${($AP*45.36)*(1+$@versadmg)}
 
 
 Name             : Momentum Boost (id=451294) [Spell Family (53), Passive] 
@@ -15765,8 +15782,8 @@ Attributes       : Passive (6)
 Effects          :
 #1 (id=1151789)  : Apply Aura (6) | Proc Trigger Spell (42): Momentum Boost
                    Base Value: 100 | Scaled Value: 100 | Trigger Spell: 451297 | Target: Self (1)
-Description      : Fists of Fury's damage is increased by $s1% of your haste and Fists of Fury does $451297s1% more damage each time it deals damage, resetting when Fists of Fury ends.
-
+Description      : Fists of Fury's damage is increased by $s1% of your haste and Fists of Fury does $451297s1% more damage each time it deals damage, resetting when Fists of Fury ends.
+
 Your auto attack speed is increased by $451298s1% for $451298d after Fists of Fury ends.
 
 Name             : Momentum Boost (id=451297) [Spell Family (53)] 
@@ -15823,7 +15840,7 @@ Effects          :
                    Base Value: 12 | Scaled Value: 12
 Description      : $@spelldesc451029
 Tooltip          : Absorbing $w1 damage.
-Variables        : $shield=${($SP*11)*(1+$@versadmg)}
+Variables        : $shield=${($SP*11)*(1+$@versadmg)}
 $newshield=${$MHP*$s2/100*(1+$@versadmg)}
 
 Name             : Mantra of Purity (id=451452) [Spell Family (53)] 
@@ -16012,8 +16029,8 @@ Effects          :
                    Affected Spells (Label): Teachings of the Monastery (202090)
 #4 (id=1152741)  : Apply Aura (6) | Dummy (4)
                    Base Value: 8 | Scaled Value: 8 | PvP Coefficient: 0.75 | Target: Self (1)
-Description      : Strike of the Windlord and Whirling Dragon Punch grant $s1 stacks of Teachings of the Monastery.
-
+Description      : Strike of the Windlord and Whirling Dragon Punch grant $s1 stacks of Teachings of the Monastery.
+
 Teachings of the Monastery can now stack up to $s4 times.
 
 Name             : Singularly Focused Jade (id=451573) [Spell Family (53), Passive] 
@@ -16180,10 +16197,10 @@ Effects          :
 #2 (id=1152791)  : Dummy (3)
                    Base Value: 10 | Scaled Value: 10 | Target: Self (1)
                    Modified By: Mistweaver Monk (1258138 effect#15)
-Description      : Expel negative chi from your body, healing for $s1 and dealing $s2% of the amount healed as Nature damage to an enemy within $115129A1 yards.$?s322102[
-
-Draws in the positive chi of all your Healing Spheres to increase the healing of Expel Harm.][]$?s342928[
-
+Description      : Expel negative chi from your body, healing for $s1 and dealing $s2% of the amount healed as Nature damage to an enemy within $115129A1 yards.$?s322102[
+
+Draws in the positive chi of all your Healing Spheres to increase the healing of Expel Harm.][]$?s342928[
+
 |cFFFFFFFFGenerates ${$s3+$342928s2} Chi.][]
 
 Name             : Coalescence (id=452058) [Spell Family (53)] 
@@ -16269,8 +16286,8 @@ Effects          :
                    Base Value: 10 | Scaled Value: 10 | Target: Self (1)
 #2 (id=1160527)  : Apply Aura (6) | Dummy (4)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
-Description      : Your spells and abilities have a chance to activate Flurry of Xuen, unleashing a barrage of deadly swipes to deal ${$452130s1*$s1} Physical damage in a $452130A1 yd cone, damage reduced beyond $s2 targets.
-
+Description      : Your spells and abilities have a chance to activate Flurry of Xuen, unleashing a barrage of deadly swipes to deal ${$452130s1*$s1} Physical damage in a $452130A1 yd cone, damage reduced beyond $s2 targets.
+
 Invoking Xuen, the White Tiger activates Flurry of Xuen.
 
 Name             : Coalescence (id=452168) [Spell Family (53)] 
@@ -16471,8 +16488,8 @@ Effects          :
                    Base Value: 3000 | Scaled Value: 3000 | PvP Coefficient: 0.5 | Target: Self (1)
 #2 (id=1157146)  : Apply Aura (6) | Dummy (4)
                    Base Value: 3000 | Scaled Value: 3000 | PvP Coefficient: 0.5 | Target: Self (1)
-Description      : Vivify extends the duration of Renewing Mist and Enveloping Mist on its primary target by ${$s1/1000}.1 sec, up to ${$s2/1000}.1 sec.
-
+Description      : Vivify extends the duration of Renewing Mist and Enveloping Mist on its primary target by ${$s1/1000}.1 sec, up to ${$s2/1000}.1 sec.
+
 
 
 Name             : Monk Mistweaver 11.0 Class Set 2pc (id=453628) [Spell Family (53), Passive, Hidden] 
@@ -16779,7 +16796,7 @@ Aura Interrupt   : Change Specialization (38), Raid Encounter Start or M+ Start 
 Effects          :
 #1 (id=1160525)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
-Description      : $@spelldesc443294
+Description      : $@spelldesc443294
 
 Tooltip          : Your next Strike of the Windlord also summons Yu'lon to assist you.
 
@@ -16998,9 +17015,9 @@ Attributes       : Passive (6), Can Proc From Procs (122), Hide Passive From Too
 Effects          :
 #1 (id=1168206)  : Apply Aura (6) | Proc Trigger Spell (42): Chi Burst
                    Base Value: 40 | Scaled Value: 40 | Trigger Spell: 460490 | Target: Self (1)
-Description      : Your damaging spells and abilities have a chance to activate Chi Burst, allowing you to hurl a torrent of Chi energy up to $s1 yds forward, dealing $148135s1 Nature damage to all enemies, and $130654s1 healing to the Monk and all allies in its path. Healing and damage reduced beyond $123986s1 targets.
-$?c1[
-
+Description      : Your damaging spells and abilities have a chance to activate Chi Burst, allowing you to hurl a torrent of Chi energy up to $s1 yds forward, dealing $148135s1 Nature damage to all enemies, and $130654s1 healing to the Monk and all allies in its path. Healing and damage reduced beyond $123986s1 targets.
+$?c1[
+
 Casting Chi Burst does not prevent avoiding attacks.][]
 
 Name             : Chi Burst (id=460490) [Spell Family (53)] 
@@ -17049,14 +17066,14 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Misc Value: 1315 | Target: at Self (18)
 #3 (id=1169825)  : Dummy (3)
                    Base Value: 2 | Scaled Value: 2 | Target: Self (1)
-Description      : Hurls a torrent of Chi energy up to $460485s1 yds forward, dealing $148135s1 Nature damage to all enemies, and $130654s1 healing to the Monk and all allies in its path. Healing and damage reduced beyond $s1 targets.
-$?c1[
-
+Description      : Hurls a torrent of Chi energy up to $460485s1 yds forward, dealing $148135s1 Nature damage to all enemies, and $130654s1 healing to the Monk and all allies in its path. Healing and damage reduced beyond $s1 targets.
+$?c1[
+
 Casting Chi Burst does not prevent avoiding attacks.][]
-Variables        : $dmgMult=$?a103985[${1.1}][${1.0}]
-$healMult=$?a115070[${1.2}][${1.0}]
-$damage=${$148135m1+$<dmgMult>*$AP*2.75*(1+$@versadmg)}
-$healing=${$130654m1+$<healMult>*$AP*4.125*(1+$@versadmg)}
+Variables        : $dmgMult=$?a103985[${1.1}][${1.0}]
+$healMult=$?a115070[${1.2}][${1.0}]
+$damage=${$148135m1+$<dmgMult>*$AP*2.75*(1+$@versadmg)}
+$healing=${$130654m1+$<healMult>*$AP*4.125*(1+$@versadmg)}
 
 
 Name             : Brewmaster Monk (id=462087) [Spell Family (53), Passive, Hidden] 
@@ -17180,8 +17197,8 @@ Effects          :
                    Affected Spells (Label): Ancient Teachings (388023)
 #2 (id=1241878)  : Apply Aura (6) | Modify Total Stat% (137)
                    Base Value: 8 | Scaled Value: 8 | Stat: Sta | Target: Self (1)
-Description      : Ancient Teachings transfers an additional $s1% damage to healing.
-
+Description      : Ancient Teachings transfers an additional $s1% damage to healing.
+
 Your Stamina is increased by $s2%.
 
 Name             : Rushing Wind Kick (id=467307) [Spell Family (53)] 
@@ -17208,8 +17225,8 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
 #3 (id=1280794)  : Dummy (3)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
-Description      : Kick up a powerful gust of wind, dealing $468179s1 Nature damage in a $468179a1 yd cone to enemies in front of you, split evenly among them. Damage is increased by $s1% for each target hit, up to ${$s1*$s2}%.
-
+Description      : Kick up a powerful gust of wind, dealing $468179s1 Nature damage in a $468179a1 yd cone to enemies in front of you, split evenly among them. Damage is increased by $s1% for each target hit, up to ${$s1*$s2}%.
+
 $?c2[Heals up to $s3 allies affected by your heal over time effects for $1269159s1.][]
 
 Name             : Jade Empowerment (id=467316) [Spell Family (53), Passive] 
@@ -17319,15 +17336,15 @@ Effects          :
 #1 (id=1182423)  : Dummy (3)
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | AP Coefficient: 0.27027 | PvP Coefficient: 1.3 | Target: Self (1)
 Description      : $@spelldesc100780
-Variables        : $stnc=$?a103985[${1.05*(1+$@versadmg)}][${1.0*(1+$@versadmg)}]
-$dwm=$?a108561|a115697[${1}][${0.857143}]
-$offm=$?a108561|a115697[${0}][${1}]
-
-$offlow=$?s121278[${$mwb/2/$mws}][${$owb/2/$ows}]
-$offhigh=$?s121278[${$MWB/2/$mws}][${$OWB/2/$ows}]
-
-$low=${$<stnc>*($<dwm>*(($mwb)/($MWS)+$<offm>*$<offlow>)+$AP/3.5-1)}
-$high=${$<stnc>*($<dwm>*(($MWB)/($MWS)+$<offm>*$<offhigh>)+$AP/3.5+1)}
+Variables        : $stnc=$?a103985[${1.05*(1+$@versadmg)}][${1.0*(1+$@versadmg)}]
+$dwm=$?a108561|a115697[${1}][${0.857143}]
+$offm=$?a108561|a115697[${0}][${1}]
+
+$offlow=$?s121278[${$mwb/2/$mws}][${$owb/2/$ows}]
+$offhigh=$?s121278[${$MWB/2/$mws}][${$OWB/2/$ows}]
+
+$low=${$<stnc>*($<dwm>*(($mwb)/($MWS)+$<offm>*$<offlow>)+$AP/3.5-1)}
+$high=${$<stnc>*($<dwm>*(($MWB)/($MWS)+$<offm>*$<offhigh>)+$AP/3.5+1)}
 
 
 Name             : Flurry Strikes (id=470670) [Spell Family (53)] 
@@ -17426,8 +17443,8 @@ Effects          :
 #2 (id=1198517)  : Apply Aura (6) | Dummy (4)
                    Base Value: 40 | Scaled Value: 40 | Target: Targeted Ally (21)
 Description      : $@spelldesc1215502
-Tooltip          : Healing $s1 every $t sec.
-
+Tooltip          : Healing $s1 every $t sec.
+
 |cFFFFFFFFInsurance!|r is consumed to heal for $1215518s1 if brought below $s2% health.
 
 Name             : Insurance! (id=1215518) [Spell Family (7)] 
@@ -17489,8 +17506,8 @@ Effects          :
 #2 (id=1198568)  : Apply Aura (6) | Dummy (4)
                    Base Value: 40 | Scaled Value: 40 | Target: Targeted Ally (21)
 Description      : $@spelldesc1215502
-Tooltip          : Healing $s1 every $t sec.
-
+Tooltip          : Healing $s1 every $t sec.
+
 |cFFFFFFFFInsurance!|r is consumed to heal for $1215545s1 if brought below $s2% health.
 
 Name             : Insurance! (id=1215545) [Spell Family (53)] 
@@ -17563,8 +17580,8 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1198819)  : Apply Aura (6) | Dummy (4)
                    Base Value: 1 | Scaled Value: 1 | Target: Self (1)
-Description      : Fists of Fury applies $s1 $Lstack:stacks; of|cFFFFFFFF Winning Streak!|r when cast and when finished channeling completely. The damage of your next Fists of Fury is increased by $1216498s1% per stack when|cFFFFFFFF Winning Streak!|r is removed.
-
+Description      : Fists of Fury applies $s1 $Lstack:stacks; of|cFFFFFFFF Winning Streak!|r when cast and when finished channeling completely. The damage of your next Fists of Fury is increased by $1216498s1% per stack when|cFFFFFFFF Winning Streak!|r is removed.
+
 Your |cFFFFFFFF Winning Streak!|r is always removed once it reaches max stacks.
 
 Name             : Monk Brewmaster 11.1 Class Set 2pc (id=1215996) [Spell Family (53), Passive, Hidden] 
@@ -17785,8 +17802,8 @@ Effects          :
                    Base Value: 3 | Scaled Value: 3 | Target: Self (1)
 #3 (id=1203485)  : Apply Aura (6) | Dummy (4)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
-Description      : Envelop yourself in razor-sharp winds, then lunge forward dealing $1217411s1 Nature damage to enemies in your path. Damage reduced beyond $s3 enemies.
-
+Description      : Envelop yourself in razor-sharp winds, then lunge forward dealing $1217411s1 Nature damage to enemies in your path. Damage reduced beyond $s3 enemies.
+
 Hold to increase lunge distance.
 
 Name             : Luck of the Draw! (id=1217990) [Spell Family (53)] 
@@ -17939,8 +17956,8 @@ Attributes       : Is Ability (4), Spellbook Hidden Until Overridden (335), Allo
 Effects          :
 #1 (id=1220649)  : Dummy (3)
                    Base Value: 25 | Scaled Value: 25 | Target: Current Target (25)
-Description      : Casts damaging abilities for use in combat, rotating through them based on priority.
-
+Description      : Casts damaging abilities for use in combat, rotating through them based on priority.
+
 The global cooldown of abilities used through the Single-Button Assistant is $s1% longer.
 
 Name             : Recuperate (id=1231411) 
@@ -18034,10 +18051,10 @@ Effects          :
                    Family Flags: 48, 102
                    Modified By: Lotus Infusion (458431 effect#1)
 Description      : $@spelldesc115151
-Tooltip          : Restores $w1 health every $t1 sec.$?a448392[
-
-Healing received from $@auracaster increased by $457013s1% for the first $457013d.][]$?e1[
-
+Tooltip          : Restores $w1 health every $t1 sec.$?a448392[
+
+Healing received from $@auracaster increased by $457013s1% for the first $457013d.][]$?e1[
+
 Healing received from $@auracaster increased by $w2%.][]
 
 Name             : Jade Serpent's Blessing (id=1238901) [Spell Family (53)] 
@@ -18071,7 +18088,8 @@ Labels           : 16: Class Spells
 Attributes       : No Aura Cancel (31), Do Not Display Range (126), Aura Points On Client (268), Allow Class Ability Procs (416), Nameplate Personal Buffs/Debuffs (423)
 Effects          :
 #1 (id=1236270)  : Summon Guardian (28) | Attributes: Position is facing relative (1)
-                   Base Value: 1 | Scaled Value: 1 | Misc Value: 221167 | Misc Value 2: 719 | Target: at Self (18)
+                   Base Value: 1 | Scaled Value: 1 | Summon NPC ID: 221167 | Summon Properties ID: 719 | Control Type: None (0) | Slot: None (0) | Target: at Self (18)
+                   Summon Flags: Only Visible To Summoner (4)
 #2 (id=1236271)  : Apply Aura (6) | Modify Cooldown Recharge Rate% (286)
                    Base Value: 75 | Scaled Value: 75 | PvP Coefficient: 0.33 | Target: Self (1)
                    Affected Spells: Rising Sun Kick (107428), Fists of Fury (113656), Thunder Focus Tea (116680), Life Cocoon (116849), Fists of Fury (120086), Whirling Dragon Punch (152175), Whirling Dragon Punch (158221), Rising Sun Kick (185099), Fists of Fury (232055), Glory of the Dawn (392959), Strike of the Windlord (392983), Strike of the Windlord (395519), Strike of the Windlord (395521), Whirling Dragon Punch (451767), Rushing Wind Kick (467307), Rushing Wind Kick (468179)
@@ -18098,10 +18116,10 @@ Effects          :
 #9 (id=1319811)  : Apply Aura (6) | Modify Charge Cooldown Recharge Rate% (Category) (148)
                    Base Value: 75 | Scaled Value: 75 | PvP Coefficient: 0.33 | Misc Value: 1518 (Category) | Target: Self (1)
                    Affected Spells (Category): Rising Sun Kick (107428), Rushing Wind Kick (467307)
-Description      : $@spelldesc443294
+Description      : $@spelldesc443294
 
-Tooltip          : Yu'lon is increasing the cooldown recovery rate of $?c2[Renewing Mist, Rising Sun Kick, Life Cocoon, and Thunder Focus Tea]?c3[Fists of Fury, Strike of the Windlord, Rising Sun Kick, and Whirling Dragon Punch][] by $w2%.$?a1236382[
-
+Tooltip          : Yu'lon is increasing the cooldown recovery rate of $?c2[Renewing Mist, Rising Sun Kick, Life Cocoon, and Thunder Focus Tea]?c3[Fists of Fury, Strike of the Windlord, Rising Sun Kick, and Whirling Dragon Punch][] by $w2%.$?a1236382[
+
 Haste increased by $w8%.][]
 
 Name             : Celestial Infusion (id=1241059) [Spell Family (53)] 
@@ -18128,7 +18146,7 @@ Effects          :
                    Base Value: 30 | Scaled Value: 30 | Target: Self (1)
 Description      : A strong herbal brew that coalesces purified chi escaping your body into a celestial guard, absorbing $s2% of incoming damage, up to $s1 total.
 Tooltip          : Absorbs $s2~% of incoming damage, up to $w1 total.
-Variables        : $absorb=${($AP*45.36)*(1+$@versadmg)}
+Variables        : $absorb=${($AP*45.36)*(1+$@versadmg)}
 
 
 Name             : Niuzao's Resolve (id=1241097) [Spell Family (53), Passive] 
@@ -18334,8 +18352,8 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
 #3 (id=1251815)  : Apply Aura (6) | Area Trigger (395)
                    Base Value: 5 | Scaled Value: 5 | Misc Value: 39078 | Target: Self (1)
-Description      : Rising Sun Kick's critical strike chance is increased by $1248705s1% for each nearby enemy, up to $s3 enemies.
-
+Description      : Rising Sun Kick's critical strike chance is increased by $1248705s1% for each nearby enemy, up to $s3 enemies.
+
 $s1% of Rising Sun Kick's damage splashes onto nearby enemies. Damage is reduced beyond $s2 targets.
 
 Name             : Skyfire Heel (id=1248705) [Spell Family (53)] 
@@ -18510,9 +18528,9 @@ Attributes       : Passive (6), Can Proc From Procs (122), Not In Spellbook (143
 Effects          :
 #1 (id=1252210)  : Apply Aura (6) | Proc Trigger Spell (42): Celestial Conduit
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1248992 | Target: Self (1)
-Description      : After Invoking Xuen, the White Tiger you may cast Celestial Conduit within $1248992d.
-
-$@spellicon443028 $@spellname443028:
+Description      : After Invoking Xuen, the White Tiger you may cast Celestial Conduit within $1248992d.
+
+$@spellicon443028 $@spellname443028:
 $@spelldesc443028
 
 Name             : Celestial Conduit (id=1248992) [Spell Family (53)] 
@@ -18601,11 +18619,11 @@ Effects          :
                    Family Flags: 39
 #14 (id=1310823) : Apply Aura (6) | Override Action Spell (Misc w/ Base) (332): Zenith Stomp overrides Zenith
                    Base Value: 1272696 | Scaled Value: 1272696 | Misc Value: 1249625 | Target: Self (1)
-Description      : Chi costs are reduced by $s7 and Blackout Kick reduces the cooldown of affected abilities by an additional ${$s3/1000} sec for $d.
-
+Description      : Chi costs are reduced by $s7 and Blackout Kick reduces the cooldown of affected abilities by an additional ${$s3/1000} sec for $d.
+
 Activating Zenith resets the remaining cooldown on Rising Sun Kick.
-Tooltip          : Chi costs are reduced by $w7 and Blackout Kick reduces the cooldown of affected abilities by an additional ${$w3/1000} sec.$?$w1>0[
-
+Tooltip          : Chi costs are reduced by $w7 and Blackout Kick reduces the cooldown of affected abilities by an additional ${$w3/1000} sec.$?$w1>0[
+
 Critical strike chance increased by $w1%.][]
 
 Name             : Combo Strikes: Rising Sun Kick (id=1249753) [Spell Family (53)] 
@@ -18923,9 +18941,9 @@ Attributes       : Passive (6), Do Not Display Range (126), Allow Class Ability 
 Effects          :
 #1 (id=1254684)  : Apply Aura (6) | Dummy (4)
                    Base Value: 60 | Scaled Value: 60 | Target: Self (1)
-Description      : After consuming Blackout Kick!, Rising Sun Kick has a $s1% chance to become Rushing Wind Kick.
-
-$@spellicon467307$@spellname467307:
+Description      : After consuming Blackout Kick!, Rising Sun Kick has a $s1% chance to become Rushing Wind Kick.
+
+$@spellicon467307$@spellname467307:
 $@spelldesc467307
 
 Name             : Spinning Crane Kick (id=1250999) [Spell Family (53)] 
@@ -18942,8 +18960,8 @@ Effects          :
 #1 (id=1255337)  : School Damage (2): physical
                    Base Value: 0 | Scaled Value: 0 (delta=0.05) | AP Coefficient: 0.1 | Radius: 0 - 8 yards | Target: Source (22) -> Enemy in Area (15)
 Description      : $@spelldesc101546
-Tooltip          : Attacking all nearby enemies for Physical damage every $101546t1 sec.
-
+Tooltip          : Attacking all nearby enemies for Physical damage every $101546t1 sec.
+
 Movement speed reduced by $s2%.
 
 Name             : Brewmaster Monk (id=1256978) [Spell Family (53), Passive, Hidden] 
@@ -19246,8 +19264,8 @@ Effects          :
                    Base Value: 20 | Scaled Value: 20 | Target: Self (1)
 #2 (id=1269976)  : Apply Aura (6) | Dummy (4)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
-Description      : Rising Sun Kick and Vivify have a chance to activate Spiritfont, causing your next Enveloping Mist's cast time to be reduced by $1260565s3% and channel Soothing Mist from you onto up to $s2 allies at $s1% effectiveness for $1260670d.
-
+Description      : Rising Sun Kick and Vivify have a chance to activate Spiritfont, causing your next Enveloping Mist's cast time to be reduced by $1260565s3% and channel Soothing Mist from you onto up to $s2 allies at $s1% effectiveness for $1260670d.
+
 If Spiritfont's Soothing Mists heal a full health target, they will jump to another injured ally or split its healing into your remaining Soothing Mists.
 
 Name             : Spiritfont (id=1260565) [Spell Family (53)] 
@@ -19379,7 +19397,7 @@ Effects          :
                    Base Value: 10 | Scaled Value: 10 | Target: Self (1)
                    Affected Spells: Spinning Crane Kick (101546), Spinning Crane Kick (107270), Spinning Crane Kick (322729)
                    Family Flags: 8, 63
-Description      : Blackout Kick deals $s1% increased damage. Spinning Crane Kick deals $s2% additional damage.
+Description      : Blackout Kick deals $s1% increased damage. Spinning Crane Kick deals $s2% additional damage.
 
 
 Name             : Tigereye Brew (id=1261703) [Spell Family (53), Passive, Hidden] 
@@ -19401,8 +19419,8 @@ Effects          :
                    Base Value: 3 | Scaled Value: 3 | Target: Self (1)
 #3 (id=1310900)  : Apply Aura (6) | Dummy (4)
                    Base Value: 20 | Scaled Value: 20 | Target: Self (1)
-Description      : Every $s2 Chi spent generates Tigereye Brew. Zenith consumes up to $s3 Tigereye Brew stacks to increase your critical strike chance for its duration by $1261724s1% per stack.
-
+Description      : Every $s2 Chi spent generates Tigereye Brew. Zenith consumes up to $s3 Tigereye Brew stacks to increase your critical strike chance for its duration by $1261724s1% per stack.
+
 Generates quickly up to $s1 stacks while out of combat and may generate up to a maximum of $1261724u stacks.
 
 Name             : Tigereye Brew (id=1261724) [Spell Family (53)] 
@@ -19455,9 +19473,9 @@ Attributes       : Passive (6), Do Not Display (Spellbook, Aura Icon, Combat Log
 Effects          :
 #1 (id=1271735)  : Apply Aura (6) | Dummy (4)
                    Base Value: 2 | Scaled Value: 2 | Target: Self (1)
-Description      : Zenith now grants access to $s1 additional Zenith Stomps.
-
-$@spellicon1272696 $@spellname1272696:
+Description      : Zenith now grants access to $s1 additional Zenith Stomps.
+
+$@spellicon1272696 $@spellname1272696:
 $@spelldesc1272696
 
 Name             : Fuel on the Fire (id=1262017) [Spell Family (53), Passive] 
@@ -19661,10 +19679,10 @@ Attributes       : Is Ability (4), Passive (6), Do Not Log (8), Not In Spellbook
 Effects          :
 #1 (id=1273013)  : Apply Aura (6) | Proc Trigger Spell (42): Awakening Spirit
                    Base Value: 0 | Scaled Value: 0 | Trigger Spell: 1263631 | Target: Self (1)
-Description      : Purifying Brew also surrounds you with protective energies for $1263631d. 
-
+Description      : Purifying Brew also surrounds you with protective energies for $1263631d. 
+
 When |CFFffffffStaggered|R damage would be dealt to you, you instead absorb up to $1263631s2%, until $1263631s1 has been prevented.
-Variables        : $absorb=${($AP*7.5)*(1+$@versadmg)}
+Variables        : $absorb=${($AP*7.5)*(1+$@versadmg)}
 
 
 Name             : Vital Flame (id=1262659) [Spell Family (53), Passive] 
@@ -19851,13 +19869,13 @@ Effects          :
                    Base Value: 1 | Scaled Value: 1 | Trigger Spell: 1263641 | Target: Self (1)
 #2 (id=1273968)  : Dummy (3)
                    Base Value: 5 | Scaled Value: 5
-Description      : Drinking from Brews has a $h% chance to coat you with Celestial Flames for $325190d. While Celestial Flames is active:
-
-$@spellicon196730 $@spellname196730:
-Kegs thrown by Special Delivery are ignited and splash upon landing, dealing $1263667s1 Fire damage to up to 5 nearby enemies.
-
-$@spellicon116847 $@spellname116847:
-Rushing Jade Wind becomes a firestorm, increasing its radius by $1263641s2% and causing it to deal Fire damage.
+Description      : Drinking from Brews has a $h% chance to coat you with Celestial Flames for $325190d. While Celestial Flames is active:
+
+$@spellicon196730 $@spellname196730:
+Kegs thrown by Special Delivery are ignited and splash upon landing, dealing $1263667s1 Fire damage to up to 5 nearby enemies.
+
+$@spellicon116847 $@spellname116847:
+Rushing Jade Wind becomes a firestorm, increasing its radius by $1263641s2% and causing it to deal Fire damage.
 
 
 Name             : Vital Flame (id=1263408) [Spell Family (53)] 
@@ -20132,8 +20150,8 @@ Effects          :
                    Affected Spells (Label): Tiger Palm (100780), Blackout Kick (100784), Spinning Crane Kick (107270), Keg Smash (121253), Rushing Jade Wind (148187), Special Delivery (196733), Blackout Kick (205523), Stomp (227291), Flurry Strike (450617), Stomp (1242373), Empty Barrel (1265133), Fiery Shrapnel (1301619)
 #4 (id=1346815)  : Apply Aura (6) | Modify Auto Attack Damage Done% (344)
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
-Description      : Gaining an Empty Barrel resets the cooldown of Keg Smash and makes its next cast cost $s2% less energy. 
-
+Description      : Gaining an Empty Barrel resets the cooldown of Keg Smash and makes its next cast cost $s2% less energy. 
+
 Physical damage dealt increased by $s1%.
 
 Name             : Refreshing Drink (id=1265140) [Spell Family (53)] 
@@ -20172,11 +20190,11 @@ Effects          :
 #2 (id=1294126)  : Apply Aura (6) | Apply Percent Modifier w/ Label (218): Spell Direct Amount (0)
                    Base Value: 100 | Scaled Value: 100 | Misc Value 2: 5843 (Label) | Target: Self (1)
                    Affected Spells (Label): Empty Barrel (1265133)
-Description      : When you cast Fortifying Brew or $?s1241059[Celestial Infusion][Celestial Brew] you tap a fresh keg, granting yourself and $s1 nearby $Lally:allies; a refreshing drink, and leaving you with an Empty Barrel.
-
-Empty Barrels deal $s2% increased damage.
-
-$@spellicon1265140 $@spellname1265140:
+Description      : When you cast Fortifying Brew or $?s1241059[Celestial Infusion][Celestial Brew] you tap a fresh keg, granting yourself and $s1 nearby $Lally:allies; a refreshing drink, and leaving you with an Empty Barrel.
+
+Empty Barrels deal $s2% increased damage.
+
+$@spellicon1265140 $@spellname1265140:
 $@spelldesc1265140
 
 Name             : Refreshing Drink (id=1265145) [Spell Family (53)] 
@@ -20295,7 +20313,7 @@ Attributes       : Passive (6), Not In Spellbook (143), Extra Initial Period (16
 Effects          :
 #1 (id=1279387)  : Apply Aura (6) | Proc Trigger Spell (42): Serene Surge
                    Base Value: 15 | Scaled Value: 15 | Trigger Spell: 1266735 | Target: Self (1)
-Description      : After casting Enveloping Mist, your next $?s399491[Sheilun's Gift][Vivify] becomes instant cast.
+Description      : After casting Enveloping Mist, your next $?s399491[Sheilun's Gift][Vivify] becomes instant cast.
 
 
 Name             : Serene Surge (id=1266735) [Spell Family (53)] 
@@ -20401,16 +20419,16 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | Target: Self (1)
 #2 (id=1313370)  : Apply Aura (6) | Dummy (4)
                    Base Value: 20 | Scaled Value: 20 | Target: Self (1)
-Description      : Thunder Focus Tea now empowers Enveloping Mist and Rising Sun Kick further.
-
-$@spellicon124682 $@spellname124682:
-Begins a channel of Soothing Mist onto your target.
-
-$@spellicon107428 $@spellname107428:
-Releases a Jadefire Stomp infront of you that transfers damage into Ancient Teachings at $s2% effectiveness.
-
-$@spellicon1248812 $@spellname1248812:
-$@spelldesc1248812
+Description      : Thunder Focus Tea now empowers Enveloping Mist and Rising Sun Kick further.
+
+$@spellicon124682 $@spellname124682:
+Begins a channel of Soothing Mist onto your target.
+
+$@spellicon107428 $@spellname107428:
+Releases a Jadefire Stomp infront of you that transfers damage into Ancient Teachings at $s2% effectiveness.
+
+$@spellicon1248812 $@spellname1248812:
+$@spelldesc1248812
 
 
 Name             : Misty Coalescence (id=1268817) [Spell Family (53), Passive, Hidden] 
@@ -20485,9 +20503,9 @@ Effects          :
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
 #8 (id=1306318)  : Apply Aura (6) | Dummy (4)
                    Base Value: 5 | Scaled Value: 5 | Target: Self (1)
-Description      : Casting $?s322507[Celestial Brew]?s1241059[Celestial Infusion][Thunder Focus Tea] grants $?c1[$s5][$s6] $Lcharge:charges; of Potential Energy. Your next cast of Tiger Palm or Vivify consumes all charges of Potential Energy to cause a Harmonic Surge.
-
-$@spellicon1271011$@spellname1271011:
+Description      : Casting $?s322507[Celestial Brew]?s1241059[Celestial Infusion][Thunder Focus Tea] grants $?c1[$s5][$s6] $Lcharge:charges; of Potential Energy. Your next cast of Tiger Palm or Vivify consumes all charges of Potential Energy to cause a Harmonic Surge.
+
+$@spellicon1271011$@spellname1271011:
 $@spelldesc1271011
 
 Name             : Potential Energy (id=1270990) [Spell Family (53)] 
@@ -20588,10 +20606,10 @@ Effects          :
 #5 (id=1283766)  : Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Effect 2 (12)
                    Base Value: 250 | Scaled Value: 250 | Misc Value: 12 | Misc Value 2: 5957 (Label) | Target: Self (1)
                    Affected Spells (Label): Press the Advantage (418359)
-Description      : $?a388023[Ancient Teachings transfers an additional $s1% damage to healing.][$@spellicon196736 Blackout Combo:
-Increases Tiger Palm damage by an additional $s2% and Keg Smash reduces the cooldown on your Brews by an additional ${$s3/1000}.1 sec.
-
-$@spellicon418359  Press the Advantage:
+Description      : $?a388023[Ancient Teachings transfers an additional $s1% damage to healing.][$@spellicon196736 Blackout Combo:
+Increases Tiger Palm damage by an additional $s2% and Keg Smash reduces the cooldown on your Brews by an additional ${$s3/1000}.1 sec.
+
+$@spellicon418359  Press the Advantage:
 Nature damage dealt by your main hand auto-attacks is increased by $s4% and they now reduce the cooldown on your Brews by an additional ${$s5/1000}.2 sec.]
 
 Name             : Amplified Rush (id=1271431) [Spell Family (53), Passive, Hidden] 
@@ -20746,8 +20764,8 @@ Effects          :
 #3 (id=1343377)  : Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Doses (31)
                    Base Value: 1 | Scaled Value: 1 | Misc Value: 31 | Misc Value 2: 6968 (Label) | Target: Self (1)
                    Affected Spells (Label): Zenith Stomp (1291484)
-Description      : Activating Zenith causes you to release a powerful stomp, dealing $1272696s1 Nature damage to nearby enemies, reduced beyond $s1 targets.
-
+Description      : Activating Zenith causes you to release a powerful stomp, dealing $1272696s1 Nature damage to nearby enemies, reduced beyond $s1 targets.
+
 |cFFFFFFFFGenerates $1272696s2 Chi.
 
 Name             : Zenith Stomp (id=1272696) [Spell Family (53)] 
@@ -20771,8 +20789,8 @@ Effects          :
                    Base Value: 0 | Scaled Value: 0 | AP Coefficient: 7 | PvP Coefficient: 0.5357 | Radius: 0 - 10 yards | Target: Source (22) -> Enemy in Area (15)
 #2 (id=1310821)  : Energize Power (30)
                    Base Value: 2 | Scaled Value: 2 | Resource: chi | Target: Self (1)
-Description      : Release a powerful stomp, dealing $1272696s1 Nature damage to nearby enemies, reduced beyond $1272694s1 targets.
-
+Description      : Release a powerful stomp, dealing $1272696s1 Nature damage to nearby enemies, reduced beyond $1272694s1 targets.
+
 |cFFFFFFFFGenerates $s2 Chi.
 
 Name             : Tiger Fang (id=1272781) [Spell Family (53), Passive] 
@@ -20871,8 +20889,8 @@ Effects          :
                    Base Value: 100 | Scaled Value: 100 | Target: Self (1)
 #2 (id=1286581)  : Apply Aura (6) | Dummy (4)
                    Base Value: 20 | Scaled Value: 20 | Target: Self (1)
-Description      : Celestial Conduit's healing and damage is increased by $s1% when striking a single target.
-
+Description      : Celestial Conduit's healing and damage is increased by $s1% when striking a single target.
+
 Each addtional target reduces this bonus by $s2%.
 
 Name             : Morning Breeze (id=1277302) [Spell Family (53), Passive] 
@@ -20984,7 +21002,7 @@ Effects          :
                    Base Value: 10 | Scaled Value: 10 | PvP Coefficient: 0.33 | Target: Self (1)
 #4 (id=1298197)  : Apply Aura (6) | Modify Guardian Damage Done% (531)
                    Base Value: 10 | Scaled Value: 10 | PvP Coefficient: 0.33 | Target: Self (1)
-Description      : Damage done increased by $s1%.
+Description      : Damage done increased by $s1%.
 
 
 Name             : Monk - Midnight PrePatch - 11.2 Class Set 2pc - Healing (id=1283666) [Spell Family (53), Passive, Hidden] 
@@ -21029,7 +21047,7 @@ Effects          :
                    Base Value: 10 | Scaled Value: 10 | PvP Coefficient: 0.33 | Misc Value: 22 | Target: Self (1)
                    Affected Spells: Soothing Mist (115175), Revival (115310), Vivify (116670), Renewing Mist (119611), Enveloping Mist (124682), Chi Burst (130654), Chi Wave (132463), Gust of Mists (191894), Zen Pulse (198487), Soothing Mist (198533), Surging Mist (227344), Overflowing Mists (273354), Enveloping Mist (274062), Strength of Spirit (274774), Rising Mist (274912), Burst of Life (278564), Revival (297850), Weapons of Order (311123), Expel Harm (322101), Enveloping Breath (325209), Gust of Mists (328748), Yu'lon's Whisper (337268), Tear of Morning (337993), Soothing Breath (343737), Gust of Mists (343819), Faeline Stomp (345727), Enveloping Breath (358560), Tear of Morning (387995), Yu'lon's Whisper (388044), Jadefire Stomp (388207), Overflowing Mists (388514), Restoral (388615), Zen Pulse (388668), Burst of Life (399230), Sheilun's Gift (399491), Thunderous Focus Tea (407058), Invigorating Mists (425804), Celestial Conduit (443039), Renewing Mist (448430), Mantra of Purity (451452), Expel Harm (451968), Insurance! (1215544), Insurance! (1215545), Renewing Mist (1238851), Awakening Spirit (1263631), Silent Sanctuary (1266720), Rushing Wind Kick (1269159), Harmonic Surge (1271045)
                    Family Flags: 48
-Description      : Healing is increased by $s1%.
+Description      : Healing is increased by $s1%.
 
 
 Name             : Serene Vitality (id=1285660) [Spell Family (53), Passive] 
