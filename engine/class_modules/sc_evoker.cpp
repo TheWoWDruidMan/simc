@@ -3571,6 +3571,14 @@ struct empowered_release_t : public empowered_base_t<BASE>
     return static_cast<int>( ab::cast_state( s )->empower );
   }
 
+  // BracketSim (26 Dec 2026): a release that is cut (a stun in the same instant) must give the player back.
+  void interrupt_action() override
+  {
+    ab::p()->was_empowering = false;
+
+    ab::interrupt_action();
+  }
+
   void execute() override
   {
     ab::p()->was_empowering = false;
@@ -11464,6 +11472,11 @@ void evoker_t::analyze( sim_t& sim )
 
 void evoker_t::moving()
 {
+  // BracketSim (26 Dec 2026): two movements can start in the same instant (Hectic Add Cleave). The first ends the empower
+  // and queues its release; the second cancelled that release, was_empowering stayed on and the player never acted again.
+  if ( was_empowering )
+    return;
+
   // If we are mid-empower and forced to move, we don't want player_t::interrupt() to schedule_ready as the release
   // action will handle that for us. We set the bool here and override player_t::schedule_ready to return if bool is
   // set.

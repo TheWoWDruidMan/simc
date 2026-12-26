@@ -2177,6 +2177,11 @@ stat_e util::translate_item_mod( int item_mod )
     case ITEM_MOD_HIT_RATING:          return STAT_HIT_RATING;
     case ITEM_MOD_CRIT_RATING:         return STAT_CRIT_RATING;
     case ITEM_MOD_HASTE_RATING:        return STAT_HASTE_RATING;
+    // BracketSim (26 Dec 2026): the old bow and gun scopes (Stabilized Eternium Scope, Sun Scope, Safety Catch Removal Kit)
+    // still carry the split ranged ratings, which gave nothing. Only a Hunter's ranged weapon takes them, and every shot
+    // uses the ranged rating. In game: "+11 critical strike", "+12 ranged haste".
+    case ITEM_MOD_CRIT_RANGED_RATING:  return STAT_CRIT_RATING;
+    case ITEM_MOD_HASTE_RANGED_RATING: return STAT_HASTE_RATING;
     case ITEM_MOD_EXPERTISE_RATING:    return STAT_EXPERTISE_RATING;
     case ITEM_MOD_ATTACK_POWER:        return STAT_ATTACK_POWER;
     case ITEM_MOD_RANGED_ATTACK_POWER: return STAT_ATTACK_POWER;

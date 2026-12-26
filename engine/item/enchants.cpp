@@ -323,6 +323,9 @@ bool enchant::passive_enchant( item_t& item, unsigned spell_id )
         break;
       case A_MOD_RATING:
         stat = util::translate_rating_mod( effect.misc_value1() );
+        // BracketSim (26 Dec 2026): the game cuts the decimals off a passive rating, it does not round (192 of 192 in-game
+        // numbers of the Cursed ring enchants, levels 30-80: 18.50 is 18, -5.69 is -5). The 0.01 keeps an exact 26 at 26.
+        value = std::trunc( effect.average( item.player ) + ( value < 0 ? -0.01 : 0.01 ) );
         break;
       // Clump all movement speed enchants additively into "passive_movement_speed"
       case A_MOD_SPEED_ALWAYS:
