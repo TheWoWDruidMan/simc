@@ -2443,10 +2443,13 @@ void item_t::init_special_effects()
    */
   if ( parsed.data.id == 169223 )
   {
+    // BracketSim (30 Dec 2026): the cloak's rank is a bonus id, and it carries the rank's effects: every rank has 300470
+    // "Shroud of Resolve", and Ranks 12 to 15 have the proc's driver 317860 as well. So a ranked cloak keeps what its
+    // rank gives (below Rank 12: no proc, as in game), and only a cloak with no rank at all gets the driver here.
     bool has_driver = false;
     for ( const item_effect_t& effect : parsed.data.effects )
     {
-      if ( effect.spell_id == 317860 )
+      if ( effect.spell_id == 317860 || effect.spell_id == 300470 )
       {
         has_driver = true;
         break;
