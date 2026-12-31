@@ -7459,12 +7459,13 @@ void monk_t::create_buffs()
   // Legacy Azerite: Dance of Chi-Ji. Deliberately NOT buff.dance_of_chiji -
   // that one belongs to the modern talent and is built with chance 1.0 when the
   // talent is absent, which would fire this on every Chi spend instead of on
-  // the trait's own proc rate. 286586 carries that rate.
+  // the trait's own proc rate. 286586 carries that rate: 2 procs per minute,
+  // scaled by Haste. No set_chance() with the trait: a manual chance drops the
+  // per-minute rate, and 286586's 101% then fired it on every Chi spend.
   buff.legacy_dance_of_chiji = make_buff( this, "legacy_dance_of_chiji", find_spell( 286587 ) )
-                                   ->set_trigger_spell( find_spell( 286586 ) )
-                                   ->set_chance( legacy_azerite.dance_of_chiji.ok()
-                                                     ? find_spell( 286586 )->proc_chance()
-                                                     : 0.0 );
+                                   ->set_trigger_spell( find_spell( 286586 ) );
+  if ( !legacy_azerite.dance_of_chiji.ok() )
+    buff.legacy_dance_of_chiji->set_chance( 0.0 );
   // Legacy Azerite: Fury of Xuen. 287062 stacks on Combo Strikes and its third
   // effect is the per-stack chance, stored as a percentage of a percent.
   // 287063 is the Haste reward and its duration is how long the tiger stays.
